@@ -23,7 +23,7 @@ Optional `.env.local` (see `.env.example`): `ADMIN_EMAIL`, `SESSION_SECRET`, `SI
 2. Project -> **Storage** -> Create -> **Blob** -> choose **Private** -> connect it to the project. This adds `BLOB_READ_WRITE_TOKEN` automatically.
 3. Project -> Settings -> **Environment Variables**:
    - `SESSION_SECRET` = a long random string (`node -e "console.log(require('crypto').randomBytes(32).toString('hex'))"`)
-   - `ADMIN_EMAIL` = your email (that account sees the **Admin** button and can upload papers)
+   - `ADMIN_EMAIL` = the **username** of your admin account (name kept as is; that account sees the **Admin** button and can upload papers)
    - `SIGNUP_CODE` = optional; if set, signing up requires this code
 4. Redeploy. Open the site, **Create an account** with the admin email.
 5. Optional: `BLOB_READ_WRITE_TOKEN=... npm run seed` copies the bundled papers into Blob. The site works without it because `./seed` is bundled as a fallback; papers you upload on `/admin.html` take priority.

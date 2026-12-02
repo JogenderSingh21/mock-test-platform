@@ -1,7 +1,10 @@
 <!doctype html>
 <html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
-<title>Admin · Mock Test Practice</title><link rel="stylesheet" href="style.css"></head>
-<body><header class="top"><a href="./" class="brand"><span class="logo">M</span>Mock Test Practice</a><span class="right"><a class="btn small" href="./">← Back to app</a></span></header>
+<title>Admin · Mock Test Practice</title>
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500;600;700&family=Newsreader:opsz,wght@6..72,400;6..72,600;6..72,700&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css"></head>
+<body><header class="top"><a href="./" class="brand"><span class="logo"><svg viewBox="0 0 24 24" fill="none"><rect x="3" y="3" width="7" height="18" fill="#F7F5F0"/><circle cx="16.5" cy="8.5" r="4.5" fill="#D9381E"/><rect x="13" y="15" width="8" height="6" fill="#F7F5F0"/></svg></span><span class="brand-t"><b>Mock Test Practice</b><small>Admin desk</small></span></a><span class="right"><a class="btn small" href="./">← Back to app</a></span></header>
 <main><div class="adm" id="adm"><div class="card">Checking access…</div></div></main>
 <script>
 const $ = s => document.querySelector(s);
@@ -13,7 +16,7 @@ async function post(url, body, type) {
 async function init() {
   const me = await (await fetch('/api/me', { credentials: 'same-origin' })).json();
   if (!me.user) { $('#adm').innerHTML = '<div class="card">Please <a href="./" style="color:#4f46e5;font-weight:600">sign in</a> first.</div>'; return; }
-  if (!me.user.isAdmin) { $('#adm').innerHTML = '<div class="card">This page is only for the admin account (set <b>ADMIN_EMAIL</b> on the server).</div>'; return; }
+  if (!me.user.isAdmin) { $('#adm').innerHTML = '<div class="card">This page is only for the admin account (set <b>ADMIN_EMAIL</b> on the server to your admin <b>username</b>).</div>'; return; }
   let exams = []; try { exams = await (await fetch('/api/content?path=data/exams.json', { credentials: 'same-origin' })).json(); } catch { }
   $('#adm').innerHTML = `
   <div class="card"><h2>Manage existing exams &amp; papers</h2><p class="muted">View, download or make small edits to an exam config or a paper (fix a typo, change the duration or marking, correct an answer). Large changes: download, edit offline, then re-upload below.</p>

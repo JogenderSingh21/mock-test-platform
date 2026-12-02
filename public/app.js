@@ -85,27 +85,53 @@ async function loadAccount() {
   STATE = mergeState(mergeState({ progress: {}, results: {} }, server), local);
   persistLocal();
   dirty = true; markDirty(false);   // push anything only this browser has
-  box.innerHTML = `<span class="uname" title="${esc(user.email)}">${esc(user.name)}</span>${user.isAdmin ? '<a class="btn small" href="admin.html">Admin</a>' : ''}<button class="btn small ghost" onclick="logout()">Sign out</button>`;
+  box.innerHTML = `<span class="uname">${esc(user.username)}</span>${user.isAdmin ? '<a class="btn small" href="admin.html">Admin</a>' : ''}<button class="btn small ghost" onclick="logout()">Sign out</button>`;
   return true;
 }
 async function logout() {
   await flush();
   await api('logout', { method: 'POST' }).catch(() => { });
-  USER = null; STATE = { progress: {}, results: {} }; $('#user').innerHTML = ''; location.hash = '#/'; showAuth('login');
+  USER = null; STATE = { progress: {}, results: {} }; $('#user').innerHTML = ''; location.hash = '#/'; showAuth('login'); toast('Signed out · session closed');
 }
+const LOGO = '<svg viewBox="0 0 24 24" fill="none"><rect x="3" y="3" width="7" height="18" fill="#F7F5F0"/><circle cx="16.5" cy="8.5" r="4.5" fill="#D9381E"/><rect x="13" y="15" width="8" height="6" fill="#F7F5F0"/></svg>';
 function showAuth(mode = 'login', msg = '') {
   const su = mode === 'signup';
   clearInterval(tick); timerEl.textContent = ''; timerEl.className = '';
-  app.innerHTML = `<div class="auth card"><div class="logo big-logo">M</div><h1>${su ? 'Create your account' : 'Welcome back'}</h1>
-    <p class="muted">${su ? 'Your progress and results are saved to your account.' : 'Sign in to continue your practice.'}</p>
+  document.body.classList.add('auth-on');
+  app.innerHTML = `<div class="auth-split"><div class="auth-l">
+    <div class="mh"><span class="brand"><span class="logo">${LOGO}</span><b>Mock Test Practice</b></span><small>VOL. IV · PAST-PAPER PREP</small></div>
+    <div><span class="tagv">EXAMINATION CHRONOGRAPH</span><h1>80 Seconds Per Question. Zero Margin for Hesitation.</h1>
+      <p class="lead">Timed mock tests from past papers with negative marking, an OMR-style answer sheet and a full question-by-question analysis, built to feel like exam day.</p>
+      <div class="tele"><div class="th"><span>SNAP at a glance</span><span>60 items · 80 min</span></div><div class="tg"><div><b>60</b><span class="l">Total items</span></div><div><b>80</b><span class="l">Minutes</span></div><div><b>−0.25</b><span class="l">Penalty / miss</span></div></div></div></div>
+    <div class="col"><span>KEYBOARD SHORTCUTS: [A–D] · [←/→] · [M]</span><span>PROGRESS SAVED TO YOUR ACCOUNT</span></div></div>
+  <div class="auth-r"><div class="auth card">
+    <div class="slip"><div><span class="kick">Candidate credential slip</span><h1>${su ? 'Register desk pass' : 'Sign in to desk'}</h1></div></div>
+    <div class="seg"><button type="button" class="${su ? '' : 'on'}" onclick="showAuth('login')">Sign in</button><button type="button" class="${su ? 'on' : ''}" onclick="showAuth('signup')">Create account</button></div>
     <form id="authForm" onsubmit="return submitAuth(event, '${mode}')">
-      ${su ? '<label>Name<input name="name" autocomplete="name" required maxlength="60"></label>' : ''}
-      <label>Email<input name="email" type="email" autocomplete="email" required></label>
+      <label>Username<input name="username" autocomplete="username" required maxlength="24" autocapitalize="none" spellcheck="false" oninput="this.value=this.value.toLowerCase().replace(/[^a-z0-9_.-]/g,'')" ${su ? 'onblur="checkUser(this.value)"' : ''}></label>${su ? '<div class="uhint" id="uhint">3-24 characters: a-z, 0-9, dot, dash, underscore</div>' : ''}
       <label>Password<input name="password" type="password" autocomplete="${su ? 'new-password' : 'current-password'}" required minlength="${su ? 8 : 1}"></label>
-      ${su ? '<label>Signup code <small class="muted">(only if you were given one)</small><input name="code" autocomplete="off"></label>' : ''}
+      ${su ? '<label>Signup code <small>(only if you were given one)</small><input name="code" autocomplete="off"></label>' : ''}
       <div class="err" id="authErr">${esc(msg)}</div>
-      <button class="btn primary block" id="authBtn">${su ? 'Create account' : 'Sign in'}</button></form>
-    <p class="muted center">${su ? 'Already have an account?' : 'New here?'} <a href="#" onclick="showAuth('${su ? 'login' : 'signup'}');return false">${su ? 'Sign in' : 'Create an account'}</a></p></div>`;
+      <button class="btn primary block" id="authBtn" style="margin-top:0">${su ? 'Create account' : 'Authenticate & enter'} →</button></form>
+  </div></div></div>`;
+}
+let toastT;
+function toast(msg) { const t = $('#toast'); t.textContent = msg; t.classList.add('on'); clearTimeout(toastT); toastT = setTimeout(() => t.classList.remove('on'), 2600); }
+// themed confirm dialog; resolves true / false
+function ask({ kick = 'Confirmation', title, body = '', stats = [], ok = 'Confirm', cancel = 'Cancel', cls = 'danger' }) {
+  return new Promise(res => {
+    const m = $('#modal'), done = v => { m.hidden = true; removeEventListener('keydown', esc_, true); res(v); }, esc_ = e => { if (e.key === 'Escape') done(false); };
+    m.innerHTML = `<div class="card dlg"><span class="kick">${esc(kick)}</span><h2>${esc(title)}</h2><p>${esc(body)}</p>
+      ${stats.length ? `<div class="ds">${stats.map(s => `<div><b>${s[1]}</b><span>${esc(s[0])}</span></div>`).join('')}</div>` : ''}
+      <div class="da"><button class="btn" id="dNo">${esc(cancel)}</button><button class="btn ${cls}" id="dYes">${esc(ok)}</button></div></div>`;
+    m.hidden = false; addEventListener('keydown', esc_, true);
+    $('#dNo').onclick = () => done(false); $('#dYes').onclick = () => done(true); m.onclick = e => { if (e.target === m) done(false); }; $('#dYes').focus();
+  });
+}
+// live "is this username free?" check (one cheap read, only when leaving the field)
+async function checkUser(v) {
+  const h = $('#uhint'); v = v.trim().toLowerCase(); if (!v || !h) return;
+  try { const r = await api('signup?username=' + encodeURIComponent(v)); h.textContent = r.available ? '✔ ' + v + ' is available' : '✘ ' + r.reason; h.className = 'uhint ' + (r.available ? 'ok' : 'no'); } catch { }
 }
 async function submitAuth(ev, mode) {
   ev.preventDefault();
@@ -119,7 +145,7 @@ async function submitAuth(ev, mode) {
 }
 
 async function route() {
-  clearInterval(tick); timerEl.className = ''; timerEl.textContent = ''; S = null; document.title = 'Mock Test Practice';
+  clearInterval(tick); timerEl.className = ''; timerEl.textContent = ''; S = null; document.title = 'Mock Test Practice'; document.body.classList.remove('auth-on');
   const [, examId, testId] = location.hash.split('/');
   if (!USER) return showAuth('login');
   try {
@@ -144,24 +170,36 @@ const loadExam = async id => {
 async function viewExams() {
   const reg = await getJSON('data/exams.json');
   const cards = await Promise.all(reg.map(async e => { const c = await loadExam(e.id); return { e, c }; }));
-  app.innerHTML = `<section class="hero"><h1>Practice like it's exam day</h1><p>Timed mock tests from past papers, with instant scoring and a full question-by-question analysis.</p></section>
-  <div class="grid-cards">${cards.map(({ e, c }) => `<a class="exam-card" href="#/${e.id}">
-    <div class="exam-logo">${esc(c.name.slice(0, 2))}</div><h3>${esc(c.name)}</h3><p class="muted">${esc(c.fullName || '')}</p>
-    <div class="chips"><span class="chip">${c.tests.length} papers</span><span class="chip">${c.durationMinutes} min</span></div></a>`).join('')}</div>`;
+  const done = Object.values(STATE.results).filter(live), taken = done.length;
+  const best = done.reduce((b, r) => Math.max(b, parseFloat(r.summary) || 0), 0);
+  const inprog = Object.values(STATE.progress).filter(live).length;
+  app.innerHTML = `<section class="mast"><div><div><span class="kicker-tag">Candidate desk</span><h1>Practice like it's exam day.</h1><p>Timed mock tests from past papers, with instant scoring, an OMR-style answer sheet and a full question-by-question analysis.</p></div>
+    <div class="ready"><div><span>Tests taken</span><b>${String(taken).padStart(2, '0')}</b></div><div><span>Best score</span><b class="g">${best ? +best.toFixed(2) : '—'}</b></div><div><span>In progress</span><b class="v">${String(inprog).padStart(2, '0')}</b></div></div></div></section>
+  <div class="sect-h"><span>Featured examination dossier</span><span>Active desk · ${String(cards.length).padStart(2, '0')}</span></div>
+  <div class="dossiers">${cards.map(({ e, c }) => {
+    const ai = c.tests.filter(t => /AI/.test(t.title)).length, past = c.tests.length - ai, m = c.marking.mcq;
+    const inc = [past ? `${past} official past paper${past > 1 ? 's' : ''}` : '', ai ? `${ai} AI-assisted practice set${ai > 1 ? 's' : ''}` : ''].filter(Boolean).join(' and ');
+    return `<a class="dossier" href="#/${e.id}"><div class="d-main">
+      <div class="d-id"><div class="exam-logo">${esc(c.name.slice(0, 2))}</div><div><div class="d-title"><h3>${esc(c.name)}</h3><span class="open-tag">Open for practice</span></div>
+        <p class="muted" style="margin:2px 0 0">${esc(c.fullName || '')}${c.institute ? ' · ' + esc(c.institute) : ''}</p></div></div>
+      <hr class="dash"><div class="d-secs">${c.sections.map((s, i) => `<div class="d-sec"><span>${esc(secShort(s))}</span><b class="s${i % 3}">${s.questionCount} Qs</b></div>`).join('')}</div></div>
+      <div class="d-side"><div class="chips"><span class="chip">${c.tests.length} Papers</span><span class="chip">${c.durationMinutes} Min</span><span class="chip red">+${m.correct} / ${m.incorrect}</span></div>
+        <p class="muted small" style="margin:12px 0 0">${inc ? 'Includes ' + inc + '.' : ''}</p><span class="d-cta">Open test suite →</span></div></a>`;
+  }).join('')}</div>`;
 }
 async function viewTests(id) {
   const cfg = await loadExam(id), m = cfg.marking.mcq;
   const total = cfg.sections.reduce((t, s) => t + s.questionCount, 0);
   app.innerHTML = `<a class="back" href="#/">← All exams</a>
-  <section class="page-head"><div><h1>${esc(cfg.name)}</h1><p class="muted">${esc(cfg.fullName || '')}${cfg.institute ? ' · ' + esc(cfg.institute) : ''}</p></div>
+  <section class="page-head"><div><span class="kick">${esc(cfg.fullName || cfg.name)} · archive ledger</span><h1>${esc(cfg.name)}${cfg.institute ? ' — ' + esc(cfg.institute) : ''}</h1></div>
   <div class="chips"><span class="chip">${total} questions</span><span class="chip">${cfg.durationMinutes} min${cfg.sectionTimed ? ' (sectional)' : ''}</span><span class="chip">+${m.correct} / ${m.incorrect}</span></div></section>
-  <p class="muted small">Your progress and results are saved to your account.</p>
-  <div class="secs">${cfg.sections.map(s => `<span class="sec-pill">${esc(s.name)} <b>${s.questionCount}</b></span>`).join('')}</div>
-  <div class="grid-cards">${cfg.tests.map(t => {
+  <div class="ledger"><span class="up">Syllabus ledger &amp; sectional allocation</span><div class="secs">${cfg.sections.map((s, i) => `<div class="sec-pill s${i % 3}"><div><small>SECTION ${String(i + 1).padStart(2, '0')}</small>${esc(s.name)}</div><b>${s.questionCount}</b></div>`).join('')}</div></div>
+  <div class="sect-h"><span>${cfg.tests.length} papers</span><span>Progress saved to your account</span></div>
+  <div class="grid-cards">${cfg.tests.map((t, ti) => {
     const prog = getProg(id, t.id), res = getRes(id, t.id), ai = /AI/.test(t.title);
     const state = res ? `<span class="badge done">Completed · ${esc(res.summary || '')}</span>` : prog ? `<span class="badge prog">In progress · ${Object.keys(prog.ans || {}).length} answered</span>` : '';
-    return `<a class="test-card" href="#/${id}/${t.id}"><div class="tc-top"><span class="chip year">${t.year || ''}</span>${ai ? '<span class="chip ai">AI-assisted</span>' : ''}</div>
-      <h3>${esc(t.title.replace(/\s*\(.*\)$/, ''))}</h3>${state}
+    return `<a class="test-card" href="#/${id}/${t.id}"><div class="tc-top"><span class="chip year">${t.year || ''}</span>${ai ? '<span class="chip ai">AI-assisted</span>' : '<span class="chip">Past paper</span>'}<span class="no">NO. ${String(ti + 1).padStart(2, '0')}</span></div>
+      <h3>${esc(t.title.replace(/\s*\(.*\)$/, ''))}</h3><div class="meta">${total} Qs · ${cfg.durationMinutes} min</div>${state}
       <span class="cta">${res ? 'View analysis →' : prog ? 'Resume →' : 'Start test →'}</span></a>`;
   }).join('') || '<div class="notice">No tests yet.</div>'}</div>`;
 }
@@ -188,8 +226,8 @@ async function startTest(examId, testId) {
   if (S.left > 0) { tick = setInterval(update, 1000); render(); }
 }
 function save() { if (S && !S.done) setProg(S.examId, S.testId, { endAt: S.endAt, cur: S.cur, ans: S.ans, mark: S.mark }); }
-const mmss = s => { s = Math.max(0, s); const h = Math.floor(s / 3600); return (h ? h + ':' : '') + String(Math.floor(s / 60) % 60).padStart(2, '0') + ':' + String(s % 60).padStart(2, '0'); };
-function paintTimer() { timerEl.textContent = '⏱ ' + mmss(S.left); timerEl.className = 'timer ' + (S.left <= 60 ? 'danger' : S.left <= 300 ? 'warn' : ''); }
+const mmss = s => { s = Math.max(0, s); const h = Math.floor(s / 3600); return (h ? String(h).padStart(2, '0') + ':' : '') + String(Math.floor(s / 60) % 60).padStart(2, '0') + ':' + String(s % 60).padStart(2, '0'); };
+function paintTimer() { timerEl.textContent = mmss(S.left); timerEl.className = 'timer ' + (S.left <= 60 ? 'danger' : S.left <= 300 ? 'warn' : ''); }
 const isAns = id => S.ans[id] != null && S.ans[id] !== '';
 
 function qBody(q, n, label = true) {
@@ -215,17 +253,18 @@ function render() {
   const input = isNum(q) ? numpad(q)
     : q.type === 'tita' || !q.options.length
     ? `<input class="tita" type="text" placeholder="Type your answer" value="${esc(S.ans[q.id] ?? '')}" oninput="typed(this.value)">`
-    : q.options.map((o, i) => `<label class="opt ${S.ans[q.id] === L[i] ? 'sel' : ''}"><input type="radio" name="o" ${S.ans[q.id] === L[i] ? 'checked' : ''} onchange="pick('${L[i]}')"><span class="bubble">${L[i]}</span><span class="otext">${esc(o)}</span></label>`).join('');
+    : q.options.map((o, i) => `<label class="opt ${S.ans[q.id] === L[i] ? 'sel' : ''}"><input type="radio" name="o" ${S.ans[q.id] === L[i] ? 'checked' : ''} onchange="pick('${L[i]}')"><span class="bubble">${L[i]}</span><span class="otext">${esc(o)}</span><kbd>[${L[i]}]</kbd></label>`).join('');
+  const mm = cfg.marking[q.type] || cfg.marking.mcq;
   app.innerHTML = `<div class="test">
   <div class="main"><div class="tabs">${tabs}</div>
-  <div class="card qcard"><div class="qhead"><span class="qno">Question ${n} <small>of ${qs.length}</small></span><span class="sec-tag">${esc(secName(cfg, q.sectionId))}</span>${S.mark[q.id] ? '<span class="flag">⚑ Marked</span>' : ''}</div>
+  <div class="card qcard"><div class="qhead"><span class="qno">Question ${String(n).padStart(2, '0')} <small>of ${qs.length}</small></span><span class="sec-tag">${esc(secName(cfg, q.sectionId))}</span>${S.mark[q.id] ? '<span class="flag">★ Marked</span>' : ''}<span class="mk">+${mm.correct} / ${mm.incorrect}</span></div>
     ${qBody(q, n)}<div class="opts">${input}</div></div>
   <div class="navbar"><button class="btn" onclick="go(${cur - 1})" ${cur ? '' : 'disabled'}>← Previous</button>
-    <div class="mid"><button class="btn ghost" onclick="clr()">Clear</button><button class="btn ghost" onclick="mk()">${S.mark[q.id] ? '⚑ Unmark' : '⚐ Mark for review'}</button></div>
+    <div class="mid"><button class="btn ghost" onclick="clr()">Clear</button><button class="btn ghost ${S.mark[q.id] ? 'cob' : ''}" onclick="mk()">${S.mark[q.id] ? '⚑ Unmark' : '⚐ Mark for review'}</button></div>
     <button class="btn primary" onclick="go(${cur + 1})" ${cur < qs.length - 1 ? '' : 'disabled'}>Next →</button></div>
   <p class="hint">Shortcuts: A–D select · ← → move · M mark</p></div>
-  <aside class="side card"><div class="stats"><div><b>${answered}</b><span>Answered</span></div><div><b>${qs.length - answered}</b><span>Left</span></div><div><b>${marked}</b><span>Marked</span></div></div>
-    <div class="bar"><i style="width:${Math.round(answered / qs.length * 100)}%"></i></div>${pal}
+  <aside class="side card"><div class="omr"><b>OMR ANSWER SHEET</b><span>FORM ${qs.length}-B</span></div><div class="stats"><div><b>${answered}</b><span>Answered</span></div><div><b>${qs.length - answered}</b><span>Left</span></div><div><b>${marked}</b><span>Marked</span></div></div>
+    <div class="bar"><i style="width:${Math.round(answered / qs.length * 100)}%"></i></div><div class="palbox">${pal}</div>
     <div class="legend"><span><i class="d ans"></i>Answered</span><span><i class="d mark"></i>Marked</span><span><i class="d"></i>Not visited</span></div>
     <button class="btn danger block" onclick="askSubmit()">Submit test</button></aside></div>`;
   renderMath();
@@ -256,12 +295,13 @@ const pick = l => { S.ans[S.qs[S.cur].id] = l; save(); render(); };
 const typed = v => { S.ans[S.qs[S.cur].id] = v.trim(); save(); };
 const clr = () => { delete S.ans[S.qs[S.cur].id]; save(); render(); };
 const mk = () => { const id = S.qs[S.cur].id; S.mark[id] = !S.mark[id]; save(); render(); };
-function askSubmit() {
-  const left = S.qs.filter(x => !isAns(x.id)).length;
-  if (confirm(left ? `${left} question(s) are unanswered. Submit anyway?` : 'Submit the test?')) submit();
+async function askSubmit() {
+  const left = S.qs.filter(x => !isAns(x.id)).length, m = S.qs.filter(x => S.mark[x.id]).length;
+  if (await ask({ kick: 'Dispatch confirmation', title: 'Submit answer sheet?', body: left ? `${left} question(s) are still unanswered. Once submitted, your responses are locked and scored.` : 'Once submitted, your responses are locked and scored.',
+    stats: [['Answered', S.qs.length - left], ['Marked', m], ['Left', left]], ok: 'Confirm & grade', cancel: 'Return to desk' })) { submit(); toast('Diagnostic dossier generated'); }
 }
 addEventListener('keydown', e => {
-  if (!S || S.done || /INPUT|TEXTAREA/.test(document.activeElement.tagName) && document.activeElement.type === 'text' && !document.activeElement.readOnly) return;
+  if (!S || S.done || !$('#modal').hidden || /INPUT|TEXTAREA/.test(document.activeElement.tagName) && document.activeElement.type === 'text' && !document.activeElement.readOnly) return;
   const q = S.qs[S.cur], k = e.key.toLowerCase();
   if (isNum(q)) { if (/^[0-9./]$/.test(e.key)) return numKey(e.key); if (e.key === 'Backspace') return numKey('⌫'); if (e.key === 'Delete') return numKey('C'); if (e.key === '-') return numKey('-'); }
   if (k === 'arrowright') go(S.cur + 1); else if (k === 'arrowleft') go(S.cur - 1); else if (k === 'm') mk();
@@ -329,8 +369,8 @@ function filt(f) {
   document.querySelector('.rlist').dataset.f = f;
   document.querySelectorAll('.pill').forEach(p => p.classList.toggle('on', p.dataset.f === f));
 }
-function retake() {
-  if (!confirm('Discard this result and start a fresh attempt?')) return;
+async function retake() {
+  if (!await ask({ kick: 'Retake', title: 'Start a fresh attempt?', body: 'This discards your current result for this paper.', ok: 'Discard & retake', cls: 'primary' })) return;
   delProg(S.examId, S.testId); delRes(S.examId, S.testId); route();
 }
 // Builds the PDF in the page and downloads it as <test-id>-analysis.pdf (e.g. snap-2020-test-1-analysis.pdf).
@@ -339,7 +379,16 @@ async function buildPdf(onProgress) {
   filt('all');
   const blocks = [...document.querySelectorAll('#report .hero-res, #report .notice, #report section.card, #report .rev-head h2, #report .rq')];
   // every block is wrapped in .pdfmode so the compact print styles apply to it
-  const wrap = el => { const w = document.createElement('div'); w.className = 'pdfmode'; w.appendChild(el.cloneNode(true)); return w; };
+  const wrap = el => {
+    const w = document.createElement('div'); w.className = 'pdfmode'; const c = el.cloneNode(true); w.appendChild(c);
+    // the score ring is an SVG styled by CSS; turn it into a self-contained image so html2canvas draws it correctly
+    c.querySelectorAll('.donut svg').forEach(svg => {
+      svg.setAttribute('xmlns', 'http://www.w3.org/2000/svg'); svg.setAttribute('width', 110); svg.setAttribute('height', 110);
+      svg.querySelectorAll('circle').forEach(ci => { const v = ci.classList.contains('val'); ci.setAttribute('fill', 'none'); ci.setAttribute('stroke', v ? '#D9381E' : '#d6d3cd'); ci.setAttribute('stroke-width', 10); });
+      const img = new Image(); img.src = 'data:image/svg+xml;charset=utf-8,' + encodeURIComponent(new XMLSerializer().serializeToString(svg)); img.style.cssText = 'width:110px;height:110px;display:block'; svg.replaceWith(img);
+    });
+    return w;
+  };
   const opt = { margin: [10, 8, 12, 8], image: { type: 'jpeg', quality: 0.9 }, jsPDF: { unit: 'mm', format: 'a4', orientation: 'portrait' },
     html2canvas: { scale: 1.5, useCORS: true, backgroundColor: '#ffffff', scrollX: 0, scrollY: 0 } };
   const shot = el => html2pdf().set(opt).from(wrap(el)).toCanvas().get('canvas');

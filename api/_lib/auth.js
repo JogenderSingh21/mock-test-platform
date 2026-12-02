@@ -1,4 +1,4 @@
-// Accounts: name + email + password. Users live in Blob (users/<id>.json); sessions are signed cookies.
+// Accounts: username + password (usernames are lowercase and unique). Users live in Blob (users/<id>.json); sessions are signed cookies.
 import crypto from 'node:crypto';
 import { readJSON, writeJSON, HttpError } from './store.js';
 
@@ -11,9 +11,11 @@ const secret = () => {
 const b64 = b => Buffer.from(b).toString('base64url');
 const hmac = data => crypto.createHmac('sha256', secret()).update(data).digest('base64url');
 
-export const normEmail = e => String(e || '').trim().toLowerCase();
-export const userId = email => crypto.createHash('sha256').update(normEmail(email)).digest('hex').slice(0, 32);
-export const isAdminEmail = email => !!process.env.ADMIN_EMAIL && normEmail(process.env.ADMIN_EMAIL) === normEmail(email);
+export const normUser = u => String(u || '').trim().toLowerCase();
+export const validUser = u => /^[a-z0-9][a-z0-9_.-]{2,23}$/.test(u);
+export const userId = username => crypto.createHash('sha256').update(normUser(username)).digest('hex').slice(0, 32);
+// ADMIN_EMAIL keeps its name; its value is now the admin's username
+export const isAdminUser = username => !!process.env.ADMIN_EMAIL && normUser(process.env.ADMIN_EMAIL) === normUser(username);
 
 export function hashPassword(pw) {
   const salt = crypto.randomBytes(16).toString('hex');
@@ -31,7 +33,7 @@ export const saveUser = u => writeJSON(`users/${u.uid}.json`, u);
 
 const cookieFlags = () => `; Path=/; HttpOnly; SameSite=Lax; Max-Age=${DAYS * 86400}${process.env.VERCEL ? '; Secure' : ''}`;
 export function startSession(res, user) {
-  const payload = b64(JSON.stringify({ uid: user.uid, name: user.name, email: user.email, exp: Date.now() + DAYS * 86400000 }));
+  const payload = b64(JSON.stringify({ uid: user.uid, username: user.username, exp: Date.now() + DAYS * 86400000 }));
   res.setHeader('Set-Cookie', `sid=${payload}.${hmac(payload)}${cookieFlags()}`);
 }
 export function endSession(res) {
@@ -47,7 +49,7 @@ export function getSession(req) {
   if (sig.length !== good.length || !crypto.timingSafeEqual(Buffer.from(sig), Buffer.from(good))) return null;
   try {
     const s = JSON.parse(Buffer.from(payload, 'base64url').toString('utf8'));
-    return s.exp > Date.now() ? { ...s, isAdmin: isAdminEmail(s.email) } : null;
+    return s.exp > Date.now() ? { ...s, isAdmin: isAdminUser(s.username) } : null;
   } catch { return null; }
 }
 export function requireUser(req) {

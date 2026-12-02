@@ -1,4 +1,4 @@
-// Admin-only content management (admin = the email in the ADMIN_EMAIL env var).
+// Admin-only content management (admin = the username in the ADMIN_EMAIL env var).
 //   POST /api/admin/upload?kind=test&exam=snap          body: test JSON  -> saves paper + lists it in the exam
 //   POST /api/admin/upload?kind=asset&path=assets/x/q1.png  body: raw image bytes
 //   POST /api/admin/upload?kind=exam                    body: exam config JSON -> saves it + lists it on the home page
