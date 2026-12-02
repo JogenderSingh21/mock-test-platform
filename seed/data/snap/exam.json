@@ -3,7 +3,7 @@
   "name": "SNAP",
   "fullName": "Symbiosis National Aptitude Test",
   "institute": "SIBM",
-  "durationMinutes": 60,
+  "durationMinutes": 80,
   "sectionTimed": false,
   "marking": {
     "mcq": {

@@ -8,7 +8,7 @@ const TOKEN = process.env.BLOB_READ_WRITE_TOKEN;
 const ACCESS = process.env.BLOB_ACCESS || 'private';
 const ROOT = process.cwd();
 const LOCAL = path.join(ROOT, '.data');
-export const usingBlob = !!TOKEN;
+export const usingBlob = !!(TOKEN || process.env.BLOB_STORE_ID); // BLOB_STORE_ID = Vercel's token-less (OIDC) connection
 
 export class HttpError extends Error { constructor(status, message) { super(message); this.status = status; } }
 

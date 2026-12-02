@@ -212,7 +212,8 @@ function render() {
     if (!idx.length) return '';
     return `<div class="pal-sec">${esc(secShort(s))}</div><div class="pal">${idx.map(i => { const x = qs[i]; return `<button class="${isAns(x.id) ? 'ans' : ''} ${S.mark[x.id] ? 'mark' : ''} ${i === cur ? 'cur' : ''}" onclick="go(${i})">${i + 1}</button>`; }).join('')}</div>`;
   }).join('');
-  const input = q.type === 'tita' || !q.options.length
+  const input = isNum(q) ? numpad(q)
+    : q.type === 'tita' || !q.options.length
     ? `<input class="tita" type="text" placeholder="Type your answer" value="${esc(S.ans[q.id] ?? '')}" oninput="typed(this.value)">`
     : q.options.map((o, i) => `<label class="opt ${S.ans[q.id] === L[i] ? 'sel' : ''}"><input type="radio" name="o" ${S.ans[q.id] === L[i] ? 'checked' : ''} onchange="pick('${L[i]}')"><span class="bubble">${L[i]}</span><span class="otext">${esc(o)}</span></label>`).join('');
   app.innerHTML = `<div class="test">
@@ -229,6 +230,27 @@ function render() {
     <button class="btn danger block" onclick="askSubmit()">Submit test</button></aside></div>`;
   renderMath();
 }
+// Number-answer (type-in) questions use an on-screen keypad instead of the device keyboard.
+// A question counts as numeric when it sets "numeric": true, or (if not set) when its answer looks like a number / fraction.
+const isNum = q => (q.type === 'tita' || !q.options.length) && (q.numeric ?? /^-?[\d.,/]+$/.test(String(q.answer ?? '')));
+function numpad(q) {
+  const key = k => `<button type="button" class="nk ${k === '⌫' || k === 'C' ? 'fn' : ''}" onclick="numKey('${k}')">${k}</button>`;
+  return `<div class="numwrap"><input class="tita num" type="text" readonly inputmode="none" aria-label="Your answer" placeholder="Tap the keypad" value="${esc(S.ans[q.id] ?? '')}">
+    <div class="numpad">${['7', '8', '9', '⌫', '4', '5', '6', 'C', '1', '2', '3', '±', '0', '.', '/', '-'].map(key).join('')}</div></div>`;
+}
+function numKey(k) {
+  if (!S || S.done) return;
+  const id = S.qs[S.cur].id; let v = String(S.ans[id] ?? '');
+  if (k === '⌫') v = v.slice(0, -1);
+  else if (k === 'C') v = '';
+  else if (k === '±') v = v.startsWith('-') ? v.slice(1) : '-' + v;
+  else if (k === '-') { if (!v) v = '-'; }
+  else if (k === '.') { if (!v.split('/').pop().includes('.')) v += (v === '' || v === '-' || v.endsWith('/') ? '0.' : '.'); }
+  else if (k === '/') { if (v && !v.includes('/') && /\d$/.test(v)) v += '/'; }
+  else if (v.length < 12) v += k;
+  if (v) S.ans[id] = v; else delete S.ans[id];
+  save(); render();
+}
 const go = i => { if (S && !S.done && i >= 0 && i < S.qs.length) { S.cur = i; save(); render(); } };
 const pick = l => { S.ans[S.qs[S.cur].id] = l; save(); render(); };
 const typed = v => { S.ans[S.qs[S.cur].id] = v.trim(); save(); };
@@ -239,8 +261,9 @@ function askSubmit() {
   if (confirm(left ? `${left} question(s) are unanswered. Submit anyway?` : 'Submit the test?')) submit();
 }
 addEventListener('keydown', e => {
-  if (!S || S.done || /INPUT|TEXTAREA/.test(document.activeElement.tagName) && document.activeElement.type === 'text') return;
+  if (!S || S.done || /INPUT|TEXTAREA/.test(document.activeElement.tagName) && document.activeElement.type === 'text' && !document.activeElement.readOnly) return;
   const q = S.qs[S.cur], k = e.key.toLowerCase();
+  if (isNum(q)) { if (/^[0-9./]$/.test(e.key)) return numKey(e.key); if (e.key === 'Backspace') return numKey('⌫'); if (e.key === 'Delete') return numKey('C'); if (e.key === '-') return numKey('-'); }
   if (k === 'arrowright') go(S.cur + 1); else if (k === 'arrowleft') go(S.cur - 1); else if (k === 'm') mk();
   else if (q.options.length && 'abcdef'.includes(k) && k.length === 1 && L.indexOf(k.toUpperCase()) < q.options.length) pick(k.toUpperCase());
 });
