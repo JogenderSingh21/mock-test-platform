@@ -16,6 +16,9 @@ async function init() {
   if (!me.user.isAdmin) { $('#adm').innerHTML = '<div class="card">This page is only for the admin account (set <b>ADMIN_EMAIL</b> on the server).</div>'; return; }
   let exams = []; try { exams = await (await fetch('/api/content?path=data/exams.json', { credentials: 'same-origin' })).json(); } catch { }
   $('#adm').innerHTML = `
+  <div class="card"><h2>Manage existing exams &amp; papers</h2><p class="muted">View, download or make small edits to an exam config or a paper (fix a typo, change the duration or marking, correct an answer). Large changes: download, edit offline, then re-upload below.</p>
+    <div class="row"><select id="mexam" onchange="loadManage()">${exams.map(e => `<option value="${e.id}">${e.name}</option>`).join('')}</select><button class="btn small" onclick="loadManage()">↻ Refresh</button></div>
+    <div id="manage" class="muted">Loading…</div></div>
   <div class="card"><h2>1 · Upload a paper</h2><p class="muted">A test JSON file (same format as the existing papers). It is saved and listed under the chosen exam automatically.</p>
     <div class="row"><select id="exam">${exams.map(e => `<option value="${e.id}">${e.name}</option>`).join('')}</select><input type="file" id="testFile" accept=".json,application/json" multiple></div>
     <button class="btn primary" onclick="upTest()">Upload paper(s)</button><pre id="o1"></pre></div>
@@ -24,7 +27,51 @@ async function init() {
     <button class="btn primary" onclick="upImgs()">Upload figures</button><pre id="o2"></pre></div>
   <div class="card"><h2>3 · Add or update an exam</h2><p class="muted">An <code>exam.json</code> file (id, name, durationMinutes, marking, sections). Existing papers listed under it are kept.</p>
     <div class="row"><input type="file" id="examFile" accept=".json,application/json"></div>
-    <button class="btn primary" onclick="upExam()">Upload exam</button><pre id="o3"></pre></div>`;
+    <button class="btn primary" onclick="upExam()">Upload exam</button><pre id="o3"></pre></div>
+  <div id="editor" class="modal" hidden><div class="card modal-in"><h2 id="edTitle"></h2><p class="muted" id="edHint"></p>
+    <textarea id="edText" spellcheck="false"></textarea><div class="err" id="edErr"></div>
+    <div class="row"><button class="btn primary" onclick="saveEdit()">Save changes</button><button class="btn" onclick="closeEdit()">Cancel</button></div></div></div>`;
+  loadManage();
+}
+
+/* ---------- view / download / edit ---------- */
+const getText = async path => { const r = await fetch('/api/content?all=1&path=' + encodeURIComponent(path), { credentials: 'same-origin', cache: 'no-store' }); if (!r.ok) throw new Error((await r.json().catch(() => ({}))).error || r.statusText); return r.text(); };
+let editing = null;
+async function loadManage() {
+  const id = $('#mexam').value; if (!id) { $('#manage').textContent = 'No exams yet.'; return; }
+  try {
+    const cfg = JSON.parse(await getText(`data/${id}/exam.json`));
+    $('#manage').innerHTML = `<div class="mrow"><div><b>${cfg.name}</b> <span class="muted">exam config · ${cfg.durationMinutes} min · ${cfg.sections.length} sections</span></div>
+      <div class="mbtns"><button class="btn small" onclick="dl('data/${id}/exam.json','${id}-exam.json')">⬇ Download</button><button class="btn small" onclick="openEdit('exam','${id}')">✎ View / edit</button></div></div>
+      <h3 style="margin:16px 0 6px">Papers (${(cfg.tests || []).length})</h3>
+      ${(cfg.tests || []).map(t => `<div class="mrow ${t.hidden ? 'is-hidden' : ''}"><div>${t.title} <span class="muted">${t.id}</span> ${t.hidden ? '<span class="chip ai">Hidden from users</span>' : ''}</div>
+        <div class="mbtns"><button class="btn small" onclick="dl('data/${id}/${t.file}','${t.id}.json')">⬇ Download</button><button class="btn small" onclick="openEdit('test','${id}','${t.id}','${t.file}')">✎ View / edit</button><button class="btn small ghost" onclick="setHidden('${id}','${t.id}',${t.hidden ? 0 : 1})">${t.hidden ? '👁 Show' : '🙈 Hide'}</button></div></div>`).join('') || '<p class="muted">No papers yet.</p>'}`;
+  } catch (e) { $('#manage').textContent = 'Could not load: ' + e.message; }
+}
+async function dl(path, name) {
+  try { const a = document.createElement('a'); a.href = URL.createObjectURL(new Blob([await getText(path)], { type: 'application/json' })); a.download = name; a.click(); setTimeout(() => URL.revokeObjectURL(a.href), 2000); }
+  catch (e) { alert('Download failed: ' + e.message); }
+}
+async function openEdit(kind, exam, id, file) {
+  try {
+    const path = kind === 'exam' ? `data/${exam}/exam.json` : `data/${exam}/${file}`;
+    editing = { kind, exam };
+    $('#edTitle').textContent = (kind === 'exam' ? 'Exam config: ' : 'Paper: ') + (id || exam);
+    $('#edHint').textContent = kind === 'exam' ? 'Edit the JSON, then save. Keep id, sections and marking valid; the "tests" list is managed when you upload papers.' : 'Edit the JSON, then save. The paper id must stay the same, and every sectionId must exist in the exam.';
+    $('#edText').value = JSON.stringify(JSON.parse(await getText(path)), null, 2); $('#edErr').textContent = '';
+    $('#editor').hidden = false;
+  } catch (e) { alert('Could not open: ' + e.message); }
+}
+const closeEdit = () => { $('#editor').hidden = true; editing = null; };
+async function saveEdit() {
+  let obj; try { obj = JSON.parse($('#edText').value); } catch (e) { return $('#edErr').textContent = 'Not valid JSON: ' + e.message; }
+  try {
+    const url = editing.kind === 'exam' ? '/api/admin/upload?kind=exam' : `/api/admin/upload?kind=test&exam=${encodeURIComponent(editing.exam)}`;
+    await post(url, JSON.stringify(obj), 'application/json'); closeEdit(); loadManage();
+  } catch (e) { $('#edErr').textContent = e.message; }
+}
+async function setHidden(exam, id, hide) {
+  try { await post(`/api/admin/upload?kind=hide-test&exam=${exam}&id=${id}&hidden=${hide}`, '{}', 'application/json'); loadManage(); } catch (e) { alert(e.message); }
 }
 async function upTest() {
   const files = [...$('#testFile').files]; if (!files.length) return log('#o1', 'Choose at least one file', false);

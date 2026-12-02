@@ -2,7 +2,7 @@
 //   POST /api/admin/upload?kind=test&exam=snap          body: test JSON  -> saves paper + lists it in the exam
 //   POST /api/admin/upload?kind=asset&path=assets/x/q1.png  body: raw image bytes
 //   POST /api/admin/upload?kind=exam                    body: exam config JSON -> saves it + lists it on the home page
-//   POST /api/admin/upload?kind=remove-test&exam=snap&id=snap-2020-test-1   -> unlists a paper
+//   POST /api/admin/upload?kind=hide-test&exam=snap&id=snap-2020-test-1&hidden=1   -> hides (hidden=1) or shows (hidden=0) a paper; nothing is deleted
 import { route, send, query, readBody } from '../_lib/http.js';
 import { requireAdmin } from '../_lib/auth.js';
 import { readContent, writeBuf, writeJSON, HttpError } from '../_lib/store.js';
@@ -33,7 +33,9 @@ export default route(['POST'], async (req, res) => {
     const bad = t.questions.find(x => !x.id || !x.text || !secs.has(x.sectionId));
     if (bad) throw new HttpError(400, `Question "${bad.id || '?'}" is missing id/text or has an unknown sectionId`);
     await writeJSON(`content/data/${q.exam}/tests/${t.id}.json`, t);
+    const old = (cfg.tests || []).find(x => x.id === t.id);
     const entry = { id: t.id, title: t.title, year: t.year || null, file: `tests/${t.id}.json` };
+    if (old && old.hidden) entry.hidden = true;           // re-uploading a hidden paper keeps it hidden
     cfg.tests = (cfg.tests || []).filter(x => x.id !== t.id).concat(entry);
     await writeJSON(`content/data/${q.exam}/exam.json`, cfg);
     return send(res, 200, { ok: true, test: entry, total: t.questions.length });
@@ -49,13 +51,14 @@ export default route(['POST'], async (req, res) => {
     await writeJSON('content/data/exams.json', reg);
     return send(res, 200, { ok: true, exam: c.id });
   }
-  if (q.kind === 'remove-test') {
+  if (q.kind === 'hide-test') {
     if (!ID.test(q.exam || '') || !ID.test(q.id || '')) throw new HttpError(400, 'Bad id');
     const cfg = await jsonOf(`data/${q.exam}/exam.json`);
-    if (!cfg) throw new HttpError(404, 'Unknown exam');
-    cfg.tests = (cfg.tests || []).filter(x => x.id !== q.id);
+    const t = cfg && (cfg.tests || []).find(x => x.id === q.id);
+    if (!t) throw new HttpError(404, 'Unknown paper');
+    if (q.hidden === '1') t.hidden = true; else delete t.hidden;
     await writeJSON(`content/data/${q.exam}/exam.json`, cfg);
-    return send(res, 200, { ok: true });
+    return send(res, 200, { ok: true, hidden: !!t.hidden });
   }
   throw new HttpError(400, 'Unknown kind');
 });
