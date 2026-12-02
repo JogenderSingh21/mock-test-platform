@@ -1,0 +1,1084 @@
+{
+  "examId": "snap",
+  "id": "snap-2025-test-1",
+  "title": "SNAP 2025 Test 1 (AI-completed)",
+  "year": 2025,
+  "sets": [
+    {
+      "id": "set-rc",
+      "content": "Cities that adopted congestion pricing saw traffic fall by roughly a fifth within a year. Critics feared that businesses would suffer, but retail footfall barely changed, and the revenue raised paid for better bus services. The policy's success, however, depended on public transport being good enough to offer an alternative; where it was not, residents simply paid the charge and kept driving.",
+      "images": [],
+      "generated": true
+    }
+  ],
+  "questions": [
+    {
+      "id": "ge-01",
+      "sectionId": "ge",
+      "number": 1,
+      "type": "mcq",
+      "setId": null,
+      "text": "The political opinion piece in the newspaper was a ____ critique of the government’s foreign policy, aiming to ____ a strong public reaction.",
+      "images": [],
+      "options": [
+        "forthright – elicit",
+        "illicit - elicit",
+        "illicit - illicit",
+        "explicit - elicit"
+      ],
+      "answer": null,
+      "explanation": null
+    },
+    {
+      "id": "ge-02",
+      "sectionId": "ge",
+      "number": 2,
+      "type": "mcq",
+      "setId": null,
+      "text": "The policy was considered a resounding success by almost all economic analysts. Identify the part of speech of ’resounding’.",
+      "images": [],
+      "options": [
+        "Noun",
+        "Gerund",
+        "Adverb",
+        "Adjective"
+      ],
+      "answer": null,
+      "explanation": null
+    },
+    {
+      "id": "ge-03",
+      "sectionId": "ge",
+      "number": 3,
+      "type": "mcq",
+      "setId": null,
+      "text": "During the annual board meeting in Kolkata, a major ____ was the company’s lackluster performance in overseas markets.",
+      "images": [],
+      "options": [
+        "talking point",
+        "point of talk",
+        "talk point",
+        "breaking point"
+      ],
+      "answer": null,
+      "explanation": null
+    },
+    {
+      "id": "ge-04",
+      "sectionId": "ge",
+      "number": 4,
+      "type": "mcq",
+      "setId": null,
+      "text": "The startup pitch was a disorganized mess of disconnected ideas. The presentation was a train wreck from the very first slide. Identify the figure of speech.",
+      "images": [],
+      "options": [
+        "Metaphor",
+        "Hyperbole",
+        "Simile",
+        "Personification"
+      ],
+      "answer": null,
+      "explanation": null
+    },
+    {
+      "id": "ge-05",
+      "sectionId": "ge",
+      "number": 5,
+      "type": "mcq",
+      "setId": null,
+      "text": "The CEO’s perspicacious analysis of market trends allowed the company to pivot its strategy before competitors, securing an advantage. Identify the Synonym.",
+      "images": [],
+      "options": [
+        "superficial",
+        "ambiguous",
+        "astute",
+        "obstinate"
+      ],
+      "answer": null,
+      "explanation": null
+    },
+    {
+      "id": "ge-06",
+      "sectionId": "ge",
+      "number": 6,
+      "type": "mcq",
+      "setId": null,
+      "text": "Choose the word closest in meaning to 'EPHEMERAL'.",
+      "images": [],
+      "options": [
+        "Short-lived",
+        "Eternal",
+        "Fragile",
+        "Obscure"
+      ],
+      "answer": "A",
+      "explanation": "Ephemeral means lasting for a very short time.",
+      "generated": true
+    },
+    {
+      "id": "ge-07",
+      "sectionId": "ge",
+      "number": 7,
+      "type": "mcq",
+      "setId": null,
+      "text": "Choose the word opposite in meaning to 'BENEVOLENT'.",
+      "images": [],
+      "options": [
+        "Kind",
+        "Malevolent",
+        "Generous",
+        "Gentle"
+      ],
+      "answer": "B",
+      "explanation": "Benevolent means well-meaning and kind; its opposite is malevolent.",
+      "generated": true
+    },
+    {
+      "id": "ge-08",
+      "sectionId": "ge",
+      "number": 8,
+      "type": "mcq",
+      "setId": null,
+      "text": "Identify the segment with an error: Neither of the two candidates (a) were (b) qualified for the post (c). If there is no error, choose D.",
+      "images": [],
+      "options": [
+        "a",
+        "b",
+        "c",
+        "No error"
+      ],
+      "answer": "B",
+      "explanation": "'Neither' takes a singular verb: 'was qualified'.",
+      "generated": true
+    },
+    {
+      "id": "ge-09",
+      "sectionId": "ge",
+      "number": 9,
+      "type": "mcq",
+      "setId": null,
+      "text": "Fill in the blank: She is senior ____ me by two years.",
+      "images": [],
+      "options": [
+        "to",
+        "than",
+        "from",
+        "with"
+      ],
+      "answer": "A",
+      "explanation": "'Senior' takes the preposition 'to'.",
+      "generated": true
+    },
+    {
+      "id": "ge-10",
+      "sectionId": "ge",
+      "number": 10,
+      "type": "mcq",
+      "setId": null,
+      "text": "Choose the meaning of the idiom 'to bite the bullet'.",
+      "images": [],
+      "options": [
+        "To face a painful situation with courage",
+        "To eat very quickly",
+        "To avoid a conflict",
+        "To speak rudely"
+      ],
+      "answer": "A",
+      "explanation": "It means to endure something unpleasant bravely.",
+      "generated": true
+    },
+    {
+      "id": "ge-11",
+      "sectionId": "ge",
+      "number": 11,
+      "type": "mcq",
+      "setId": null,
+      "text": "One word for 'a person who can speak two languages fluently':",
+      "images": [],
+      "options": [
+        "Bilingual",
+        "Polyglot",
+        "Linguist",
+        "Orator"
+      ],
+      "answer": "A",
+      "explanation": "Bilingual refers specifically to two languages.",
+      "generated": true
+    },
+    {
+      "id": "ge-12",
+      "sectionId": "ge",
+      "number": 12,
+      "type": "mcq",
+      "setId": null,
+      "text": "Choose the correctly spelt word.",
+      "images": [],
+      "options": [
+        "Occurrence",
+        "Occurence",
+        "Ocurrence",
+        "Occurrance"
+      ],
+      "answer": "A",
+      "explanation": "Correct spelling: occurrence.",
+      "generated": true
+    },
+    {
+      "id": "ge-13",
+      "sectionId": "ge",
+      "number": 13,
+      "type": "mcq",
+      "setId": null,
+      "text": "Choose the correct passive form of: 'The manager approved the proposal.'",
+      "images": [],
+      "options": [
+        "The proposal was approved by the manager.",
+        "The proposal is approved by the manager.",
+        "The proposal has approved by the manager.",
+        "The manager was approved by the proposal."
+      ],
+      "answer": "A",
+      "explanation": "Simple past active becomes 'was + past participle'.",
+      "generated": true
+    },
+    {
+      "id": "ge-14",
+      "sectionId": "ge",
+      "number": 14,
+      "type": "mcq",
+      "setId": "set-rc",
+      "text": "What is the main idea of the passage?",
+      "images": [],
+      "options": [
+        "Congestion pricing works best when good public transport exists as an alternative",
+        "Congestion pricing always ruins local businesses",
+        "Cities should stop investing in bus services",
+        "Traffic cannot be reduced by any policy"
+      ],
+      "answer": "A",
+      "explanation": "The last sentence makes the success conditional on good public transport.",
+      "generated": true
+    },
+    {
+      "id": "ge-15",
+      "sectionId": "ge",
+      "number": 15,
+      "type": "mcq",
+      "setId": "set-rc",
+      "text": "According to the passage, what happened to retail footfall after congestion pricing?",
+      "images": [],
+      "options": [
+        "It barely changed",
+        "It fell by a fifth",
+        "It doubled",
+        "It could not be measured"
+      ],
+      "answer": "A",
+      "explanation": "The passage states that retail footfall barely changed.",
+      "generated": true
+    },
+    {
+      "id": "qdi-01",
+      "sectionId": "qdi",
+      "number": 16,
+      "type": "mcq",
+      "setId": null,
+      "text": "The sum of first n terms of an A.P. is $S_n = n^2 + 4n$. Find the 10th term.",
+      "images": [],
+      "options": [
+        "32",
+        "23",
+        "46",
+        "18"
+      ],
+      "answer": null,
+      "explanation": null
+    },
+    {
+      "id": "qdi-02",
+      "sectionId": "qdi",
+      "number": 17,
+      "type": "mcq",
+      "setId": null,
+      "text": "If Tan$\\theta$ + Cot$\\theta$ = 4, find Tan$^2\\theta$ + Cot$^2\\theta$.",
+      "images": [],
+      "options": [
+        "14",
+        "16",
+        "20",
+        "8"
+      ],
+      "answer": null,
+      "explanation": null
+    },
+    {
+      "id": "qdi-05",
+      "sectionId": "qdi",
+      "number": 18,
+      "type": "mcq",
+      "setId": null,
+      "text": "A committee of 3 is to be formed from 5 men and 4 women. It must contain exactly 2 men and 1 woman. How many ways can it be done?",
+      "images": [],
+      "options": [
+        "30",
+        "50",
+        "20",
+        "40"
+      ],
+      "answer": null,
+      "explanation": null
+    },
+    {
+      "id": "qdi-06",
+      "sectionId": "qdi",
+      "number": 19,
+      "type": "mcq",
+      "setId": null,
+      "text": "Find a number that leaves remainder 3 when divided by 7, and 2 when divided by 5.",
+      "images": [],
+      "options": [
+        "22",
+        "38",
+        "17",
+        "24"
+      ],
+      "answer": null,
+      "explanation": null
+    },
+    {
+      "id": "qdi-07",
+      "sectionId": "qdi",
+      "number": 20,
+      "type": "mcq",
+      "setId": null,
+      "text": "If log$_{10}$(5) = a and log$_{10}$(3) = b, express log$_{10}$(75) in terms of a & b.",
+      "images": [],
+      "options": [
+        "b-a",
+        "2a+b",
+        "a+2b",
+        "a-b"
+      ],
+      "answer": null,
+      "explanation": null
+    },
+    {
+      "id": "qdi-08",
+      "sectionId": "qdi",
+      "number": 21,
+      "type": "mcq",
+      "setId": null,
+      "text": "Find log$_5$(125) + log$_2$(1/16)",
+      "images": [],
+      "options": [
+        "0",
+        "1",
+        "2",
+        "-1"
+      ],
+      "answer": null,
+      "explanation": null
+    },
+    {
+      "id": "qdi-09",
+      "sectionId": "qdi",
+      "number": 22,
+      "type": "mcq",
+      "setId": null,
+      "text": "Find x-intercepts of y = x$^2$ - 4x + 3.",
+      "images": [],
+      "options": [
+        "(0,1) & (0,3)",
+        "(1,0) & (3,0)",
+        "(1,0) & (2,0)",
+        "(0,2) & (0,3)"
+      ],
+      "answer": null,
+      "explanation": null
+    },
+    {
+      "id": "qdi-10",
+      "sectionId": "qdi",
+      "number": 23,
+      "type": "mcq",
+      "setId": null,
+      "text": "In an MBA entrance exam, 55% failed in QA, & 45% failed in VA, and 25% pass in both QA & VA. Find the % of students who failed in both the subjects.",
+      "images": [],
+      "options": [
+        "15%",
+        "20%",
+        "25%",
+        "30%"
+      ],
+      "answer": null,
+      "explanation": null
+    },
+    {
+      "id": "qdi-11",
+      "sectionId": "qdi",
+      "number": 24,
+      "type": "mcq",
+      "setId": null,
+      "text": "A shopkeeper marks up the price by 25% and then gives a discount of 20%. If Cost price is Rs. 800, find the Selling Price.",
+      "images": [],
+      "options": [
+        "780",
+        "820",
+        "840",
+        "800"
+      ],
+      "answer": null,
+      "explanation": null
+    },
+    {
+      "id": "qdi-12",
+      "sectionId": "qdi",
+      "number": 25,
+      "type": "mcq",
+      "setId": null,
+      "text": "In a Geometric Progression, 3$^{rd}$ term is 12, and 6$^{th}$ term is 96. Find sum of first 5 terms.",
+      "images": [],
+      "options": [
+        "93",
+        "186",
+        "248",
+        "124"
+      ],
+      "answer": null,
+      "explanation": null
+    },
+    {
+      "id": "qdi-13",
+      "sectionId": "qdi",
+      "number": 26,
+      "type": "mcq",
+      "setId": null,
+      "text": "A certain sum of money, invested at certain rate of Compound Interest, compounded annually, Amounts to Rs.8820 in 2 yrs and Rs. 9261 in 3 yrs. Find the Principal.",
+      "images": [],
+      "options": [
+        "8200",
+        "7800",
+        "7500",
+        "8000"
+      ],
+      "answer": null,
+      "explanation": null
+    },
+    {
+      "id": "qdi-14",
+      "sectionId": "qdi",
+      "number": 27,
+      "type": "mcq",
+      "setId": null,
+      "text": "Priya is organizing seating arrangements for a panel discussion in Mumbai. She has 6 panelists: 2 men & 4 women. They need to be seated in a row such that no two men sit together. In how many ways can this seating arrangement be made?",
+      "images": [],
+      "options": [
+        "576",
+        "480",
+        "288",
+        "144"
+      ],
+      "answer": null,
+      "explanation": null
+    },
+    {
+      "id": "qdi-16",
+      "sectionId": "qdi",
+      "number": 28,
+      "type": "tita",
+      "setId": null,
+      "text": "The sides of a triangle are 13, 14, 15. Find the area.",
+      "images": [],
+      "options": [],
+      "answer": null,
+      "explanation": null
+    },
+    {
+      "id": "qdi-17",
+      "sectionId": "qdi",
+      "number": 29,
+      "type": "mcq",
+      "setId": null,
+      "text": "Log$_2$(x) + log$_2$(x-2) = 3",
+      "images": [],
+      "options": [
+        "2",
+        "3",
+        "4",
+        "5"
+      ],
+      "answer": null,
+      "explanation": null
+    },
+    {
+      "id": "qdi-18",
+      "sectionId": "qdi",
+      "number": 30,
+      "type": "tita",
+      "setId": null,
+      "text": "Difference between SI and CI for 2 year @ 10% is Rs. 150. Find the principal.",
+      "images": [],
+      "options": [],
+      "answer": null,
+      "explanation": null
+    },
+    {
+      "id": "qdi-19",
+      "sectionId": "qdi",
+      "number": 31,
+      "type": "mcq",
+      "setId": null,
+      "text": "A can do a work in 12 days and B in 18 days. if they start work together, and after 2 days B leaves then how many days will it take for the work to get completed?",
+      "images": [],
+      "options": [
+        "7",
+        "8.66",
+        "9",
+        "10.66"
+      ],
+      "answer": null,
+      "explanation": null
+    },
+    {
+      "id": "qdi-20",
+      "sectionId": "qdi",
+      "number": 32,
+      "type": "tita",
+      "setId": null,
+      "text": "A Train, going at speed of 72 km/h, passes a station (160 meter long) in 18 second. In how much time the train can Cross a man standing on the station?",
+      "images": [],
+      "options": [],
+      "answer": null,
+      "explanation": null
+    },
+    {
+      "id": "qdi-21",
+      "sectionId": "qdi",
+      "number": 33,
+      "type": "mcq",
+      "setId": null,
+      "text": "A cylinder has base radius of 7 m and height of 1 m. How much water can it hold? (given: 1000 lt = 1 m$^3$)",
+      "images": [],
+      "options": [
+        "2,20,000 lt.",
+        "2,15,000 lt.",
+        "1,54,000 lt.",
+        "1,68,000 lt."
+      ],
+      "answer": null,
+      "explanation": null
+    },
+    {
+      "id": "qdi-22",
+      "sectionId": "qdi",
+      "number": 34,
+      "type": "mcq",
+      "setId": null,
+      "text": "The average of 5 numbers is 24. If one number is removed, the average of the remaining numbers becomes 22. What is the number removed?",
+      "images": [],
+      "options": [
+        "28",
+        "30",
+        "32",
+        "34"
+      ],
+      "answer": "C",
+      "explanation": "Sum = 120; remaining sum = 88; removed = 32.",
+      "generated": true
+    },
+    {
+      "id": "qdi-23",
+      "sectionId": "qdi",
+      "number": 35,
+      "type": "mcq",
+      "setId": null,
+      "text": "A 150 m long train passes a pole in 10 seconds. Its speed in km/h is:",
+      "images": [],
+      "options": [
+        "45",
+        "54",
+        "60",
+        "72"
+      ],
+      "answer": "B",
+      "explanation": "Speed = 15 m/s = 15 × 18/5 = 54 km/h.",
+      "generated": true
+    },
+    {
+      "id": "alr-01",
+      "sectionId": "alr",
+      "number": 36,
+      "type": "mcq",
+      "setId": null,
+      "text": "Find the next number in the series: 5, 6, 14, 45, 184, ?",
+      "images": [],
+      "options": [
+        "845",
+        "755",
+        "965",
+        "925"
+      ],
+      "answer": null,
+      "explanation": null
+    },
+    {
+      "id": "alr-02",
+      "sectionId": "alr",
+      "number": 37,
+      "type": "mcq",
+      "setId": null,
+      "text": "Sculptor : Chisel :: Author : ?",
+      "images": [],
+      "options": [
+        "Pen",
+        "Reader",
+        "Paper",
+        "Book"
+      ],
+      "answer": null,
+      "explanation": null
+    },
+    {
+      "id": "alr-03",
+      "sectionId": "alr",
+      "number": 38,
+      "type": "mcq",
+      "setId": null,
+      "text": "Find the angle between clock hands at 3:40 PM.",
+      "images": [],
+      "options": [
+        "50°",
+        "130°",
+        "120°",
+        "140°"
+      ],
+      "answer": null,
+      "explanation": null
+    },
+    {
+      "id": "alr-04",
+      "sectionId": "alr",
+      "number": 39,
+      "type": "mcq",
+      "setId": null,
+      "text": "I. Govt increased import duty on electronics.\nII. Prices of locally made electronics remain unchanged.",
+      "images": [],
+      "options": [
+        "Statement I is the cause, and Statement II is its effect.",
+        "Statement II is the cause, and Statement I is its effect.",
+        "Both I and II are Ind. causes",
+        "Both I and II are effects of independent causes"
+      ],
+      "answer": null,
+      "explanation": null
+    },
+    {
+      "id": "alr-05",
+      "sectionId": "alr",
+      "number": 40,
+      "type": "mcq",
+      "setId": null,
+      "text": "ARMORY : WEAPONS :: ?",
+      "images": [],
+      "options": [
+        "Hospital : Patients",
+        "Bank : Loans",
+        "Aviary : Fishes",
+        "Warehouse : Merchandise"
+      ],
+      "answer": null,
+      "explanation": null
+    },
+    {
+      "id": "alr-06",
+      "sectionId": "alr",
+      "number": 41,
+      "type": "mcq",
+      "setId": null,
+      "text": "8 people A - H are sitting in line facing north.\nI. D sits immediate to the right of A.\nII. E sits at the left end.\nIII. C sits 3$^{rd}$ to the left of D.\nIV. B sits immediate right of E.\nV. H, B & G sits together with H in middle.\nVI. F sits immediately left of A.\nWhich of the following is the correct arrangement?",
+      "images": [],
+      "options": [
+        "EBHGCEAD",
+        "EAHDB GFC",
+        "ACGDHBFC",
+        "EBHGCFAD"
+      ],
+      "answer": null,
+      "explanation": null
+    },
+    {
+      "id": "alr-07",
+      "sectionId": "alr",
+      "number": 42,
+      "type": "mcq",
+      "setId": null,
+      "text": "In a certain coding language:\n’Study for exam’ → Pa Co Ta\n’Exam is tough’ → ga ni sa\n’study tough subject’ → lo sa ma\nFind the code for ’tough’.",
+      "images": [],
+      "options": [
+        "Lo",
+        "Sa",
+        "Ma",
+        "None of these"
+      ],
+      "answer": null,
+      "explanation": null
+    },
+    {
+      "id": "alr-08",
+      "sectionId": "alr",
+      "number": 43,
+      "type": "mcq",
+      "setId": null,
+      "text": "Find the next term in the series: A1C, D4F, G9I, J16L, ?",
+      "images": [],
+      "options": [
+        "L26P",
+        "M25P",
+        "N25O",
+        "M25O"
+      ],
+      "answer": null,
+      "explanation": null
+    },
+    {
+      "id": "alr-09",
+      "sectionId": "alr",
+      "number": 44,
+      "type": "mcq",
+      "setId": null,
+      "text": "A person’s birthday on 21$^{st}$ July was on Wednesday. On what day will the Christmas fall in the same year?",
+      "images": [],
+      "options": [
+        "Monday",
+        "Tuesday",
+        "Wednesday",
+        "Saturday"
+      ],
+      "answer": null,
+      "explanation": null
+    },
+    {
+      "id": "alr-10",
+      "sectionId": "alr",
+      "number": 45,
+      "type": "mcq",
+      "setId": null,
+      "text": "Statements:\nOnly a few rivers are oceans.\nAll oceans are seas.\nAll seas are oceans.\nConclusion:\nI. Some rivers are seas is a possibility.\nII. All rivers are seas is a possibility.",
+      "images": [],
+      "options": [
+        "Only I follows",
+        "Only II follows",
+        "Both I and II follow",
+        "Neither I nor II follows"
+      ],
+      "answer": null,
+      "explanation": null,
+      "converted": "Originally had no options; standard 4 options added."
+    },
+    {
+      "id": "alr-11",
+      "sectionId": "alr",
+      "number": 46,
+      "type": "mcq",
+      "setId": null,
+      "text": "4 Pilots L, M, N, O flew in F-16, F-22, F-35, SU-57. They finished on rank 1 to 4.\nFollowing is known:\n1) O finished 2 ranks below L.\n2) F-35 pilot finished immediately before M.\n3) N finished 2$^{nd}$ flying F-16.\n4) L did not fly SU-57.\nFind who flew F-22?",
+      "images": [],
+      "options": [
+        "M",
+        "L",
+        "N",
+        "O"
+      ],
+      "answer": null,
+      "explanation": null
+    },
+    {
+      "id": "alr-12",
+      "sectionId": "alr",
+      "number": 47,
+      "type": "mcq",
+      "setId": null,
+      "text": "Find next number in: 7, 8, 12, 21, 37, ?",
+      "images": [],
+      "options": [
+        "66",
+        "59",
+        "62",
+        "64"
+      ],
+      "answer": null,
+      "explanation": null
+    },
+    {
+      "id": "alr-13",
+      "sectionId": "alr",
+      "number": 48,
+      "type": "mcq",
+      "setId": null,
+      "text": "A is father of B. C is daughter of B. D is brother of B. E is son of C. How is A related to E?",
+      "images": [],
+      "options": [
+        "Brother",
+        "Grandfather",
+        "Uncle",
+        "Great Grandfather"
+      ],
+      "answer": null,
+      "explanation": null
+    },
+    {
+      "id": "alr-14",
+      "sectionId": "alr",
+      "number": 49,
+      "type": "mcq",
+      "setId": null,
+      "text": "Statements:\nAll pens are pencils.\nNo pencil is marker.\nConclusions:\n(1) Some pens are markers.\n(2) Some pens are pencils.",
+      "images": [],
+      "options": [
+        "Only I follows",
+        "Only II follows",
+        "Both I and II follow",
+        "Neither I nor II follows"
+      ],
+      "answer": null,
+      "explanation": null,
+      "converted": "Originally had no options; standard 4 options added."
+    },
+    {
+      "id": "alr-15",
+      "sectionId": "alr",
+      "number": 50,
+      "type": "tita",
+      "setId": null,
+      "text": "What is the Reflex angle between two hands of a clock at 10:25?",
+      "images": [],
+      "options": [],
+      "answer": null,
+      "explanation": null
+    },
+    {
+      "id": "alr-16",
+      "sectionId": "alr",
+      "number": 51,
+      "type": "mcq",
+      "setId": null,
+      "text": "Find the next number: 3, 8, 15, 24, 35, ?",
+      "images": [],
+      "options": [
+        "46",
+        "48",
+        "50",
+        "52"
+      ],
+      "answer": "B",
+      "explanation": "Terms are n² − 1 for n = 2..6; next is 7² − 1 = 48.",
+      "generated": true
+    },
+    {
+      "id": "alr-17",
+      "sectionId": "alr",
+      "number": 52,
+      "type": "mcq",
+      "setId": null,
+      "text": "Doctor : Hospital :: Teacher : ?",
+      "images": [],
+      "options": [
+        "School",
+        "Student",
+        "Book",
+        "Exam"
+      ],
+      "answer": "A",
+      "explanation": "A doctor works in a hospital; a teacher works in a school.",
+      "generated": true
+    },
+    {
+      "id": "alr-18",
+      "sectionId": "alr",
+      "number": 53,
+      "type": "mcq",
+      "setId": null,
+      "text": "A man walks 6 km north, turns right and walks 8 km, then turns right again and walks 6 km. How far is he from the starting point?",
+      "images": [],
+      "options": [
+        "6 km",
+        "8 km",
+        "10 km",
+        "14 km"
+      ],
+      "answer": "B",
+      "explanation": "He ends up 8 km east of the start.",
+      "generated": true
+    },
+    {
+      "id": "alr-19",
+      "sectionId": "alr",
+      "number": 54,
+      "type": "mcq",
+      "setId": null,
+      "text": "Statements: All dogs are animals. Some animals are cats.\nConclusions: I. Some dogs are cats. II. Some cats are animals.",
+      "images": [],
+      "options": [
+        "Only I follows",
+        "Only II follows",
+        "Both I and II follow",
+        "Neither I nor II follows"
+      ],
+      "answer": "B",
+      "explanation": "II follows directly from the second statement; I does not follow.",
+      "generated": true
+    },
+    {
+      "id": "alr-20",
+      "sectionId": "alr",
+      "number": 55,
+      "type": "mcq",
+      "setId": null,
+      "text": "If CAT is coded as 24 (3 + 1 + 20), what is the code for DOG?",
+      "images": [],
+      "options": [
+        "24",
+        "26",
+        "28",
+        "30"
+      ],
+      "answer": "B",
+      "explanation": "D + O + G = 4 + 15 + 7 = 26.",
+      "generated": true
+    },
+    {
+      "id": "alr-21",
+      "sectionId": "alr",
+      "number": 56,
+      "type": "mcq",
+      "setId": null,
+      "text": "Pointing at a man, Riya says, 'He is the son of my mother's only brother.' How is the man related to Riya?",
+      "images": [],
+      "options": [
+        "Brother",
+        "Cousin",
+        "Uncle",
+        "Nephew"
+      ],
+      "answer": "B",
+      "explanation": "Her mother's brother's son is her maternal cousin.",
+      "generated": true
+    },
+    {
+      "id": "alr-22",
+      "sectionId": "alr",
+      "number": 57,
+      "type": "mcq",
+      "setId": null,
+      "text": "Find the odd one out: 3, 5, 7, 9, 11.",
+      "images": [],
+      "options": [
+        "3",
+        "5",
+        "9",
+        "11"
+      ],
+      "answer": "C",
+      "explanation": "9 is not a prime number; the rest are prime.",
+      "generated": true
+    },
+    {
+      "id": "alr-23",
+      "sectionId": "alr",
+      "number": 58,
+      "type": "mcq",
+      "setId": null,
+      "text": "If 5 March 2025 is a Wednesday, what day is 5 April 2025?",
+      "images": [],
+      "options": [
+        "Thursday",
+        "Friday",
+        "Saturday",
+        "Sunday"
+      ],
+      "answer": "C",
+      "explanation": "March has 31 days, 31 mod 7 = 3, so Wednesday + 3 = Saturday.",
+      "generated": true
+    },
+    {
+      "id": "alr-24",
+      "sectionId": "alr",
+      "number": 59,
+      "type": "mcq",
+      "setId": null,
+      "text": "In a class of 40, Rahul ranks 12th from the top. What is his rank from the bottom?",
+      "images": [],
+      "options": [
+        "27",
+        "28",
+        "29",
+        "30"
+      ],
+      "answer": "C",
+      "explanation": "40 − 12 + 1 = 29.",
+      "generated": true
+    },
+    {
+      "id": "alr-25",
+      "sectionId": "alr",
+      "number": 60,
+      "type": "mcq",
+      "setId": null,
+      "text": "P is taller than Q but shorter than R. S is taller than R. T is shorter than Q. Who is the tallest?",
+      "images": [],
+      "options": [
+        "P",
+        "R",
+        "S",
+        "T"
+      ],
+      "answer": "C",
+      "explanation": "Order: S > R > P > Q > T.",
+      "generated": true
+    }
+  ],
+  "answers": {
+    "ge-01": "A",
+    "ge-02": "D",
+    "ge-03": "A",
+    "ge-04": "A",
+    "ge-05": "C",
+    "qdi-01": "B",
+    "qdi-02": "A",
+    "qdi-05": "D",
+    "qdi-06": "C",
+    "qdi-07": "B",
+    "qdi-08": "D",
+    "qdi-09": "B",
+    "qdi-10": "C",
+    "qdi-11": "D",
+    "qdi-12": "A",
+    "qdi-13": "D",
+    "qdi-14": "B",
+    "qdi-16": "84",
+    "qdi-17": "C",
+    "qdi-18": "15000",
+    "qdi-19": "D",
+    "qdi-20": "10",
+    "qdi-21": "C",
+    "alr-01": "D",
+    "alr-02": "A",
+    "alr-03": "B",
+    "alr-04": "C",
+    "alr-05": "D",
+    "alr-06": "D",
+    "alr-07": "B",
+    "alr-08": "D",
+    "alr-09": "D",
+    "alr-10": "A",
+    "alr-11": "B",
+    "alr-12": "C",
+    "alr-13": "D",
+    "alr-14": "B",
+    "alr-15": "197.5"
+  },
+  "lowConfidence": [
+    "alr-04"
+  ],
+  "completionNote": "Original PDF was incomplete. Answers were solved by AI; missing questions (generated:true) were written by AI to reach 60. Duplicate/broken items were replaced."
+}

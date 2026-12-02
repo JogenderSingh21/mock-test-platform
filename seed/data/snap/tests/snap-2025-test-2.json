@@ -1,0 +1,1101 @@
+{
+  "examId": "snap",
+  "id": "snap-2025-test-2",
+  "title": "SNAP 2025 Test 2 (AI-generated practice set)",
+  "year": 2025,
+  "sets": [
+    {
+      "id": "set-rc",
+      "content": "Sleep researchers have long observed that teenagers fall asleep later than children or adults. This is not laziness: puberty shifts the body's internal clock, delaying the release of the sleep hormone melatonin by about two hours. Yet most schools start early in the morning, forcing teenagers to wake at a time when their bodies are still biologically in the night. Schools that moved their start times later reported better attendance and improved grades.",
+      "images": [],
+      "generated": true
+    }
+  ],
+  "questions": [
+    {
+      "id": "ge-01",
+      "sectionId": "ge",
+      "number": 1,
+      "type": "mcq",
+      "setId": null,
+      "text": "Choose the word closest in meaning to 'LUCID'.",
+      "images": [],
+      "options": [
+        "Hidden",
+        "Confusing",
+        "Clear",
+        "Dull"
+      ],
+      "answer": "C",
+      "explanation": "Lucid means easy to understand; clear.",
+      "generated": true
+    },
+    {
+      "id": "ge-02",
+      "sectionId": "ge",
+      "number": 2,
+      "type": "mcq",
+      "setId": null,
+      "text": "Choose the word closest in meaning to 'PRUDENT'.",
+      "images": [],
+      "options": [
+        "Cautious",
+        "Reckless",
+        "Hasty",
+        "Careless"
+      ],
+      "answer": "A",
+      "explanation": "Prudent means acting with care and thought for the future.",
+      "generated": true
+    },
+    {
+      "id": "ge-03",
+      "sectionId": "ge",
+      "number": 3,
+      "type": "mcq",
+      "setId": null,
+      "text": "Choose the word closest in meaning to 'VERBOSE'.",
+      "images": [],
+      "options": [
+        "Rude",
+        "Silent",
+        "Brief",
+        "Wordy"
+      ],
+      "answer": "D",
+      "explanation": "Verbose means using more words than needed.",
+      "generated": true
+    },
+    {
+      "id": "ge-04",
+      "sectionId": "ge",
+      "number": 4,
+      "type": "mcq",
+      "setId": null,
+      "text": "Choose the word closest in meaning to 'METICULOUS'.",
+      "images": [],
+      "options": [
+        "Careless",
+        "Careful",
+        "Lazy",
+        "Quick"
+      ],
+      "answer": "B",
+      "explanation": "Meticulous means showing great attention to detail.",
+      "generated": true
+    },
+    {
+      "id": "ge-05",
+      "sectionId": "ge",
+      "number": 5,
+      "type": "mcq",
+      "setId": null,
+      "text": "Choose the word closest in meaning to 'CANDOUR'.",
+      "images": [],
+      "options": [
+        "Sweetness",
+        "Secrecy",
+        "Frankness",
+        "Anger"
+      ],
+      "answer": "C",
+      "explanation": "Candour is honesty and openness in speech.",
+      "generated": true
+    },
+    {
+      "id": "ge-06",
+      "sectionId": "ge",
+      "number": 6,
+      "type": "mcq",
+      "setId": null,
+      "text": "Choose the word opposite in meaning to 'ABUNDANT'.",
+      "images": [],
+      "options": [
+        "Ample",
+        "Plentiful",
+        "Rich",
+        "Scarce"
+      ],
+      "answer": "D",
+      "explanation": "Abundant means plentiful; scarce is the opposite.",
+      "generated": true
+    },
+    {
+      "id": "ge-07",
+      "sectionId": "ge",
+      "number": 7,
+      "type": "mcq",
+      "setId": null,
+      "text": "Choose the word opposite in meaning to 'TRANSPARENT'.",
+      "images": [],
+      "options": [
+        "Clear",
+        "Opaque",
+        "Visible",
+        "Thin"
+      ],
+      "answer": "B",
+      "explanation": "Opaque means not able to be seen through.",
+      "generated": true
+    },
+    {
+      "id": "ge-08",
+      "sectionId": "ge",
+      "number": 8,
+      "type": "mcq",
+      "setId": null,
+      "text": "Choose the word opposite in meaning to 'OPTIMISTIC'.",
+      "images": [],
+      "options": [
+        "Confident",
+        "Pessimistic",
+        "Cheerful",
+        "Hopeful"
+      ],
+      "answer": "B",
+      "explanation": "An optimist expects the best; a pessimist expects the worst.",
+      "generated": true
+    },
+    {
+      "id": "ge-09",
+      "sectionId": "ge",
+      "number": 9,
+      "type": "mcq",
+      "setId": null,
+      "text": "Choose the word opposite in meaning to 'EXPAND'.",
+      "images": [],
+      "options": [
+        "Contract",
+        "Extend",
+        "Enlarge",
+        "Grow"
+      ],
+      "answer": "A",
+      "explanation": "To expand is to grow; to contract is to shrink.",
+      "generated": true
+    },
+    {
+      "id": "ge-10",
+      "sectionId": "ge",
+      "number": 10,
+      "type": "mcq",
+      "setId": null,
+      "text": "Fill in the blank: He insisted ____ paying the bill.",
+      "images": [],
+      "options": [
+        "for",
+        "on",
+        "to",
+        "at"
+      ],
+      "answer": "B",
+      "explanation": "'Insist' takes the preposition 'on'.",
+      "generated": true
+    },
+    {
+      "id": "ge-11",
+      "sectionId": "ge",
+      "number": 11,
+      "type": "mcq",
+      "setId": null,
+      "text": "Fill in the blank: If I ____ you, I would apologise at once.",
+      "images": [],
+      "options": [
+        "am",
+        "was",
+        "were",
+        "be"
+      ],
+      "answer": "C",
+      "explanation": "Second conditional / subjunctive uses 'were'.",
+      "generated": true
+    },
+    {
+      "id": "ge-12",
+      "sectionId": "ge",
+      "number": 12,
+      "type": "mcq",
+      "setId": null,
+      "text": "Fill in the blank: Each of the boys ____ given a prize.",
+      "images": [],
+      "options": [
+        "was",
+        "are",
+        "have been",
+        "were"
+      ],
+      "answer": "A",
+      "explanation": "'Each' is singular and takes a singular verb.",
+      "generated": true
+    },
+    {
+      "id": "ge-13",
+      "sectionId": "ge",
+      "number": 13,
+      "type": "mcq",
+      "setId": null,
+      "text": "Fill in the blank: She has been working here ____ 2019.",
+      "images": [],
+      "options": [
+        "since",
+        "from",
+        "for",
+        "during"
+      ],
+      "answer": "A",
+      "explanation": "'Since' is used with a point in time.",
+      "generated": true
+    },
+    {
+      "id": "ge-14",
+      "sectionId": "ge",
+      "number": 14,
+      "type": "mcq",
+      "setId": "set-rc",
+      "text": "According to the passage, why do teenagers fall asleep later?",
+      "images": [],
+      "options": [
+        "Schools assign more homework",
+        "They use more screens",
+        "They are lazy",
+        "Puberty delays the release of melatonin"
+      ],
+      "answer": "D",
+      "explanation": "The passage attributes it to a shift in the internal clock during puberty.",
+      "generated": true
+    },
+    {
+      "id": "ge-15",
+      "sectionId": "ge",
+      "number": 15,
+      "type": "mcq",
+      "setId": "set-rc",
+      "text": "What benefit did schools see after starting later?",
+      "images": [],
+      "options": [
+        "Shorter holidays",
+        "Lower costs",
+        "Better attendance and improved grades",
+        "Fewer teachers needed"
+      ],
+      "answer": "C",
+      "explanation": "The last sentence states better attendance and improved grades.",
+      "generated": true
+    },
+    {
+      "id": "qdi-01",
+      "sectionId": "qdi",
+      "number": 16,
+      "type": "mcq",
+      "setId": null,
+      "text": "Find the unit digit of 1! + 2! + .... + 100!",
+      "images": [],
+      "options": [
+        "3",
+        "4",
+        "5",
+        "6"
+      ],
+      "answer": null,
+      "explanation": null
+    },
+    {
+      "id": "qdi-02",
+      "sectionId": "qdi",
+      "number": 17,
+      "type": "mcq",
+      "setId": null,
+      "text": "If a man covers 1/3rd of the distances at speeds of 10, 20, and 60 km/hr each. Find his average speed.",
+      "images": [],
+      "options": [
+        "18 km/hr",
+        "20 km/hr",
+        "25 km/hr",
+        "30 km/hr"
+      ],
+      "answer": null,
+      "explanation": null,
+      "converted": "Option A changed to the correct value 18 km/hr (original options did not contain it)."
+    },
+    {
+      "id": "qdi-03",
+      "sectionId": "qdi",
+      "number": 18,
+      "type": "mcq",
+      "setId": null,
+      "text": "If the HCF of two numbers is 15 and the product is 1800. Find LCM.",
+      "images": [],
+      "options": [
+        "120",
+        "180",
+        "150",
+        "200"
+      ],
+      "answer": null,
+      "explanation": null
+    },
+    {
+      "id": "qdi-04",
+      "sectionId": "qdi",
+      "number": 19,
+      "type": "mcq",
+      "setId": null,
+      "text": "If there are two red and blue dice. Find the probability when the sum of the dice is a prime number, where the number on red is more than blue.",
+      "images": [],
+      "options": [
+        "1/12",
+        "5/36",
+        "7/36",
+        "1/9"
+      ],
+      "answer": null,
+      "explanation": null
+    },
+    {
+      "id": "qdi-05",
+      "sectionId": "qdi",
+      "number": 20,
+      "type": "mcq",
+      "setId": null,
+      "text": "A shopkeeper buys an article for ₹600 and sells it for ₹750. What is his profit percentage?",
+      "images": [],
+      "options": [
+        "20%",
+        "25%",
+        "30%",
+        "15%"
+      ],
+      "answer": "B",
+      "explanation": "Profit = 150; 150/600 × 100 = 25%.",
+      "generated": true
+    },
+    {
+      "id": "qdi-06",
+      "sectionId": "qdi",
+      "number": 21,
+      "type": "mcq",
+      "setId": null,
+      "text": "An article is marked at ₹1200 and sold at a 15% discount. What is the selling price?",
+      "images": [],
+      "options": [
+        "₹1050",
+        "₹1000",
+        "₹1020",
+        "₹1080"
+      ],
+      "answer": "C",
+      "explanation": "1200 × 0.85 = 1020.",
+      "generated": true
+    },
+    {
+      "id": "qdi-07",
+      "sectionId": "qdi",
+      "number": 22,
+      "type": "mcq",
+      "setId": null,
+      "text": "What is the simple interest on ₹8000 at 5% per annum for 3 years?",
+      "images": [],
+      "options": [
+        "₹1600",
+        "₹1200",
+        "₹1500",
+        "₹1000"
+      ],
+      "answer": "B",
+      "explanation": "SI = 8000 × 5 × 3 / 100 = 1200.",
+      "generated": true
+    },
+    {
+      "id": "qdi-08",
+      "sectionId": "qdi",
+      "number": 23,
+      "type": "mcq",
+      "setId": null,
+      "text": "What is the compound interest on ₹10000 at 10% per annum for 2 years (compounded annually)?",
+      "images": [],
+      "options": [
+        "₹2200",
+        "₹2100",
+        "₹2500",
+        "₹2000"
+      ],
+      "answer": "B",
+      "explanation": "10000 × 1.21 − 10000 = 2100.",
+      "generated": true
+    },
+    {
+      "id": "qdi-09",
+      "sectionId": "qdi",
+      "number": 24,
+      "type": "mcq",
+      "setId": null,
+      "text": "Two numbers are in the ratio 3 : 5 and their sum is 96. What is the larger number?",
+      "images": [],
+      "options": [
+        "56",
+        "60",
+        "48",
+        "64"
+      ],
+      "answer": "B",
+      "explanation": "Larger = 96 × 5/8 = 60.",
+      "generated": true
+    },
+    {
+      "id": "qdi-10",
+      "sectionId": "qdi",
+      "number": 25,
+      "type": "mcq",
+      "setId": null,
+      "text": "A 40 litre mixture of milk and water has milk and water in the ratio 3 : 2. How much water must be added to make the ratio 3 : 4?",
+      "images": [],
+      "options": [
+        "12 litres",
+        "20 litres",
+        "16 litres",
+        "8 litres"
+      ],
+      "answer": "C",
+      "explanation": "Milk = 24, water = 16. For 3 : 4, water must be 32, so add 16.",
+      "generated": true
+    },
+    {
+      "id": "qdi-11",
+      "sectionId": "qdi",
+      "number": 26,
+      "type": "mcq",
+      "setId": null,
+      "text": "A can finish a work in 10 days and B in 15 days. In how many days will they finish it working together?",
+      "images": [],
+      "options": [
+        "5 days",
+        "7.5 days",
+        "8 days",
+        "6 days"
+      ],
+      "answer": "D",
+      "explanation": "Rate = 1/10 + 1/15 = 1/6.",
+      "generated": true
+    },
+    {
+      "id": "qdi-12",
+      "sectionId": "qdi",
+      "number": 27,
+      "type": "mcq",
+      "setId": null,
+      "text": "Pipe A can fill a tank in 12 hours and pipe B can empty it in 18 hours. If both are opened together, how long will the empty tank take to fill?",
+      "images": [],
+      "options": [
+        "24 hours",
+        "48 hours",
+        "36 hours",
+        "30 hours"
+      ],
+      "answer": "C",
+      "explanation": "Net rate = 1/12 − 1/18 = 1/36.",
+      "generated": true
+    },
+    {
+      "id": "qdi-13",
+      "sectionId": "qdi",
+      "number": 28,
+      "type": "mcq",
+      "setId": null,
+      "text": "A car travels at 60 km/h for 2 hours and then at 40 km/h for 3 hours. What is its average speed for the whole journey?",
+      "images": [],
+      "options": [
+        "48 km/h",
+        "52 km/h",
+        "45 km/h",
+        "50 km/h"
+      ],
+      "answer": "A",
+      "explanation": "Distance = 120 + 120 = 240 km in 5 hours.",
+      "generated": true
+    },
+    {
+      "id": "qdi-14",
+      "sectionId": "qdi",
+      "number": 29,
+      "type": "mcq",
+      "setId": null,
+      "text": "Two trains of lengths 120 m and 180 m run in opposite directions at 54 km/h and 36 km/h. How long will they take to cross each other?",
+      "images": [],
+      "options": [
+        "10 seconds",
+        "12 seconds",
+        "18 seconds",
+        "15 seconds"
+      ],
+      "answer": "B",
+      "explanation": "Relative speed = 90 km/h = 25 m/s; 300/25 = 12 s.",
+      "generated": true
+    },
+    {
+      "id": "qdi-15",
+      "sectionId": "qdi",
+      "number": 30,
+      "type": "mcq",
+      "setId": null,
+      "text": "A boat goes 15 km/h downstream (12 km/h in still water, stream 3 km/h). How long will it take to cover 30 km downstream?",
+      "images": [],
+      "options": [
+        "2 hours",
+        "1.5 hours",
+        "2.5 hours",
+        "3 hours"
+      ],
+      "answer": "A",
+      "explanation": "30 / 15 = 2 hours.",
+      "generated": true
+    },
+    {
+      "id": "qdi-16",
+      "sectionId": "qdi",
+      "number": 31,
+      "type": "mcq",
+      "setId": null,
+      "text": "The average of 10 numbers is 15. If one number, 25, is replaced by 45, what is the new average?",
+      "images": [],
+      "options": [
+        "16",
+        "19",
+        "17",
+        "18"
+      ],
+      "answer": "C",
+      "explanation": "Sum increases by 20, so the average increases by 2.",
+      "generated": true
+    },
+    {
+      "id": "qdi-17",
+      "sectionId": "qdi",
+      "number": 32,
+      "type": "mcq",
+      "setId": null,
+      "text": "A father is 3 times as old as his son. After 10 years he will be twice as old as the son. What is the son's present age?",
+      "images": [],
+      "options": [
+        "15 years",
+        "12 years",
+        "10 years",
+        "8 years"
+      ],
+      "answer": "C",
+      "explanation": "3S + 10 = 2(S + 10) gives S = 10.",
+      "generated": true
+    },
+    {
+      "id": "qdi-18",
+      "sectionId": "qdi",
+      "number": 33,
+      "type": "mcq",
+      "setId": null,
+      "text": "A salary is increased by 20% and then decreased by 20%. What is the net change?",
+      "images": [],
+      "options": [
+        "Increase of 4%",
+        "Decrease of 4%",
+        "No change",
+        "Decrease of 2%"
+      ],
+      "answer": "B",
+      "explanation": "1.2 × 0.8 = 0.96.",
+      "generated": true
+    },
+    {
+      "id": "qdi-19",
+      "sectionId": "qdi",
+      "number": 34,
+      "type": "mcq",
+      "setId": null,
+      "text": "Two fair coins are tossed. What is the probability of getting at least one head?",
+      "images": [],
+      "options": [
+        "2/3",
+        "3/4",
+        "1/2",
+        "1/4"
+      ],
+      "answer": "B",
+      "explanation": "1 − P(no heads) = 1 − 1/4 = 3/4.",
+      "generated": true
+    },
+    {
+      "id": "qdi-20",
+      "sectionId": "qdi",
+      "number": 35,
+      "type": "mcq",
+      "setId": null,
+      "text": "How many distinct arrangements can be made from the letters of the word LEVEL?",
+      "images": [],
+      "options": [
+        "60",
+        "30",
+        "120",
+        "15"
+      ],
+      "answer": "B",
+      "explanation": "5! / (2! × 2!) = 30.",
+      "generated": true
+    },
+    {
+      "id": "alr-01",
+      "sectionId": "alr",
+      "number": 36,
+      "type": "mcq",
+      "setId": null,
+      "text": "What was the day on 15th August, 1947?",
+      "images": [],
+      "options": [
+        "Monday",
+        "Tuesday",
+        "Wednesday",
+        "Friday"
+      ],
+      "answer": null,
+      "explanation": null,
+      "converted": "Option D changed to Friday (15 Aug 1947 was a Friday; original options did not contain it)."
+    },
+    {
+      "id": "alr-02",
+      "sectionId": "alr",
+      "number": 37,
+      "type": "mcq",
+      "setId": null,
+      "text": "Which year matched the calendar to 2007?",
+      "images": [],
+      "options": [
+        "1995",
+        "2012",
+        "1990",
+        "2000"
+      ],
+      "answer": null,
+      "explanation": null
+    },
+    {
+      "id": "alr-03",
+      "sectionId": "alr",
+      "number": 38,
+      "type": "mcq",
+      "setId": null,
+      "text": "Find the next number: 2, 6, 12, 20, 30, ?",
+      "images": [],
+      "options": [
+        "40",
+        "42",
+        "44",
+        "36"
+      ],
+      "answer": "B",
+      "explanation": "Differences 4, 6, 8, 10, next 12.",
+      "generated": true
+    },
+    {
+      "id": "alr-04",
+      "sectionId": "alr",
+      "number": 39,
+      "type": "mcq",
+      "setId": null,
+      "text": "Find the next number: 3, 6, 12, 24, 48, ?",
+      "images": [],
+      "options": [
+        "108",
+        "84",
+        "72",
+        "96"
+      ],
+      "answer": "D",
+      "explanation": "Each term is double the previous.",
+      "generated": true
+    },
+    {
+      "id": "alr-05",
+      "sectionId": "alr",
+      "number": 40,
+      "type": "mcq",
+      "setId": null,
+      "text": "Find the next number: 1, 2, 6, 24, 120, ?",
+      "images": [],
+      "options": [
+        "720",
+        "840",
+        "600",
+        "480"
+      ],
+      "answer": "A",
+      "explanation": "Factorials.",
+      "generated": true
+    },
+    {
+      "id": "alr-06",
+      "sectionId": "alr",
+      "number": 41,
+      "type": "mcq",
+      "setId": null,
+      "text": "Find the next number: 5, 11, 23, 47, 95, ?",
+      "images": [],
+      "options": [
+        "190",
+        "185",
+        "189",
+        "191"
+      ],
+      "answer": "D",
+      "explanation": "Each term = 2 × previous + 1.",
+      "generated": true
+    },
+    {
+      "id": "alr-07",
+      "sectionId": "alr",
+      "number": 42,
+      "type": "mcq",
+      "setId": null,
+      "text": "Find the next number: 7, 14, 28, 56, ?",
+      "images": [],
+      "options": [
+        "120",
+        "98",
+        "84",
+        "112"
+      ],
+      "answer": "D",
+      "explanation": "Doubling.",
+      "generated": true
+    },
+    {
+      "id": "alr-08",
+      "sectionId": "alr",
+      "number": 43,
+      "type": "mcq",
+      "setId": null,
+      "text": "If LOGIC is coded as CIGOL, how is PUZZLE coded?",
+      "images": [],
+      "options": [
+        "ELUZZP",
+        "ELZZUP",
+        "ELZZPU",
+        "PUZZEL"
+      ],
+      "answer": "B",
+      "explanation": "The word is written in reverse.",
+      "generated": true
+    },
+    {
+      "id": "alr-09",
+      "sectionId": "alr",
+      "number": 44,
+      "type": "mcq",
+      "setId": null,
+      "text": "If MOTHER is written as NPUIFS, how is FATHER written?",
+      "images": [],
+      "options": [
+        "EZSGDQ",
+        "GBUIFS",
+        "GBTIFS",
+        "GCUIFS"
+      ],
+      "answer": "B",
+      "explanation": "Each letter is shifted one place forward.",
+      "generated": true
+    },
+    {
+      "id": "alr-10",
+      "sectionId": "alr",
+      "number": 45,
+      "type": "mcq",
+      "setId": null,
+      "text": "A person facing north turns 90° clockwise and then 180° anticlockwise. Which direction is he facing now?",
+      "images": [],
+      "options": [
+        "North",
+        "East",
+        "South",
+        "West"
+      ],
+      "answer": "D",
+      "explanation": "North → East → West.",
+      "generated": true
+    },
+    {
+      "id": "alr-11",
+      "sectionId": "alr",
+      "number": 46,
+      "type": "mcq",
+      "setId": null,
+      "text": "A is B's sister. C is B's mother. D is C's father. E is D's mother. How is A related to D?",
+      "images": [],
+      "options": [
+        "Granddaughter",
+        "Daughter",
+        "Niece",
+        "Great-granddaughter"
+      ],
+      "answer": "A",
+      "explanation": "A is C's daughter, hence D's granddaughter.",
+      "generated": true
+    },
+    {
+      "id": "alr-12",
+      "sectionId": "alr",
+      "number": 47,
+      "type": "mcq",
+      "setId": null,
+      "text": "X is the father of Y. Y is the sister of Z. Z is the son of W. How is W related to X?",
+      "images": [],
+      "options": [
+        "Sister",
+        "Wife",
+        "Daughter",
+        "Mother"
+      ],
+      "answer": "B",
+      "explanation": "W is the mother of Z, whose father is X.",
+      "generated": true
+    },
+    {
+      "id": "alr-13",
+      "sectionId": "alr",
+      "number": 48,
+      "type": "mcq",
+      "setId": null,
+      "text": "A is older than B, B is older than C, D is younger than C, and E is older than A. Who is the oldest?",
+      "images": [],
+      "options": [
+        "B",
+        "A",
+        "D",
+        "E"
+      ],
+      "answer": "D",
+      "explanation": "E > A > B > C > D.",
+      "generated": true
+    },
+    {
+      "id": "alr-14",
+      "sectionId": "alr",
+      "number": 49,
+      "type": "mcq",
+      "setId": null,
+      "text": "What is the angle between the hour and minute hands of a clock at 6:30?",
+      "images": [],
+      "options": [
+        "15°",
+        "0°",
+        "45°",
+        "30°"
+      ],
+      "answer": "A",
+      "explanation": "Hour hand at 195°, minute hand at 180°.",
+      "generated": true
+    },
+    {
+      "id": "alr-15",
+      "sectionId": "alr",
+      "number": 50,
+      "type": "mcq",
+      "setId": null,
+      "text": "How many times do the hands of a clock coincide in 12 hours?",
+      "images": [],
+      "options": [
+        "11",
+        "10",
+        "13",
+        "12"
+      ],
+      "answer": "A",
+      "explanation": "They overlap 11 times in 12 hours.",
+      "generated": true
+    },
+    {
+      "id": "alr-16",
+      "sectionId": "alr",
+      "number": 51,
+      "type": "mcq",
+      "setId": null,
+      "text": "Statements: Some pens are books. All books are tables.\nConclusions: I. Some pens are tables. II. Some tables are pens.",
+      "images": [],
+      "options": [
+        "Neither I nor II follows",
+        "Only I follows",
+        "Both I and II follow",
+        "Only II follows"
+      ],
+      "answer": "C",
+      "explanation": "Pens that are books are tables, so both follow.",
+      "generated": true
+    },
+    {
+      "id": "alr-17",
+      "sectionId": "alr",
+      "number": 52,
+      "type": "mcq",
+      "setId": null,
+      "text": "Statements: All A are B. All B are C.\nConclusions: I. All A are C. II. Some C are A.",
+      "images": [],
+      "options": [
+        "Only I follows",
+        "Neither I nor II follows",
+        "Only II follows",
+        "Both I and II follow"
+      ],
+      "answer": "D",
+      "explanation": "Both follow by the syllogism.",
+      "generated": true
+    },
+    {
+      "id": "alr-18",
+      "sectionId": "alr",
+      "number": 53,
+      "type": "mcq",
+      "setId": null,
+      "text": "A red box is heavier than a blue box. A green box is lighter than the blue box. Which box is the heaviest?",
+      "images": [],
+      "options": [
+        "Cannot be determined",
+        "Red",
+        "Green",
+        "Blue"
+      ],
+      "answer": "B",
+      "explanation": "Red > Blue > Green.",
+      "generated": true
+    },
+    {
+      "id": "alr-19",
+      "sectionId": "alr",
+      "number": 54,
+      "type": "mcq",
+      "setId": null,
+      "text": "Find the odd one out: 16, 25, 36, 48, 49",
+      "images": [],
+      "options": [
+        "49",
+        "36",
+        "48",
+        "16"
+      ],
+      "answer": "C",
+      "explanation": "All others are perfect squares.",
+      "generated": true
+    },
+    {
+      "id": "alr-20",
+      "sectionId": "alr",
+      "number": 55,
+      "type": "mcq",
+      "setId": null,
+      "text": "Pen : Write :: Knife : ?",
+      "images": [],
+      "options": [
+        "Steel",
+        "Kitchen",
+        "Sharp",
+        "Cut"
+      ],
+      "answer": "D",
+      "explanation": "A pen is used to write; a knife is used to cut.",
+      "generated": true
+    },
+    {
+      "id": "alr-21",
+      "sectionId": "alr",
+      "number": 56,
+      "type": "mcq",
+      "setId": null,
+      "text": "Hour : Day :: Month : ?",
+      "images": [],
+      "options": [
+        "Year",
+        "Decade",
+        "Week",
+        "Season"
+      ],
+      "answer": "A",
+      "explanation": "Twelve months make a year, as 24 hours make a day.",
+      "generated": true
+    },
+    {
+      "id": "alr-22",
+      "sectionId": "alr",
+      "number": 57,
+      "type": "mcq",
+      "setId": null,
+      "text": "Find the next pair: AZ, BY, CX, DW, ?",
+      "images": [],
+      "options": [
+        "EU",
+        "FV",
+        "EV",
+        "EW"
+      ],
+      "answer": "C",
+      "explanation": "First letters go forward, second letters go backward.",
+      "generated": true
+    },
+    {
+      "id": "alr-23",
+      "sectionId": "alr",
+      "number": 58,
+      "type": "mcq",
+      "setId": null,
+      "text": "Find the missing number.\n\n| 2 | 3 | 6 |\n|---|---|---|\n| 4 | 5 | 20 |\n| 6 | 7 | ? |",
+      "images": [],
+      "options": [
+        "36",
+        "48",
+        "42",
+        "13"
+      ],
+      "answer": "C",
+      "explanation": "Third column = product of the first two.",
+      "generated": true
+    },
+    {
+      "id": "alr-24",
+      "sectionId": "alr",
+      "number": 59,
+      "type": "mcq",
+      "setId": null,
+      "text": "Statement: Many students are failing in Mathematics.\nCourses of action: I. Introduce remedial classes. II. Remove the subject from the syllabus.",
+      "images": [],
+      "options": [
+        "Both follow",
+        "Neither follows",
+        "Only I follows",
+        "Only II follows"
+      ],
+      "answer": "C",
+      "explanation": "Remedial classes address the problem; removing the subject is extreme.",
+      "generated": true
+    },
+    {
+      "id": "alr-25",
+      "sectionId": "alr",
+      "number": 60,
+      "type": "mcq",
+      "setId": null,
+      "text": "Find the next number: 1, 4, 9, 16, 25, ?",
+      "images": [],
+      "options": [
+        "49",
+        "35",
+        "36",
+        "30"
+      ],
+      "answer": "C",
+      "explanation": "Perfect squares.",
+      "generated": true
+    }
+  ],
+  "answers": {
+    "qdi-01": "A",
+    "qdi-02": "A",
+    "qdi-03": "A",
+    "qdi-04": "C",
+    "alr-01": "D",
+    "alr-02": "C"
+  },
+  "completionNote": "Original PDF had only 6 questions. Answers were solved by AI; the remaining questions (generated:true) were written by AI to reach 60."
+}

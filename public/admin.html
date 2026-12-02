@@ -1,0 +1,46 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Admin · Mock Test Practice</title><link rel="stylesheet" href="style.css"></head>
+<body><header class="top"><a href="./" class="brand"><span class="logo">M</span>Mock Test Practice</a><span class="right"><a class="btn small" href="./">← Back to app</a></span></header>
+<main><div class="adm" id="adm"><div class="card">Checking access…</div></div></main>
+<script>
+const $ = s => document.querySelector(s);
+const log = (id, msg, ok = true) => { const el = $(id); el.textContent = msg; el.style.color = ok ? '#16a34a' : '#dc2626'; };
+async function post(url, body, type) {
+  const r = await fetch(url, { method: 'POST', credentials: 'same-origin', headers: { 'Content-Type': type }, body });
+  const d = await r.json().catch(() => ({})); if (!r.ok) throw new Error(d.error || r.statusText); return d;
+}
+async function init() {
+  const me = await (await fetch('/api/me', { credentials: 'same-origin' })).json();
+  if (!me.user) { $('#adm').innerHTML = '<div class="card">Please <a href="./" style="color:#4f46e5;font-weight:600">sign in</a> first.</div>'; return; }
+  if (!me.user.isAdmin) { $('#adm').innerHTML = '<div class="card">This page is only for the admin account (set <b>ADMIN_EMAIL</b> on the server).</div>'; return; }
+  let exams = []; try { exams = await (await fetch('/api/content?path=data/exams.json', { credentials: 'same-origin' })).json(); } catch { }
+  $('#adm').innerHTML = `
+  <div class="card"><h2>1 · Upload a paper</h2><p class="muted">A test JSON file (same format as the existing papers). It is saved and listed under the chosen exam automatically.</p>
+    <div class="row"><select id="exam">${exams.map(e => `<option value="${e.id}">${e.name}</option>`).join('')}</select><input type="file" id="testFile" accept=".json,application/json" multiple></div>
+    <button class="btn primary" onclick="upTest()">Upload paper(s)</button><pre id="o1"></pre></div>
+  <div class="card"><h2>2 · Upload figures</h2><p class="muted">Images used by a paper. Paths in the paper look like <code>assets/&lt;test-id&gt;/q44.png</code>, so enter the folder name (usually the test id).</p>
+    <div class="row"><input id="folder" placeholder="test id, e.g. snap-2026-test-1" size="30"><input type="file" id="imgFiles" accept="image/*" multiple></div>
+    <button class="btn primary" onclick="upImgs()">Upload figures</button><pre id="o2"></pre></div>
+  <div class="card"><h2>3 · Add or update an exam</h2><p class="muted">An <code>exam.json</code> file (id, name, durationMinutes, marking, sections). Existing papers listed under it are kept.</p>
+    <div class="row"><input type="file" id="examFile" accept=".json,application/json"></div>
+    <button class="btn primary" onclick="upExam()">Upload exam</button><pre id="o3"></pre></div>`;
+}
+async function upTest() {
+  const files = [...$('#testFile').files]; if (!files.length) return log('#o1', 'Choose at least one file', false);
+  let out = [];
+  for (const f of files) { try { const d = await post('/api/admin/upload?kind=test&exam=' + encodeURIComponent($('#exam').value), await f.text(), 'application/json'); out.push(`✔ ${f.name}: ${d.test.title} (${d.total} questions)`); } catch (e) { out.push(`✘ ${f.name}: ${e.message}`); } }
+  log('#o1', out.join('\n'), !out.some(l => l.startsWith('✘')));
+}
+async function upImgs() {
+  const files = [...$('#imgFiles').files], folder = $('#folder').value.trim(); if (!files.length || !folder) return log('#o2', 'Enter the folder name and choose images', false);
+  let out = [];
+  for (const f of files) { try { await post('/api/admin/upload?kind=asset&path=' + encodeURIComponent(`assets/${folder}/${f.name}`), f, 'application/octet-stream'); out.push(`✔ assets/${folder}/${f.name}`); } catch (e) { out.push(`✘ ${f.name}: ${e.message}`); } }
+  log('#o2', out.join('\n'), !out.some(l => l.startsWith('✘')));
+}
+async function upExam() {
+  const f = $('#examFile').files[0]; if (!f) return log('#o3', 'Choose a file', false);
+  try { const d = await post('/api/admin/upload?kind=exam', await f.text(), 'application/json'); log('#o3', '✔ Saved exam ' + d.exam + '. Reload the app to see it.'); } catch (e) { log('#o3', '✘ ' + e.message, false); }
+}
+init();
+</script></body></html>

@@ -1,0 +1,123 @@
+// Question bank written by Claude for filling incomplete papers. Format: [text, correct, [3 distractors], explanation]
+const DS = ['Statement I alone is sufficient', 'Statement II alone is sufficient', 'Both statements together are required', 'Either statement alone is sufficient'];
+const SY = ['Only I follows', 'Only II follows', 'Both I and II follow', 'Neither I nor II follows'];
+
+exports.GE = [
+  ["Choose the word closest in meaning to 'LUCID'.", 'Clear', ['Confusing', 'Dull', 'Hidden'], "Lucid means easy to understand; clear."],
+  ["Choose the word closest in meaning to 'PRUDENT'.", 'Cautious', ['Reckless', 'Hasty', 'Careless'], "Prudent means acting with care and thought for the future."],
+  ["Choose the word closest in meaning to 'VERBOSE'.", 'Wordy', ['Silent', 'Brief', 'Rude'], "Verbose means using more words than needed."],
+  ["Choose the word closest in meaning to 'METICULOUS'.", 'Careful', ['Careless', 'Lazy', 'Quick'], "Meticulous means showing great attention to detail."],
+  ["Choose the word closest in meaning to 'CANDOUR'.", 'Frankness', ['Secrecy', 'Sweetness', 'Anger'], "Candour is honesty and openness in speech."],
+  ["Choose the word opposite in meaning to 'ABUNDANT'.", 'Scarce', ['Plentiful', 'Ample', 'Rich'], "Abundant means plentiful; scarce is the opposite."],
+  ["Choose the word opposite in meaning to 'TRANSPARENT'.", 'Opaque', ['Clear', 'Visible', 'Thin'], "Opaque means not able to be seen through."],
+  ["Choose the word opposite in meaning to 'OPTIMISTIC'.", 'Pessimistic', ['Hopeful', 'Cheerful', 'Confident'], "An optimist expects the best; a pessimist expects the worst."],
+  ["Choose the word opposite in meaning to 'EXPAND'.", 'Contract', ['Grow', 'Extend', 'Enlarge'], "To expand is to grow; to contract is to shrink."],
+  ["Fill in the blank: He insisted ____ paying the bill.", 'on', ['to', 'for', 'at'], "'Insist' takes the preposition 'on'."],
+  ["Fill in the blank: If I ____ you, I would apologise at once.", 'were', ['am', 'was', 'be'], "Second conditional / subjunctive uses 'were'."],
+  ["Fill in the blank: Each of the boys ____ given a prize.", 'was', ['were', 'are', 'have been'], "'Each' is singular and takes a singular verb."],
+  ["Fill in the blank: She has been working here ____ 2019.", 'since', ['for', 'from', 'during'], "'Since' is used with a point in time."],
+  ["Choose the meaning of the idiom 'once in a blue moon'.", 'Very rarely', ['Every night', 'Very often', 'At midnight'], "It means something that happens very rarely."],
+  ["Choose the meaning of the idiom 'to break the ice'.", 'To start a conversation in an awkward situation', ['To destroy something', 'To feel cold', 'To end a friendship'], "It means to ease social tension at the start."],
+  ["Choose the meaning of the idiom 'a piece of cake'.", 'Something very easy', ['A small gift', 'A dessert', 'A difficult task'], "It describes something that is very easy to do."],
+  ["One word for 'a person who does not eat meat':", 'Vegetarian', ['Carnivore', 'Omnivore', 'Pacifist'], "A vegetarian avoids meat."],
+  ["One word for 'fear of closed spaces':", 'Claustrophobia', ['Acrophobia', 'Agoraphobia', 'Hydrophobia'], "Claustrophobia is the fear of confined places."],
+  ["One word for 'the scientific study of birds':", 'Ornithology', ['Entomology', 'Zoology', 'Ecology'], "Ornithology is the study of birds."],
+  ["Choose the correctly spelt word.", 'Necessary', ['Neccessary', 'Necesary', 'Necessery'], "Correct spelling: necessary (one c, two s)."],
+  ["Choose the correctly spelt word.", 'Privilege', ['Priviledge', 'Previlege', 'Privelege'], "Correct spelling: privilege."],
+  ["Identify the segment with an error: Each of the students (a) have (b) submitted the form (c). If there is no error, choose D.", 'b', ['a', 'c', 'No error'], "'Each' takes a singular verb: 'has submitted'."],
+  ["Identify the segment with an error: He is one of the best (a) player (b) in the team (c). If there is no error, choose D.", 'b', ['a', 'c', 'No error'], "'One of the best' is followed by a plural noun: 'players'."],
+  ["Canine : Dog :: Feline : ?", 'Cat', ['Horse', 'Wolf', 'Cow'], "Canine relates to dogs, feline relates to cats."]
+];
+exports.RC = {
+  content: "Sleep researchers have long observed that teenagers fall asleep later than children or adults. This is not laziness: puberty shifts the body's internal clock, delaying the release of the sleep hormone melatonin by about two hours. Yet most schools start early in the morning, forcing teenagers to wake at a time when their bodies are still biologically in the night. Schools that moved their start times later reported better attendance and improved grades.",
+  qs: [
+    ["According to the passage, why do teenagers fall asleep later?", 'Puberty delays the release of melatonin', ['They are lazy', 'They use more screens', 'Schools assign more homework'], "The passage attributes it to a shift in the internal clock during puberty."],
+    ["What benefit did schools see after starting later?", 'Better attendance and improved grades', ['Lower costs', 'Shorter holidays', 'Fewer teachers needed'], "The last sentence states better attendance and improved grades."]
+  ]
+};
+
+// 32 quantitative questions
+exports.QDI = [
+  ["A shopkeeper buys an article for ₹600 and sells it for ₹750. What is his profit percentage?", '25%', ['20%', '30%', '15%'], "Profit = 150; 150/600 × 100 = 25%."],
+  ["An article is marked at ₹1200 and sold at a 15% discount. What is the selling price?", '₹1020', ['₹1000', '₹1080', '₹1050'], "1200 × 0.85 = 1020."],
+  ["What is the simple interest on ₹8000 at 5% per annum for 3 years?", '₹1200', ['₹1000', '₹1500', '₹1600'], "SI = 8000 × 5 × 3 / 100 = 1200."],
+  ["What is the compound interest on ₹10000 at 10% per annum for 2 years (compounded annually)?", '₹2100', ['₹2000', '₹2200', '₹2500'], "10000 × 1.21 − 10000 = 2100."],
+  ["Two numbers are in the ratio 3 : 5 and their sum is 96. What is the larger number?", '60', ['48', '56', '64'], "Larger = 96 × 5/8 = 60."],
+  ["A 40 litre mixture of milk and water has milk and water in the ratio 3 : 2. How much water must be added to make the ratio 3 : 4?", '16 litres', ['8 litres', '12 litres', '20 litres'], "Milk = 24, water = 16. For 3 : 4, water must be 32, so add 16."],
+  ["A can finish a work in 10 days and B in 15 days. In how many days will they finish it working together?", '6 days', ['5 days', '7.5 days', '8 days'], "Rate = 1/10 + 1/15 = 1/6."],
+  ["Pipe A can fill a tank in 12 hours and pipe B can empty it in 18 hours. If both are opened together, how long will the empty tank take to fill?", '36 hours', ['30 hours', '24 hours', '48 hours'], "Net rate = 1/12 − 1/18 = 1/36."],
+  ["A car travels at 60 km/h for 2 hours and then at 40 km/h for 3 hours. What is its average speed for the whole journey?", '48 km/h', ['50 km/h', '52 km/h', '45 km/h'], "Distance = 120 + 120 = 240 km in 5 hours."],
+  ["Two trains of lengths 120 m and 180 m run in opposite directions at 54 km/h and 36 km/h. How long will they take to cross each other?", '12 seconds', ['10 seconds', '15 seconds', '18 seconds'], "Relative speed = 90 km/h = 25 m/s; 300/25 = 12 s."],
+  ["A boat goes 15 km/h downstream (12 km/h in still water, stream 3 km/h). How long will it take to cover 30 km downstream?", '2 hours', ['2.5 hours', '3 hours', '1.5 hours'], "30 / 15 = 2 hours."],
+  ["The average of 10 numbers is 15. If one number, 25, is replaced by 45, what is the new average?", '17', ['16', '18', '19'], "Sum increases by 20, so the average increases by 2."],
+  ["A father is 3 times as old as his son. After 10 years he will be twice as old as the son. What is the son's present age?", '10 years', ['12 years', '15 years', '8 years'], "3S + 10 = 2(S + 10) gives S = 10."],
+  ["A salary is increased by 20% and then decreased by 20%. What is the net change?", 'Decrease of 4%', ['No change', 'Increase of 4%', 'Decrease of 2%'], "1.2 × 0.8 = 0.96."],
+  ["Two fair coins are tossed. What is the probability of getting at least one head?", '3/4', ['1/2', '1/4', '2/3'], "1 − P(no heads) = 1 − 1/4 = 3/4."],
+  ["How many distinct arrangements can be made from the letters of the word LEVEL?", '30', ['60', '120', '15'], "5! / (2! × 2!) = 30."],
+  ["What is the length of the diagonal of a rectangle of sides 15 cm and 8 cm?", '17 cm', ['16 cm', '18 cm', '23 cm'], "√(225 + 64) = 17."],
+  ["The circumference of a circle is 44 cm. What is its area? (Use π = 22/7)", '154 cm²', ['144 cm²', '176 cm²', '308 cm²'], "r = 7; area = 22/7 × 49 = 154."],
+  ["What is the remainder when 2^10 is divided by 7?", '2', ['1', '3', '4'], "2^3 ≡ 1 (mod 7), so 2^10 = 2^9 × 2 ≡ 2."],
+  ["If $x + \\frac{1}{x} = 5$, what is $x^2 + \\frac{1}{x^2}$?", '23', ['25', '27', '21'], "Square both sides: x² + 1/x² + 2 = 25."],
+  ["What is the smallest number divisible by 12, 15 and 20?", '60', ['120', '180', '30'], "LCM(12, 15, 20) = 60."],
+  ["30% of a number is 72. What is the number?", '240', ['216', '200', '300'], "72 / 0.3 = 240."],
+  ["A sum of ₹5000 earns ₹900 as simple interest in 3 years. What is the rate of interest per annum?", '6%', ['5%', '8%', '9%'], "R = 900 × 100 / (5000 × 3) = 6."],
+  ["A and B invest ₹4000 and ₹6000 in a business. If the profit is ₹5000, what is A's share?", '₹2000', ['₹2500', '₹3000', '₹1500'], "Ratio 2 : 3, so A gets 2/5 × 5000 = 2000."],
+  ["What is the sum of the first 20 natural numbers?", '210', ['200', '420', '190'], "n(n + 1)/2 = 20 × 21 / 2 = 210."],
+  ["The cost of 12 pens is ₹90. What is the cost of 20 pens?", '₹150', ['₹140', '₹160', '₹180'], "Cost per pen = 7.5; 20 × 7.5 = 150."],
+  ["The table shows sales (in units) of three products.\n\n| Product | 2022 | 2023 |\n|---|---|---|\n| A | 120 | 150 |\n| B | 150 | 160 |\n| C | 130 | 150 |\n\nWhat is the overall percentage growth in total sales from 2022 to 2023?", '15%', ['12%', '14%', '18%'], "Totals: 400 → 460, growth = 60/400 = 15%."],
+  ["A company's expenditure of ₹20 lakh is split as Salary 40%, Rent 15%, Raw material 30% and Others 15%. How much is spent on raw material?", '₹6 lakh', ['₹5 lakh', '₹7 lakh', '₹8 lakh'], "30% of 20 = 6."],
+  ["What is the area of a rectangle?\nI. Its perimeter is 30 cm.\nII. Its length is twice its breadth.", 'Both statements together are required', ['Statement I alone is sufficient', 'Statement II alone is sufficient', 'Either statement alone is sufficient'], "Together: 2(3b) = 30 so b = 5, l = 10, area = 50."],
+  ["Is x an even number?\nI. x + 3 is odd.\nII. x is divisible by 4.", 'Either statement alone is sufficient', ['Statement I alone is sufficient', 'Statement II alone is sufficient', 'Both statements together are required'], "I gives x even; II also gives x even."],
+  ["The population of a town is 50000 and it increases by 10% every year. What will it be after 2 years?", '60500', ['60000', '55000', '61000'], "50000 × 1.1 × 1.1 = 60500."],
+  ["The angles of a triangle are in the ratio 2 : 3 : 4. What is the largest angle?", '80°', ['60°', '70°', '90°'], "180 × 4/9 = 80."],
+  ["What is the median of 7, 3, 9, 5, 11?", '7', ['5', '9', '8'], "Sorted: 3, 5, 7, 9, 11."]
+];
+
+// 44 reasoning questions (type tag only for mixing)
+exports.ALR = [
+  ["Find the next number: 2, 6, 12, 20, 30, ?", '42', ['40', '44', '36'], "Differences 4, 6, 8, 10, next 12."],
+  ["Find the next number: 1, 4, 9, 16, 25, ?", '36', ['30', '35', '49'], "Perfect squares."],
+  ["Find the next number: 3, 6, 12, 24, 48, ?", '96', ['72', '84', '108'], "Each term is double the previous."],
+  ["Find the next number: 2, 5, 10, 17, 26, ?", '37', ['35', '36', '40'], "n² + 1."],
+  ["Find the next number: 1, 2, 6, 24, 120, ?", '720', ['600', '840', '480'], "Factorials."],
+  ["Find the next number: 100, 95, 85, 70, 50, ?", '25', ['20', '30', '35'], "Subtract 5, 10, 15, 20, 25."],
+  ["Find the next number: 5, 11, 23, 47, 95, ?", '191', ['190', '189', '185'], "Each term = 2 × previous + 1."],
+  ["Find the next number: 1, 8, 27, 64, 125, ?", '216', ['196', '256', '343'], "Perfect cubes."],
+  ["Find the next number: 7, 14, 28, 56, ?", '112', ['84', '98', '120'], "Doubling."],
+  ["If APPLE is coded as BQQMF, how is MANGO coded?", 'NBOHP', ['NBNHP', 'LZMFN', 'NCOHP'], "Each letter is shifted one place forward."],
+  ["If LOGIC is coded as CIGOL, how is PUZZLE coded?", 'ELZZUP', ['PUZZEL', 'ELZZPU', 'ELUZZP'], "The word is written in reverse."],
+  ["In a code, 'sky is blue' = 'ka lo ma' and 'blue is good' = 'ma ka ni'. What is the code for 'sky'?", 'lo', ['ka', 'ma', 'ni'], "'blue is' = 'ma ka' in both, so 'sky' = 'lo'."],
+  ["If MOTHER is written as NPUIFS, how is FATHER written?", 'GBUIFS', ['GBTIFS', 'EZSGDQ', 'GCUIFS'], "Each letter is shifted one place forward."],
+  ["Ravi walks 10 m east, turns left and walks 5 m, then turns left and walks 10 m. How far and in which direction is he from the start?", '5 m north', ['5 m south', '10 m west', '15 m north'], "He ends up directly 5 m north of the starting point."],
+  ["A person facing north turns 90° clockwise and then 180° anticlockwise. Which direction is he facing now?", 'West', ['East', 'North', 'South'], "North → East → West."],
+  ["Rohan walks 3 km south and then 4 km west. What is his straight-line distance from the start?", '5 km', ['7 km', '4 km', '6 km'], "√(9 + 16) = 5."],
+  ["A is B's sister. C is B's mother. D is C's father. E is D's mother. How is A related to D?", 'Granddaughter', ['Daughter', 'Niece', 'Great-granddaughter'], "A is C's daughter, hence D's granddaughter."],
+  ["Pointing to a photograph, a man said, 'I have no brother or sister, but that man's father is my father's son.' Whose photograph is it?", 'His son', ['Himself', 'His father', 'His nephew'], "My father's son is myself, so the man in the photo's father is me."],
+  ["X is the father of Y. Y is the sister of Z. Z is the son of W. How is W related to X?", 'Wife', ['Sister', 'Mother', 'Daughter'], "W is the mother of Z, whose father is X."],
+  ["In a row of 30 people, Meena is 8th from the left and Sunita is 12th from the right. How many people are between them?", '10', ['9', '11', '12'], "Sunita is 19th from the left; 19 − 8 − 1 = 10."],
+  ["A is older than B, B is older than C, D is younger than C, and E is older than A. Who is the oldest?", 'E', ['A', 'B', 'D'], "E > A > B > C > D."],
+  ["In a queue, Ravi is 14th from the front and 19th from the back. How many people are in the queue?", '32', ['33', '31', '34'], "14 + 19 − 1 = 32."],
+  ["What is the angle between the hour and minute hands of a clock at 6:30?", '15°', ['0°', '30°', '45°'], "Hour hand at 195°, minute hand at 180°."],
+  ["If 1 January 2024 is a Monday, what day is 1 March 2024?", 'Friday', ['Thursday', 'Saturday', 'Wednesday'], "2024 is a leap year: 31 + 29 = 60 days, 60 mod 7 = 4."],
+  ["How many times do the hands of a clock coincide in 12 hours?", '11', ['12', '10', '13'], "They overlap 11 times in 12 hours."],
+  ["Statements: All roses are flowers. Some flowers are red.\nConclusions: I. Some roses are red. II. Some flowers are roses.", 'Only II follows', ['Only I follows', 'Both I and II follow', 'Neither I nor II follows'], "II follows by conversion; I does not follow."],
+  ["Statements: Some pens are books. All books are tables.\nConclusions: I. Some pens are tables. II. Some tables are pens.", 'Both I and II follow', ['Only I follows', 'Only II follows', 'Neither I nor II follows'], "Pens that are books are tables, so both follow."],
+  ["Statements: No cat is a dog. Some dogs are birds.\nConclusions: I. Some birds are not cats. II. No bird is a cat.", 'Only I follows', ['Only II follows', 'Both I and II follow', 'Neither I nor II follows'], "Dogs that are birds are not cats, so I follows; II is not certain."],
+  ["Statements: All A are B. All B are C.\nConclusions: I. All A are C. II. Some C are A.", 'Both I and II follow', ['Only I follows', 'Only II follows', 'Neither I nor II follows'], "Both follow by the syllogism."],
+  ["Four friends A, B, C and D sit around a square table facing the centre. A sits opposite C and B is on A's right. Who sits on A's left?", 'D', ['B', 'C', 'A'], "The only remaining seat is D's."],
+  ["A red box is heavier than a blue box. A green box is lighter than the blue box. Which box is the heaviest?", 'Red', ['Blue', 'Green', 'Cannot be determined'], "Red > Blue > Green."],
+  ["If + means ×, × means −, − means ÷ and ÷ means +, what is the value of 12 + 3 × 4 − 2 ÷ 5?", '39', ['41', '35', '37'], "12 × 3 − 4 ÷ 2 + 5 = 36 − 2 + 5 = 39."],
+  ["Find the odd one out: 16, 25, 36, 48, 49", '48', ['16', '36', '49'], "All others are perfect squares."],
+  ["Find the odd one out: Mango, Apple, Potato, Banana", 'Potato', ['Mango', 'Apple', 'Banana'], "Potato is a vegetable; the rest are fruits."],
+  ["Pen : Write :: Knife : ?", 'Cut', ['Sharp', 'Kitchen', 'Steel'], "A pen is used to write; a knife is used to cut."],
+  ["Bird : Nest :: Bee : ?", 'Hive', ['Honey', 'Flower', 'Sting'], "A bee lives in a hive."],
+  ["Hour : Day :: Month : ?", 'Year', ['Week', 'Season', 'Decade'], "Twelve months make a year, as 24 hours make a day."],
+  ["Find the next letter: A, C, F, J, O, ?", 'U', ['T', 'V', 'S'], "Gaps increase 2, 3, 4, 5, then 6."],
+  ["Find the next pair: AZ, BY, CX, DW, ?", 'EV', ['EU', 'FV', 'EW'], "First letters go forward, second letters go backward."],
+  ["Find the next letter: Z, X, V, T, ?", 'R', ['S', 'Q', 'P'], "Skip one letter backward each time."],
+  ["Find the missing number.\n\n| 2 | 3 | 6 |\n|---|---|---|\n| 4 | 5 | 20 |\n| 6 | 7 | ? |", '42', ['13', '36', '48'], "Third column = product of the first two."],
+  ["Statement: 'Buy one pair of shoes, get one free this weekend.'\nAssumptions: I. People like free offers. II. Shoes are not sold at any other time.", 'Only I is implicit', ['Only II is implicit', 'Both are implicit', 'Neither is implicit'], "Only the first assumption underlies the offer."],
+  ["Statement: Many students are failing in Mathematics.\nCourses of action: I. Introduce remedial classes. II. Remove the subject from the syllabus.", 'Only I follows', ['Only II follows', 'Both follow', 'Neither follows'], "Remedial classes address the problem; removing the subject is extreme."],
+  ["Find the next number: 4, 9, 19, 39, ?", "79", ["69", "78", "89"], "Each term = 2 × previous + 1."]
+];
+exports.DS = DS; exports.SY = SY;

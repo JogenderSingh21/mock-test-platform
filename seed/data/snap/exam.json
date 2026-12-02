@@ -1,0 +1,82 @@
+{
+  "id": "snap",
+  "name": "SNAP",
+  "fullName": "Symbiosis National Aptitude Test",
+  "institute": "SIBM",
+  "durationMinutes": 60,
+  "sectionTimed": false,
+  "marking": {
+    "mcq": {
+      "correct": 1,
+      "incorrect": -0.25
+    },
+    "tita": {
+      "correct": 1,
+      "incorrect": 0
+    }
+  },
+  "sections": [
+    {
+      "id": "ge",
+      "name": "General English",
+      "questionCount": 15,
+      "short": "English"
+    },
+    {
+      "id": "qdi",
+      "name": "Quantitative, Data Interpretation & Data Sufficiency",
+      "questionCount": 20,
+      "short": "Quant & DI"
+    },
+    {
+      "id": "alr",
+      "name": "Analytical & Logical Reasoning",
+      "questionCount": 25,
+      "short": "Reasoning"
+    }
+  ],
+  "tests": [
+    {
+      "id": "snap-2020-test-1",
+      "title": "SNAP 2020 Test 1",
+      "year": 2020,
+      "file": "tests/snap-2020-test-1.json"
+    },
+    {
+      "id": "snap-2021-test-1",
+      "title": "SNAP 2021 Test 1",
+      "year": 2021,
+      "file": "tests/snap-2021-test-1.json"
+    },
+    {
+      "id": "snap-2023-test-1",
+      "title": "SNAP 2023 Test 1",
+      "year": 2023,
+      "file": "tests/snap-2023-test-1.json"
+    },
+    {
+      "id": "snap-2024-test-1",
+      "title": "SNAP 2024 Test 1",
+      "year": 2024,
+      "file": "tests/snap-2024-test-1.json"
+    },
+    {
+      "id": "snap-2025-test-1",
+      "title": "SNAP 2025 Test 1 (AI-completed)",
+      "year": 2025,
+      "file": "tests/snap-2025-test-1.json"
+    },
+    {
+      "id": "snap-2025-test-2",
+      "title": "SNAP 2025 Test 2 (AI-generated practice set)",
+      "year": 2025,
+      "file": "tests/snap-2025-test-2.json"
+    },
+    {
+      "id": "snap-2025-test-3",
+      "title": "SNAP 2025 Test 3 (AI-generated practice set)",
+      "year": 2025,
+      "file": "tests/snap-2025-test-3.json"
+    }
+  ]
+}

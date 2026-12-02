@@ -1,0 +1,1029 @@
+{
+  "examId": "snap",
+  "id": "snap-2023-test-1",
+  "title": "SNAP 2023 Test 1",
+  "year": 2023,
+  "sets": [],
+  "questions": [
+    {
+      "id": "ge-01",
+      "sectionId": "ge",
+      "number": 1,
+      "type": "mcq",
+      "setId": null,
+      "text": "Given below are the statements with blanks. You are required to fill in the blanks with the appropriate option so that the sentence has correct tense.\nWe ________ to the beach when it started raining.",
+      "images": [],
+      "options": [
+        "went",
+        "have gone",
+        "were going",
+        "had gone"
+      ],
+      "answer": "C",
+      "explanation": "This sentence is in the past continuous tense, indicating an ongoing action in the past. \"Were going\" fits the context of the sentence, indicating that the action of going to the beach was in progress when it started raining. Option (C)"
+    },
+    {
+      "id": "ge-02",
+      "sectionId": "ge",
+      "number": 2,
+      "type": "mcq",
+      "setId": null,
+      "text": "In the following question, out of the four alternatives, select the alternative which best expresses the meaning of the idiom/phrase.:\nSalt of the earth",
+      "images": [],
+      "options": [
+        "There’s a good aspect to every bad situation",
+        "Reverse the situation",
+        "To be practical and sensible.",
+        "Being honest and good"
+      ],
+      "answer": "D",
+      "explanation": "‘Salt of the earth' refers, to be honest, and good at the same time. Therefore, option D is the right answer."
+    },
+    {
+      "id": "ge-03",
+      "sectionId": "ge",
+      "number": 3,
+      "type": "mcq",
+      "setId": null,
+      "text": "Identify the prefix word in the given sentence:\nThe multilingual tour guide expertly navigated the group through the crowded streets of the city, providing fascinating historical anecdotes and insights in multiple languages.",
+      "images": [],
+      "options": [
+        "anecdotes",
+        "multilingual",
+        "insights",
+        "navigated"
+      ],
+      "answer": "B",
+      "explanation": "The prefix word here is \"multilingual\" [prefix: \"multi-\"]. Option B is the correct choice."
+    },
+    {
+      "id": "ge-04",
+      "sectionId": "ge",
+      "number": 4,
+      "type": "mcq",
+      "setId": null,
+      "text": "Select the word which is opposite in meaning to the given word.\nWHODUNIT",
+      "images": [],
+      "options": [
+        "conundrum",
+        "enigma",
+        "manifest",
+        "innuendo"
+      ],
+      "answer": "C",
+      "explanation": "Whodunit is a story dealing with a crime and its solution. The synonyms of this are enigma, mystery, thriller. Conundrum also means a paradoxical problem. Innuendo is an indirect or subtle reference. The only word which is opposite in meaning here is manifest."
+    },
+    {
+      "id": "ge-05",
+      "sectionId": "ge",
+      "number": 5,
+      "type": "mcq",
+      "setId": null,
+      "text": "Identify the correct part of speech of the **highlighted words** in this paragraph\n\"In the bustling city, cars zoomed past, honking their **horns** impatiently. People **hurriedly** walked along the crowded sidewalks, clutching their umbrellas tightly as rain poured down. Laughter echoed from nearby cafes, filling the air with a cheerful **ambience**. Streetlights illuminated the darkening streets, creating a warm glow.\"",
+      "images": [],
+      "options": [
+        "Horns - Verb, Hurriedly - Adverb, Ambience- Adjective",
+        "Horns - Adverb, Hurriedly - verb, Ambience- Adjective",
+        "Horns - Verb, Hurriedly - Adverb, Ambience- noun",
+        "Horns - Noun, Hurriedly - Adverb, Ambience- Noun"
+      ],
+      "answer": "D",
+      "explanation": "1. \"horns\" - Noun Explanation: \"Horns\" is a plural noun referring to the loud sound-producing devices on vehicles.\n2. \"hurriedly\" - Adverb Explanation: \"Hurriedly\" is an adverb that describes the manner in which an action is performed. It modifies the verb \"walked\" in the sentence.\n3. \"ambience\" - Noun Explanation: \"Ambience\" is a noun that refers to the atmosphere or mood of a particular place or environment."
+    },
+    {
+      "id": "ge-06",
+      "sectionId": "ge",
+      "number": 6,
+      "type": "mcq",
+      "setId": null,
+      "text": "Which type of figurative language has been used in the sentence given below:\nThe alarm clock buzzed at the time I was going to the bathroom.",
+      "images": [],
+      "options": [
+        "Onomatopoeia",
+        "Personification",
+        "Hyperbole",
+        "Alliteration"
+      ],
+      "answer": "A",
+      "explanation": "The figure of speech used here is onomatopoeia. Onomatopoeia is a language that names something or an action by imitating the sound associated with it."
+    },
+    {
+      "id": "ge-07",
+      "sectionId": "ge",
+      "number": 7,
+      "type": "mcq",
+      "setId": null,
+      "text": "In the following question, a sentence has been given in Active/Passive Voice. Out of the four alternatives suggested, select the one which best expresses the same sentence in Passive/Active Voice. The electricity bill was paid by Arjun.",
+      "images": [],
+      "options": [
+        "Arjun pays the electricity bill.",
+        "Arjun had paid the electricity bill.",
+        "Arjun paid the electricity bill.",
+        "Arjun has paid the electricity bill."
+      ],
+      "answer": "C",
+      "explanation": "The given sentence is in passive voice. Hence, to change it into active voice, we have to interchange the subject and object while keeping the same tense. The tense here is 'past tense'. Hence, the active voice is 'Arjun paid the electricity bill'. Hence, option C is the correct answer."
+    },
+    {
+      "id": "ge-08",
+      "sectionId": "ge",
+      "number": 8,
+      "type": "mcq",
+      "setId": null,
+      "text": "In the following question, a sentence has been given in Direct/Indirect speech. Out of the four alternatives suggested, select the one, which best express the same sentence in the Indirect/Direct speech. They said that they had won the competition.",
+      "images": [],
+      "options": [
+        "They said, “We won the competition”.",
+        "They said, “We are winning the competition”.",
+        "They said, “We will win the competition”.",
+        "They said, “They had won the competition”."
+      ],
+      "answer": "A",
+      "explanation": "The statement given is indirect speech and is in past perfect tense. So while converting to direct speech, the tense must be simple past tense. Also, ‘that’ must be removed in direct speech. Hence, the sentence in direct speech will be ‘They said, “We won the competition”.’\nHence, option A is the right choice."
+    },
+    {
+      "id": "ge-09",
+      "sectionId": "ge",
+      "number": 9,
+      "type": "mcq",
+      "setId": null,
+      "text": "Choose the part of the sentence that contains a grammatical error. Choose option 5 if the sentence is grammatically correct as it is. Ignore errors in punctuation.\nThere are degrees of greatness, (1)/ and there is a universal tendency (2)/ to think of the animals that have became extinct (3)/ as much greater than those of the present day. (4)",
+      "images": [],
+      "options": [
+        "1",
+        "2",
+        "3",
+        "4"
+      ],
+      "answer": "C",
+      "explanation": "The word in 3rd part should be “become” instead of “became”."
+    },
+    {
+      "id": "ge-10",
+      "sectionId": "ge",
+      "number": 10,
+      "type": "mcq",
+      "setId": null,
+      "text": "Identify the word which is similar to the meaning of the word given in capital letters.\nSEQUESTER",
+      "images": [],
+      "options": [
+        "isolate",
+        "remain",
+        "urge",
+        "wish"
+      ],
+      "answer": "A",
+      "explanation": "Sequester means to set or keep apart from others. Hence the correct answer is Option A."
+    },
+    {
+      "id": "ge-11",
+      "sectionId": "ge",
+      "number": 11,
+      "type": "mcq",
+      "setId": null,
+      "text": "In the following question, four words are given out of which one word is incorrectly spelt. Select the incorrectly spelt word.",
+      "images": [],
+      "options": [
+        "tyranny",
+        "miniature",
+        "visious",
+        "hierarchy"
+      ],
+      "answer": "C",
+      "explanation": "Visious is incorrect. The correct spelling is ‘vicious’.\nHence, option C is the correct option."
+    },
+    {
+      "id": "ge-12",
+      "sectionId": "ge",
+      "number": 12,
+      "type": "mcq",
+      "setId": null,
+      "text": "Which of the following is the meaning of the word given below?\nipso facto",
+      "images": [],
+      "options": [
+        "As per the fact",
+        "In fact",
+        "by the fact itself",
+        "in spite of the fact"
+      ],
+      "answer": "C",
+      "explanation": "Ipso facto is a Latin phrase, directly translated as \"by the fact itself\", which means that a specific phenomenon is a direct consequence, a resultant effect, of the action in question, instead of being brought about by a previous action. Hence C is the answer."
+    },
+    {
+      "id": "ge-13",
+      "sectionId": "ge",
+      "number": 13,
+      "type": "mcq",
+      "setId": null,
+      "text": "Sachin played ____ matches per year towards the end of his career. That was because he had _____ time on his hands than before.",
+      "images": [],
+      "options": [
+        "less, lesser",
+        "fewer, less",
+        "fewer, fewer",
+        "lesser, lesser"
+      ],
+      "answer": "B",
+      "explanation": "‘fewer’ is used with countable nouns and ‘less’ is used with uncountable nouns. So, the correct option in this case is option b)."
+    },
+    {
+      "id": "ge-14",
+      "sectionId": "ge",
+      "number": 14,
+      "type": "mcq",
+      "setId": null,
+      "text": "Fill in the blanks\nThe government’s ___ to ban cow slaughter has not __ down well with certain sections of the society.",
+      "images": [],
+      "options": [
+        "decision, gone",
+        "action, went",
+        "order, get",
+        "suggestion, acted"
+      ],
+      "answer": "A",
+      "explanation": "The first words of all the options make sense for the given blank but only ‘gone’ fits the second blank. Hence, option A is the correct answer."
+    },
+    {
+      "id": "ge-15",
+      "sectionId": "ge",
+      "number": 15,
+      "type": "mcq",
+      "setId": null,
+      "text": "Fill in the blanks\nThe butterflies ______ the insects are what the birds are among the higher animals—the most attractive and beautiful members of the great group to which they _____.",
+      "images": [],
+      "options": [
+        "along, reside",
+        "among, belong",
+        "between, exist",
+        "amid, form"
+      ],
+      "answer": "B",
+      "explanation": "The only words that can fit in blank 1 are among and amid. But, form doesn’t make any sense in the second blank. Thus, B is the correct answer."
+    },
+    {
+      "id": "qdi-01",
+      "sectionId": "qdi",
+      "number": 41,
+      "type": "mcq",
+      "setId": null,
+      "text": "By selling a T-shirt at 25% discount, Ramu manages to earn a profit of 20%. How much above the cost price did he mark the T-shirt?",
+      "images": [],
+      "options": [
+        "50%",
+        "60%",
+        "40%",
+        "30%"
+      ],
+      "answer": "B",
+      "explanation": "Let the cost price be 100, so he sold the t-shirt for 120\nBut 120 was after 25% discount\nSo marked price = 120/.75= 160\nSo he marked the t-shirt 60% above the cost price."
+    },
+    {
+      "id": "qdi-02",
+      "sectionId": "qdi",
+      "number": 42,
+      "type": "mcq",
+      "setId": null,
+      "text": "A local train having speed 36 Km/hr leaves Thane station and after 30 mins Chennai express leaves Thane station at speed of 72km/hr. What will be the time required by Chennai express to completely overtake the local train if both trains do not stop in between?",
+      "images": [],
+      "options": [
+        "1550 sec",
+        "1600 sec",
+        "1800 sec",
+        "1650 sec"
+      ],
+      "answer": "C",
+      "explanation": "Speed of local train = 36*5/18 m/s =10 m/s\nSo distance covered by it in 30 mins = 10 * 30 *60 = 18000 m\nSpeed of Chennai express = 72*5/18 m/s =20 m/s\nSince both travel in same direction, relative speed = 20 -10 = 10m/s\nSo, time required to overtake = distance / relative speed = 18000 /10 = 1800 sec\nSo C is the right choice."
+    },
+    {
+      "id": "qdi-03",
+      "sectionId": "qdi",
+      "number": 43,
+      "type": "mcq",
+      "setId": null,
+      "text": "A boat takes 4 hours to travel from P to Q upstream. If the distance between P and Q is 20 km and the speed of the boat in still water is 3 times the speed of the stream, then how much time will the boat take to travel from Q to P downstream?",
+      "images": [],
+      "options": [
+        "3 hours",
+        "2 hours",
+        "90 minutes",
+        "75 minutes"
+      ],
+      "answer": "B",
+      "explanation": "Let the speed of the boat be 3x and the speed of the stream be x.\nThen it is given that\n20/(3x-x) = 4\n=> 2x = 5\n=> x = 2.5\n=> Speed of the boat is 7.5 km/hr and speed of the stream is 2.5 km/hr\nNow while going downstream, the effective speed would be 7.5 + 2.5 = 10 km/hr\nHence the required time = 20/10 = 2 hours."
+    },
+    {
+      "id": "qdi-04",
+      "sectionId": "qdi",
+      "number": 44,
+      "type": "mcq",
+      "setId": null,
+      "text": "a,b,c d are 4 distinct even natural numbers less than 10. The highest power of 2 that will definitely divide the product of these 4 numbers is",
+      "images": [],
+      "options": [
+        "32",
+        "64",
+        "128",
+        "256"
+      ],
+      "answer": "C",
+      "explanation": "We know that a, b, c and d are distinct even natural numbers less than 10. Therefore, they must be 2, 4, 6 and 8.\nProduct of the 4 numbers =$2 * 4 * 6 * 8 = 2 * 2 * 2 * 2 * 3 * 2 * 2 * 2 = 2^7 * 3$\nTherefore, $2^7 = 128$ is the highest power of $2$ that will definitely divide the product. Hence, option C is the right answer."
+    },
+    {
+      "id": "qdi-05",
+      "sectionId": "qdi",
+      "number": 45,
+      "type": "mcq",
+      "setId": null,
+      "text": "It is given that $k^4 + \\frac{1}{k^4}$ = 47 (where k > 0), then find the value of $k^3 + \\frac{1}{k^3}$ .",
+      "images": [],
+      "options": [
+        "18",
+        "27",
+        "9",
+        "12"
+      ],
+      "answer": "A",
+      "explanation": "$k^4 + \\frac{1}{k^4} + 2 = 49 => (k^2 + \\frac{1}{k^2})^2 = 7^2 => k^2 + \\frac{1}{k^2} = 7.$\nSimilarly, $k^2 + \\frac{1}{k^2} + 2 = 9 => k + \\frac{1}{k} = 3.$\n$(k + 1/k)^3 = k^3 + 1/k^3 + 3(k + 1/k) => k^3 + 1/k^3 = 27 - 3 * 3 = 18.$"
+    },
+    {
+      "id": "qdi-06",
+      "sectionId": "qdi",
+      "number": 46,
+      "type": "mcq",
+      "setId": null,
+      "text": "A card is drawn from a pack of 100 cards numbered 1 to 100. Find the probability of drawing a number which is square?",
+      "images": [],
+      "options": [
+        "2/5",
+        "3/15",
+        "7/10",
+        "1/10"
+      ],
+      "answer": "D",
+      "explanation": "Here n(S) = 100 (As mentioned in the problem)\nFavorable cases to get the square cards = {1, 4, 9, 16, 25, 36, 49, 64, 81, 100}\nn(E) = 10\nProbability = n(E)/n(S) =10/100=1/10"
+    },
+    {
+      "id": "qdi-07",
+      "sectionId": "qdi",
+      "number": 47,
+      "type": "mcq",
+      "setId": null,
+      "text": "5 red, 4 blue and 3 green balls are kept in bag. Two balls are drawn at random from the bag. What is the probability that none of the two balls drawn is red in color?",
+      "images": [],
+      "options": [
+        "$\\frac{7}{12}$",
+        "$\\frac{3}{22}$",
+        "$\\frac{5}{12}$",
+        "$\\frac{7}{22}$"
+      ],
+      "answer": "D",
+      "explanation": "Probability of 1st ball being Non-red => $\\frac{7}{12}$\nProbability of 2nd ball being Non-red => $\\frac{6}{11}$\nSince, both the balls being non-red => $\\frac{6}{11} \\times \\frac{7}{12}$ => $\\frac{7}{22}$\nOption D is correct"
+    },
+    {
+      "id": "qdi-08",
+      "sectionId": "qdi",
+      "number": 48,
+      "type": "mcq",
+      "setId": null,
+      "text": "What is the sum of 2-digit numbers that are divisible by either 5 or 7?",
+      "images": [],
+      "options": [
+        "1580",
+        "1568",
+        "1673",
+        "1668"
+      ],
+      "answer": "B",
+      "explanation": "Number of two-digit numbers divisible by 5 = 10, 15, 20,......95\nNumber of two-digit numbers divisible by 7 = 14, 21, 28,.....98\nNumber of two-digit numbers divisible by 35 = 35, 70\nUsing $S_n = \\frac{n}{2}(2a + (n - 1)d)$\nSum of the numbers divisible by 5 $= \\frac{18}{2}(10 + 95) = 9 \\times 105 = 945$\nSum of the numbers divisible by 7 $= \\frac{13}{2}(14 + 98) = 13 \\times 56 = 728$\nWe need to subtract the numbers divisible by both 5 and 7 $= 35 + 70 = 105.$\nSo total $= 945 + 728 - 105 = 1568$"
+    },
+    {
+      "id": "qdi-09",
+      "sectionId": "qdi",
+      "number": 49,
+      "type": "mcq",
+      "setId": null,
+      "text": "According to a survey conducted in a neighbourhood, at least 70% of the people read the Hindu, at least 75% of the people read the Times of India and at least 80% of the people read the Deccan Chronicle. What is the minimum percentage of people in the neighbourhood, who read all three newspapers?",
+      "images": [],
+      "options": [
+        "20%",
+        "25%",
+        "22%",
+        "26%"
+      ],
+      "answer": "B",
+      "explanation": "Let the number of people who read exactly one newspaper be ‘a’, the number of people who read exactly two newspapers be ‘b’ and the number of people who read exactly three newspapers be ‘c’.\nSo, a + b + c = 100%\na + 2b + 3c >= 70% + 75% + 80% = 225%\n=> b + 2c >= 125\nTo find the minimum percentage of people who read all three newspapers, we have to minimize ‘c’. So, we have to maximize ‘b’.\nLet a = 0 => b+c = 100 and b+2c >= 125\n=> c >= 25\nSo, the minimum value of ‘c’ is 25. In this case, b = 75 and a = 0\nSo, at least 25% of the people in the neighbourhood read all the three newspapers."
+    },
+    {
+      "id": "qdi-10",
+      "sectionId": "qdi",
+      "number": 50,
+      "type": "mcq",
+      "setId": null,
+      "text": "Five spheres, each of radius 3 cm, are melted to form a new cylinder of the same radius. What is the height of the cylinder formed?",
+      "images": [],
+      "options": [
+        "30 cm",
+        "20 cm",
+        "75 cm",
+        "45 cm"
+      ],
+      "answer": "B",
+      "explanation": "Volume of one sphere = $\\frac{4}{3}\\pi R^3$ = $36\\pi$\nVolume of five spheres = $180\\pi$\nTherefore, volume of cylinder = $180\\pi$\nRadius of cylinder = 3 cm\n$\\pi R^2 H = 180\\pi$\nH = 20 cm\nHence, option B is the correct answer."
+    },
+    {
+      "id": "qdi-11",
+      "sectionId": "qdi",
+      "number": 51,
+      "type": "mcq",
+      "setId": null,
+      "text": "If (3,2) is the centroid of a triangle of vertices A(x,1), B(4,6) and C(-1, y) then find the value of (x+y) ?",
+      "images": [],
+      "options": [
+        "3",
+        "-5",
+        "5",
+        "-3"
+      ],
+      "answer": "C",
+      "explanation": "Centroid = $(\\frac{x_1+x_2+x_3}{3}, \\frac{y_1+y_2+y_3}{3})$\n(3, 2) = $(\\frac{x+4-1}{3}, \\frac{1+6+y}{3})$\n$\\frac{x+3}{3}$ = 3 and $\\frac{7+y}{3}$ = 2\nx+3 = 9 and 7+y = 6\nx = 6 and y = -1\nx+y = 6-1 = 5\nSo the answer is option C."
+    },
+    {
+      "id": "qdi-12",
+      "sectionId": "qdi",
+      "number": 52,
+      "type": "mcq",
+      "setId": null,
+      "text": "Find the radius of the circle that circumscribes an equilateral triangle of side 6 cm.",
+      "images": [],
+      "options": [
+        "$3\\sqrt{2}$ cm",
+        "$\\sqrt{3}$ cm",
+        "$\\sqrt{2}$ cm",
+        "$2\\sqrt{3}$ cm"
+      ],
+      "answer": "D",
+      "explanation": "We know that in an equilateral triangle, centroid, orthocentre, circumcentre, and incentre are all the same point.\nLet’s assume O is this point for triangle ABC.\nSo, AD is perpendicular to BC and bisects it as well. Also, O divides AD in the ratio 2:1.\n=> $AD^2 = AC^2 - DC^2 = 36 - 9 = 27.$\nSo, $AD = 3\\sqrt{3}$\nSince, O divides AD in the ratio 2:1, AO will be $2\\sqrt{3}$ which is the radius of the circle.\nThus, D is the correct answer."
+    },
+    {
+      "id": "qdi-13",
+      "sectionId": "qdi",
+      "number": 53,
+      "type": "mcq",
+      "setId": null,
+      "text": "A Movie theatre, J cinemas, screens four movies - W, X, Y and Z. The following table gives the data about the number of viewers of each movie for five days of a particular week.\n\n| | W | X | Y | Z |\n|---|---|---|---|---|\n| Monday | 120 | 94 | 136 | 46 |\n| Tuesday | 98 | 87 | 144 | 84 |\n| Wednesday | 110 | 123 | 120 | 88 |\n| Thursday | 135 | 140 | 150 | 94 |\n| Friday | 175 | 160 | 186 | 125 |\n\nThe total number of viewers on Friday is approximately what percent greater than the number of viewers on Monday?",
+      "images": [],
+      "options": [
+        "56%",
+        "63%",
+        "54%",
+        "67%"
+      ],
+      "answer": "B",
+      "explanation": "The given table is:\n\n| | W | X | Y | Z | Total |\n|---|---|---|---|---|---|\n| Monday | 120 | 94 | 136 | 46 | 396 |\n| Tuesday | 98 | 87 | 144 | 84 | 413 |\n| Wednesday | 110 | 123 | 120 | 88 | 441 |\n| Thursday | 135 | 140 | 150 | 94 | 519 |\n| Friday | 175 | 160 | 186 | 125 | 646 |\n| Total | 638 | 604 | 736 | 437 | 2415 |\n\nThe total number of viewers on Monday = 396\nThe total number of viewers on Friday = 646\nDifference = 250\nThe number of viewers in Friday is 250/396 * 100 = 63.13% greater than Monday, which is approximately 63%."
+    },
+    {
+      "id": "qdi-14",
+      "sectionId": "qdi",
+      "number": 54,
+      "type": "mcq",
+      "setId": null,
+      "text": "Refer to the table and answer the following questions.\nData related to the students of 5 sections\n\n| Sections | Number of students in the section | Percentage of the students who passesd | Ratio of girls who passed to boys who passed |\n|---|---|---|---|\n| A | | | 2 : 3 |\n| B | 80 | 40% | |\n| C | | 50% | 3 : 4 |\n| D | 90 | | 5 : 6 |\n| E | 60 | 90% | |\n\nIn section B, if 20 girls passed what is the ratio of the number of girls who passed to the number of boys who passed?",
+      "images": [],
+      "options": [
+        "1:2",
+        "2:1",
+        "5:3",
+        "3:5"
+      ],
+      "answer": "C",
+      "explanation": "Given ,\nThere are 80 students.\n40% of them passed, hence 32 students passed.\n20 of the students who passed are girls so the rest 12 are boys.\nThe ratio = 20 : 12 = 5 : 3"
+    },
+    {
+      "id": "qdi-15",
+      "sectionId": "qdi",
+      "number": 55,
+      "type": "mcq",
+      "setId": null,
+      "text": "How many pairs of letters are there in the word ‘ACADEMICS’ which have as many letters between them (both forward and backward directions) as in English alphabetical series?",
+      "images": [],
+      "options": [
+        "3",
+        "2",
+        "4",
+        "5"
+      ],
+      "answer": "A",
+      "explanation": "The required pairs of letters are:\nACAD --- ABCD\nACADE --- ABCDE\nDE\nHence, There are 3 pairs of letters."
+    },
+    {
+      "id": "qdi-16",
+      "sectionId": "qdi",
+      "number": 56,
+      "type": "mcq",
+      "setId": null,
+      "text": "A father is thrice as old as his son now. Six years before he was five times the age of his son. What was the age of father at the time of birth of his son ?",
+      "images": [],
+      "options": [
+        "36 years",
+        "24 years",
+        "22 years",
+        "30 years\n1             1\nloga+1 (91) + logb+1 (91) = 1. If a, b are integers, find the value of a+b."
+      ],
+      "answer": "B",
+      "explanation": "Let F be the age of father and S be the age of he son.\nGiven, F = 3S --> eq (1)\nand (F - 6) = 5(S - 6)\nF - 6 = 5S - 30\nSubstituting (1) in the equation\n3S - 6 = 5S - 30\n=> S = 12\nthus, F = 3S = 36\nthe age of the father at the time of birth of his son = 36 - 12 = 24 years"
+    },
+    {
+      "id": "qdi-17",
+      "sectionId": "qdi",
+      "number": 57,
+      "type": "mcq",
+      "setId": null,
+      "text": "Given that $\\frac{1}{\\log_{a+1}(91)} + \\frac{1}{\\log_{b+1}(91)} = 1$. If a, b are integers, find the value of a+b.",
+      "images": [],
+      "options": [
+        "18",
+        "90",
+        "92",
+        "Cannot be determined"
+      ],
+      "answer": "A",
+      "explanation": "$\\log_{91}(a + 1) + \\frac{1}{\\log_{b+1}(91)} = 1$ can be written as\n$\\log_{91}(a + 1) + \\log_{91}(b + 1) = 1$\n==> (a+1)(b+1) = 91\n==> (a,b) can be (90,0), (12,6), (6,12) or (0,90) (Since a+1, b+1 > 0).\n==> But a and b cannot be 0 as the base of the logarithm cannot be 1.\n==> a+b = 18"
+    },
+    {
+      "id": "qdi-18",
+      "sectionId": "qdi",
+      "number": 58,
+      "type": "mcq",
+      "setId": null,
+      "text": "A and B can complete a work in 40/3 days.B and C can complete the same work in 80/3 days.A and C can complete the work in 16 days.How many days can A,B and C together can complete the work ?",
+      "images": [],
+      "options": [
+        "80/7 days",
+        "12 days",
+        "80/9 days",
+        "13 days"
+      ],
+      "answer": "A",
+      "explanation": "Given (1/a)+(1/b)=3/40\n(1/b)+(1/c)=3/80\n(1/c)+(1/a)=1/16\n(1/a)-(1/c)=3/80\nAdding both the above equations we get\n(2/a)=1/10\na=20 days\nSubstituting in above equation we get b=40 days\nc=80 days\nThree combinedly can do the total work in x days\n(1/20)+(1/40)+(1/80)=1/x\nx=80/7 days"
+    },
+    {
+      "id": "qdi-19",
+      "sectionId": "qdi",
+      "number": 59,
+      "type": "mcq",
+      "setId": null,
+      "text": "A solution A contains alcohol and water in the ratio 1 : 3 and a solution B contains alcohol and water in ratio 4 : 5. If both the solutions are mixed in equal quantities what is the ratio of alcohol and water in the final mixture?",
+      "images": [],
+      "options": [
+        "33 : 67",
+        "25 : 47",
+        "44 : 69",
+        "8:9"
+      ],
+      "answer": "B",
+      "explanation": "Let amount of alcohol in A = x\nThus, total volume of solution A = x + 3x = 4x\nAmount of alcohol in B = 4k\nThus, total volume of solution B = 4k + 5k = 9k\nSince, volume of both solutions is equal 4x = 9k (1)\nRatio of alcohol in the final solution = (x + 4k)/(4x + 9k)\nOn substituting (1) we get ratio of alcohol in the final solution = 25 : 72\nThus, ratio of alcohol and water in the final solution = 25 : 47"
+    },
+    {
+      "id": "qdi-20",
+      "sectionId": "qdi",
+      "number": 60,
+      "type": "mcq",
+      "setId": null,
+      "text": "The ratio of Appu and Babu’s weights are in the ratio 5:6. If Appu’s weight reduces by 10 kilos, the ratio becomes 2:3. What is Babu’s weight?",
+      "images": [],
+      "options": [
+        "30",
+        "40",
+        "50",
+        "60"
+      ],
+      "answer": "D",
+      "explanation": "Let the weights be 5x and 6x. 5x - 10 : 6x = 2: 3 = > 12x = 15x - 30\nSo, x = 10. Babu’s weight = 6x = 60 kgs."
+    },
+    {
+      "id": "alr-01",
+      "sectionId": "alr",
+      "number": 16,
+      "type": "mcq",
+      "setId": null,
+      "text": "Read the following passage and choose the option that cannot be said to be an implicit assumption:\nThe pollution level in the city has skyrocketed in the past few months. The city corporation, in an attempt to curb the pollution, has made it mandatory for all vehicles to be fitted with catalytic converters. Also, it has proposed a policy by which only vehicles of a particular parity (odd or even numbered vehicles) can be driven on a particular day.",
+      "images": [],
+      "options": [
+        "Pollution from causes other than vehicles is negligible.",
+        "Restricting the vehicles that can be driven will force people to opt for alternative modes of transport or to pool the resources.",
+        "Vehicles are one of the major contributors to the pollution in the city.",
+        "Catalytic converters help to reduce the harmful emissions of the vehicles."
+      ],
+      "answer": "A",
+      "explanation": "The steps to curb pollution mainly addresses the vehicular pollution. Therefore, vehicles must be one of the major contributors to pollution level in the city. Since the corporation wants the people to install catalytic converters, we can infer that catalytic converters can reduce the emission levels. Also, the corporation proposes to allow vehicles of only a particular parity on a day. Therefore, the corporation thinks that this will force people to adopt alternative modes of transport to reach their destination. Also, the corporation puts down all the rules with a belief that the citizens will implement it. All options from B, C, D and E are implicit assumptions on which the rule has been made.\nJust because the pollution control measures address vehicular pollution, we cannot say that the pollution from other sources are negligible. Vehicular pollution can be the major contributor, but it does not necessarily mean that the other sources will not have significant share. Therefore, option A cannot be said to be an implicit assumption and hence, option A is the right answer."
+    },
+    {
+      "id": "alr-02",
+      "sectionId": "alr",
+      "number": 17,
+      "type": "mcq",
+      "setId": null,
+      "text": "Given below is a statement is followed by two assumptions. An assumption is something supposed or taken for granted. You have to consider the statement to be true even though it may seem untrue in the real life and decide which of the assumptions is implied in the statement.\nStatement: Watching TV for long hours also causes obesity.\nAssumption\n1: There are many causes of obesity of which watching TV is one.\n2: Watching TV for short hours doesn’t cause obesity.",
+      "images": [],
+      "options": [
+        "Only assumption 1 is implicit",
+        "Only assumption 2 is implicit",
+        "Either assumption 1 or assumption 2 is implicit",
+        "Neither assumption 1 nor assumption 2 is implicit"
+      ],
+      "answer": "B",
+      "explanation": "1- The position of the word “also” implies that watching TV (for long hours) causes many illnesses of which obesity is one. However, no information regarding obesity and its other causes is given. Hence, we cannot say that Assumption 1 is implicit.\n2 - The statement clearly mentions long hours. If watching TV for short hours also caused obesity then there would have been no need to specify \"long hours\". Hence, Assumption 2 is implicit."
+    },
+    {
+      "id": "alr-03",
+      "sectionId": "alr",
+      "number": 18,
+      "type": "mcq",
+      "setId": null,
+      "text": "Given below are two statements (A) and (B). These statements may be either independent causes or may be effects of independent causes or a common cause. One of these statements may be effect of the other statement. Read both the statements and decide which of the following answer choice correctly depicts the relationship between these two statements.\n(A) The glaciers at the poles of the earth are melting at a fast rate.\n(B) In recent times there has been a substantial increase in the incidents of earth quakes and volcanic eruptions.",
+      "images": [],
+      "options": [
+        "If statement (A) is the cause and statement (B) is its effect.",
+        "If statement (B) is the cause and statement (A) is its effect.",
+        "If both the statements (A) and (B) are effects of independent causes.",
+        "If both the statements (A) and (B) are independent causes."
+      ],
+      "answer": "C",
+      "explanation": "There is no relation between glaciers melting and increase in earthquakes and volcanos. So, both the statements (A) and (B) are effects of independent causes."
+    },
+    {
+      "id": "alr-04",
+      "sectionId": "alr",
+      "number": 19,
+      "type": "mcq",
+      "setId": null,
+      "text": "In the following question, two statements numbered I and II are given. There may be cause and effect relationship between the two statements. These two statements may be the effect of the same cause or independent causes. These statements may be independent causes without having any relationship.\nI. China’s economy is experiencing remarkable growth\nII. The standard of living in china has been growing since last few years",
+      "images": [],
+      "options": [
+        "Statement I is the cause and statement II is its effect",
+        "Statement II is the cause and statement I is its effect",
+        "Both the statements I and II are independent causes",
+        "Both the statements I and II are effects of independent causes"
+      ],
+      "answer": "A",
+      "explanation": "Statement I is causing Statement II. The growth of economy has improved the standard of living"
+    },
+    {
+      "id": "alr-05",
+      "sectionId": "alr",
+      "number": 20,
+      "type": "mcq",
+      "setId": null,
+      "text": "Should a terrorist who has killed a large number of people be executed?\nArguments:\nI: Yes, since killing him will set a good precedent and prevent any future damage he is likely to cause had he been alive.\nII: No, since killing a person is a violation of human rights.",
+      "images": [],
+      "options": [
+        "Only argument I is strong",
+        "Only argument II is strong",
+        "Either of the arguments is strong",
+        "Neither of the arguments is strong"
+      ],
+      "answer": "A",
+      "explanation": "It has been given in the question that the terrorist has killed a large number of people earlier. Definitely, the terrorist can be termed a potent threat to the society and he must be executed for the greater good. The offence is too heinous to think on humanitarian grounds. Therefore, only argument I is strong and hence, option A is the right answer."
+    },
+    {
+      "id": "alr-06",
+      "sectionId": "alr",
+      "number": 21,
+      "type": "mcq",
+      "setId": null,
+      "text": "Based on the statement given, classify the arguments as strong or weak. Choose the appropriate option based on the strengths of the argument:\nShould we ban weed ( a plant used for drug production)?\nArgument 1: Yes, as weed leads to health problems and mental instability, leading to increase in crime rates.\nArgument 2: No, a good chunk of people from hilly terrains depend on weed cultivation for their economic sustenance.",
+      "images": [],
+      "options": [
+        "Only argument 1 is strong",
+        "Only argument 2 is strong",
+        "Either argument 1 or argument 2 is strong",
+        "Both arguments 1 and 2 are strong"
+      ],
+      "answer": "A",
+      "explanation": "Argument 1 is strong. It talks about the side effects of weed consumption and its correlation with crime rates. The argument provides a strong reason to ban the cultivation of weed.\nArgument 2 is not strong. Weed cannot be allowed to be cultivated just because it provides sustenance for a sect of people. Hence, only argument 1 is strong."
+    },
+    {
+      "id": "alr-07",
+      "sectionId": "alr",
+      "number": 22,
+      "type": "mcq",
+      "setId": null,
+      "text": "In the question below, a statement is given, followed by two courses of action numbered I and II. A course of action is a practicable and feasible step or administrative decision for follow-up, improvement or further action concerning the problem, policy, etc. Based on the information in the statement, you have to assume everything in the statement to be true and decide which of the suggested courses of action logically follow(s) to pursue.\nStatement: The pollution levels in a city have reached hazardous levels, posing significant risks to the health and well-being of its residents.\nCourse of Action I: Implement strict emission control regulations and standards for industries and vehicles to reduce pollution levels.\nCourse of Action II: Promote and incentivize the use of public transportation and carpooling to decrease the number of vehicles on the road.",
+      "images": [],
+      "options": [
+        "Only I",
+        "Only II",
+        "Neither I nor II",
+        "Both I and II"
+      ],
+      "answer": "D",
+      "explanation": "Both courses of action can be considered as feasible steps to address the high pollution levels in the city.\nCourse of Action I focuses on implementing strict emission control regulations and standards for industries and vehicles. By imposing stricter regulations, such as limiting emissions and enforcing rigorous inspections, the city can effectively reduce pollution levels. This course of action aims to hold industries and vehicle owners accountable for their emissions and encourages the adoption of cleaner technologies, ultimately leading to a decrease in pollution.\nCourse of Action II suggests promoting and incentivizing the use of public transportation and carpooling. By encouraging residents to utilize public transportation systems and carpooling services, the number of vehicles on the road can be significantly reduced. This would subsequently decrease the overall emissions and pollution generated by individual vehicles. Providing incentives, such as discounted fares, dedicated carpool lanes, and improved public transportation infrastructure, can encourage more people to opt for sustainable modes of transportation.\nImplementing both of these courses of action in conjunction can lead to a comprehensive approach to address the pollution problem. Course of Action I focuses on reducing emissions at the source, while Course of Action II aims to decrease the overall number of vehicles contributing to pollution. By combining these strategies, the city can make significant strides in mitigating pollution levels and improving the environmental quality for its residents."
+    },
+    {
+      "id": "alr-08",
+      "sectionId": "alr",
+      "number": 23,
+      "type": "mcq",
+      "setId": null,
+      "text": "In each question below a statement is given followed by two courses of action numbered I and II. A course of action is a practicable and feasible step or administrative decision to be taken for follow- up, improvement or further action in regard to the problem, policy, etc. On the basis of the information given in the statement, you have to assume everything in the statement to be true, and decide which of the suggested courses of action logically follow(s) for pursuing.\nStatement : Chotu was caught by school principal for cheating in exams fourth time this year despite giving warning by the principal.\nCourses of action :\nI. Since warnings were clearly given earlier, Chotu must be rusticated from school.\nII. School authorities must specially start conducting open book exam for children like Chotu.",
+      "images": [],
+      "options": [
+        "if only I follows.",
+        "if only II follows.",
+        "if either I or II follows.",
+        "if neither I nor II follows."
+      ],
+      "answer": "D",
+      "explanation": "Action 1 will be the too extreme step as it may ruin the life of Chotu. Hence action 1 does not follow. Action 2 encourages special exam for different students which can be unfair for the particular group of students. Hence action 2 does not follow.\nThus, both the actions do not follow.\nHence option D is the correct choice."
+    },
+    {
+      "id": "alr-09",
+      "sectionId": "alr",
+      "number": 24,
+      "type": "mcq",
+      "setId": null,
+      "text": "Statement:\nShould unauthorized buildings in the city be demolished?\nConclusions:\nI. Yes, this will give out a clear message to builders to stop building any such new structures.\nII. No, there will be people residing in such buildings.",
+      "images": [],
+      "options": [
+        "Only argument I is strong",
+        "Only argument II is strong",
+        "Either I or II is strong",
+        "Neither I nor II is strong"
+      ],
+      "answer": "A",
+      "explanation": "Since demolishing unauthorized building will stop builders from constructing new unauthorized buildings.\nArgument I is strong.\nArgument II is not strong, as such people can be relocated to some other places. The important part is that unscrupulous activities of builders will stop.\nHence, option A is the correct choice."
+    },
+    {
+      "id": "alr-10",
+      "sectionId": "alr",
+      "number": 25,
+      "type": "mcq",
+      "setId": null,
+      "text": "In a certain code language,\n“happy life is forever” is coded as “ky st oi lm”\n“match risky is betting” is coded as “le oi pn az”\n“key to be happy” is coded as “lm dk kr fc”\n“bottle life to match” is coded as “le rc st dk”\nAnswer following questions based on the given information:\n“fc” is the code for which of the following?",
+      "images": [],
+      "options": [
+        "key",
+        "Happy",
+        "to",
+        "Either key or be"
+      ],
+      "answer": "D",
+      "explanation": "On comparing I and II, we can infer that \"is\" is the common word where \"oi\" is the code for it. Similarly, if we compare I and III and I and IV we get the codes for \"happy\" and \"life\" as \"Im\" and \"st\".\nOn comparing IV with II and III, we can see that the common words are \"match\" and \"to\". The code which is common between them is \"le\" and \"dk\". Hence, the code for \"match\" is \"le\" and for \"to\" it is \"dk\". The remaining code \"rc\" is for Bottle and \"ky\" is for \"forever\".\nThe codes for the given words are as follows,\nHappy - lm\nis - oi\nmatch - le\nto - dk\nlife - st\nbottle - rc\nforever - ky\nrisky/betting = pn/az\nkey/be = kr/fc\nThe code for key/be is kr/fc. fc can be either ‘key” or “be”. Hence, option D is the correct answer."
+    },
+    {
+      "id": "alr-11",
+      "sectionId": "alr",
+      "number": 26,
+      "type": "mcq",
+      "setId": null,
+      "text": "In a certain code language, ‘CRICKET’ is written as ‘DTLGPKA’ and ‘SUNNY’ is written as ‘TWQRE’, then what is the code for ‘BANNER’?",
+      "images": [],
+      "options": [
+        "DCQRJX’",
+        "CBQQJX’",
+        "CCQQJX’",
+        "CCQRJX"
+      ],
+      "answer": "D",
+      "explanation": "In the code language, the first letter of the original word is replaced with its next letter in the English alphabet. The second letter is replaced with a letter that is two ahead of the original letter, in the English alphabet and so on. So, the code for ‘BANNER’ is ‘CCQRJX’. Option d) is the correct answer."
+    },
+    {
+      "id": "alr-12",
+      "sectionId": "alr",
+      "number": 27,
+      "type": "mcq",
+      "setId": null,
+      "text": "A is son of the father of B. D is the mother of the granddaughter of C. E is the daughter of B and D is married to B. K is A’s son. How is K related to E?",
+      "images": [],
+      "options": [
+        "Brother",
+        "Cousin",
+        "Uncle",
+        "Nephew"
+      ],
+      "answer": "B",
+      "explanation": "A is the son of the father of B. Hence A and B are siblings. D is B’s wife. E is B’s daughter. Hence, K and E are cousins."
+    },
+    {
+      "id": "alr-13",
+      "sectionId": "alr",
+      "number": 28,
+      "type": "mcq",
+      "setId": null,
+      "text": "A man goes to a party and meets Rakesh, who is the man's mother's only son's daughter's husband. How is the man related to Rakesh?",
+      "images": [],
+      "options": [
+        "cousin",
+        "father-in-law",
+        "brother",
+        "son-in-law"
+      ],
+      "answer": "B",
+      "explanation": "The man's mother's only son would be the man himself and the man's daughter's husband - Rakesh would be his son-in-law. Thus, the man is the father-in-law of Rakesh,"
+    },
+    {
+      "id": "alr-14",
+      "sectionId": "alr",
+      "number": 29,
+      "type": "mcq",
+      "setId": null,
+      "text": "A series is given with one missing term. Choose the correct alternative from the given optons that will complete the series.\n24, 26.5, 21.5, 29, 19, ?",
+      "images": [],
+      "options": [
+        "29.5",
+        "33",
+        "31.5",
+        "27.5"
+      ],
+      "answer": "C",
+      "explanation": "24 + 2.5 = 26.5\n26.5 - 5 = 21.5\n21.5 + 7.5 = 29\n29 - 10 = 19\n19 + 12.5 = 31.5\nHence, option C is the right answer."
+    },
+    {
+      "id": "alr-15",
+      "sectionId": "alr",
+      "number": 30,
+      "type": "mcq",
+      "setId": null,
+      "text": "Each of the following questions has a series of numbers which follow a definite pattern except for one number. Identify the incorrect term of the series.\n13, 14, 27, 81, 320, 1605",
+      "images": [],
+      "options": [
+        "81",
+        "14",
+        "27",
+        "1605"
+      ],
+      "answer": "C",
+      "explanation": "14 = 13*1+1\n26 = 14*2-2\n81 = 26*3+3\n320 = 81*4-4\n320*5+5 = 1605\n27 is the incorrect term in the given series and hence, option C is the right answer."
+    },
+    {
+      "id": "alr-16",
+      "sectionId": "alr",
+      "number": 31,
+      "type": "mcq",
+      "setId": null,
+      "text": "In the given series below, certain trend is being followed in each term. Find the next term in the series which follows the same trend.\nBYXCDW , CXWDEV , DWVEFU , ?",
+      "images": [],
+      "options": [
+        "EVUFGT",
+        "EUVFTG",
+        "EVGTUF",
+        "EVTGFU"
+      ],
+      "answer": "A",
+      "explanation": "The opposite letter of B is Y.\nY-1 = X\nThe opposite letter of X is C\nC+1 = D\nThe opposite letter of D is W\nHence, BYXCDW.\nB+1 = C.\nThe opposite letter of C is X.\nX-1 = W\nThe opposite letter of W is D.\nD+1 = E\nThe opposite letter of E is V.\nSimilarly, missing term in the series will be\nD+1 = E\nThe opposite letter of E is V\nV-1 = U\nThe opposite letter of U is F\nF+1 = G\nThe opposite letter of G is T\nHence, EVUFGT"
+    },
+    {
+      "id": "alr-17",
+      "sectionId": "alr",
+      "number": 32,
+      "type": "mcq",
+      "setId": null,
+      "text": "Which of the following options follow the same rule as the terms given below:\nOEG, RHJ, WMO, ?",
+      "images": [],
+      "options": [
+        "VKD",
+        "ZPR",
+        "XMQ",
+        "ULP"
+      ],
+      "answer": "B",
+      "explanation": "O(15) - 10 = E(5)\nE(5) + 2 = G(7)\nR(18) - 10 = H(8)\nH(8) + 2 = J(10)\nUsing the same logic,\nZ(26) - 10 = P(16)\nP(16) + 2 = R(18)\nHence, option B is the right answer."
+    },
+    {
+      "id": "alr-18",
+      "sectionId": "alr",
+      "number": 33,
+      "type": "mcq",
+      "setId": null,
+      "text": "There of the four options are alike in a certain way. Choose the one which does not belong to that group.",
+      "images": [],
+      "options": [
+        "GMJ",
+        "MQO",
+        "KPM",
+        "DHF"
+      ],
+      "answer": "C",
+      "explanation": "In each of the options the third letter is the letter which lies exactly in the middle of first and second letters in english alphabets. This relationship is not being followed in option E. Hence E is the odd one out."
+    },
+    {
+      "id": "alr-19",
+      "sectionId": "alr",
+      "number": 34,
+      "type": "mcq",
+      "setId": null,
+      "text": "In this question three statements are given, followed by two conclusions. You have to consider the statements to be true even if they seem to be at variance from commonly known facts. You have to decide which of the given conclusions, if any, follows from the given statements and select the appropriate option.\nStatement I: Some planets are stars.\nStatement II: Some stars are satellites.\nStatement III: All satellites are meteors.\nConclusion I: All stars are meteors.\nConclusion II: Some planets can be meteors.",
+      "images": [],
+      "options": [
+        "Conclusion I follows",
+        "Conclusion II follows",
+        "Both conclusion I and conclusion II follow",
+        "Neither conclusion I nor conclusion II follow"
+      ],
+      "answer": "B",
+      "explanation": "From the above diagram, we can see that conclusion I does not follow.\nFrom the above venn diagram, we can see that conclusion II is possible.\nHence, option B is the correct answer."
+    },
+    {
+      "id": "alr-20",
+      "sectionId": "alr",
+      "number": 35,
+      "type": "mcq",
+      "setId": null,
+      "text": "Today is Saturday. After 243 days, it will be:",
+      "images": [],
+      "options": [
+        "Monday",
+        "Tuesday",
+        "Wednesday",
+        "Thursday"
+      ],
+      "answer": "D",
+      "explanation": "Since each day repeats after 7 days, which implies we need to check the number of odd days.\nRem (243/7) = 5.\nTherefore, After 243 days, it will be (Saturday +5) = Thursday.\nThe correct option is D"
+    },
+    {
+      "id": "alr-21",
+      "sectionId": "alr",
+      "number": 36,
+      "type": "mcq",
+      "setId": null,
+      "text": "P said, \"Q likes cricket.\"\nQ said, \"I don't like cricket.\"\nR said, \"P is lying.\"\nIf only one person tells the truth, who are the liars?",
+      "images": [],
+      "options": [
+        "P and R",
+        "Q and R",
+        "P and Q",
+        "None of these"
+      ],
+      "answer": "B",
+      "explanation": "Assume P tells the truth, which implies Q and R are the liars.\nAssume Q tells the truth, which implies P is a liar and R is the truth-teller. (This is not possible since it is given that only one person tells the truth.)\nAssume R tells the truth, which implies P is a liar and Q is telling the truth. (This is not possible since it is given that only one person tells the truth.)\nHence, Q and R are the liars.\nThe correct option is B."
+    },
+    {
+      "id": "alr-22",
+      "sectionId": "alr",
+      "number": 37,
+      "type": "mcq",
+      "setId": null,
+      "text": "What is the angle between the minute and hour hands of the clock at 8:40 PM?",
+      "images": [],
+      "options": [
+        "10 degree",
+        "15 degree",
+        "20 degree",
+        "18 degree"
+      ],
+      "answer": "C",
+      "explanation": "At 8:00 PM, the hour hand is at 240 degrees from vertical (12 o'clock).\nIn 40 minutes, the hour hand will move 40*(0.5) = 20 degrees ( since the hour hand moves at 0.5 degrees per minute). The hour hand made an angle (240+20) = 260 degrees from the vertical.\nIn 40 minutes, the minute hand will move 40*(6) = 240 degrees from the vertical. ( since the minute hand moves at 6 degrees per minute)\nHence, the angle between the hand is (260-240) = 20 degrees.\nThe correct option is C."
+    },
+    {
+      "id": "alr-23",
+      "sectionId": "alr",
+      "number": 38,
+      "type": "mcq",
+      "setId": null,
+      "text": "If the angle between 2 hands of a clock is 35 degrees and the hour hand is between 3 and 4, what time does the clock show?",
+      "images": [],
+      "options": [
+        "10 minutes past 3",
+        "$22\\frac{8}{11}$ minutes past 3",
+        "$23\\frac{7}{11}$ minutes past 3",
+        "both a and b"
+      ],
+      "answer": "D",
+      "explanation": "The hour hand covers 30 degrees in 1 hour or 0.5 degrees / min\nThe min hand covers 360 degrees in 1 hour of 6 degrees/ min\nHence, we can say that the the minute hand gains 6 - 0.5 = 5.5 degrees on hour hand, every minute.\nAt 3 p.m. the angle between the hands was 90 degrees\nHence there can be two possible cases, the minute hand can form a angle of 35 degrees both before and after the it crosses the hour hand.\nLet x be the number of minutes past 3.\ncase 1\n90 - 5.5x = 35\nx = 10\ncase 2\n5.5x - 90 = 35\nx = 125/5.5 = 250/11 = 22 8/11\nHence the angle between hour hand and minute hand will be 35 degrees at 10 and 22 8/11 minutes past 3"
+    },
+    {
+      "id": "alr-24",
+      "sectionId": "alr",
+      "number": 39,
+      "type": "mcq",
+      "setId": null,
+      "text": "Read the information given below carefully and answer the questions which follow.\nP, Q, R, S, T, U, V and W are six friends who are seated in a row. All of them are facing north. V is second to the right of U. S is third to the left of Q. There are 3 people sitting between P and W and neither P nor W are seated at the end positions. W is to the right of P and there are 4 people between R and T with R being to the left of T. There are 3 people T and U.\nFour of the following are similar in some way. Pick the odd one out.",
+      "images": [],
+      "options": [
+        "RU",
+        "VT",
+        "ST",
+        "WQ"
+      ],
+      "answer": "B",
+      "explanation": "Let’s number the positions as 1 to 8 from left to right. So 1 is the extreme left end and 8 is the extreme right end.\nNow it is given that there are 4 people between R and T with R being to the left of T. Hence the possible combinations are (1, 6), (2, 7) or (3, 8).\nLet’s consider all three cases\nIf R is at first position and T is 6th. Now U will have to be at 2nd position. This would mean that V is 4th. S is third to the left of Q. The only possibility for this would be that S is 5th and Q is 8th. P must be 3rd and W must be 7th. So our seating arrangement would be the one shown below.\nLet’s consider the second case\nIf R is 2nd and T is 7th: In this case U will be at 3rd position. V will be 5th. Now there will be no place for S to be 3rd of Q. Hence this arrangement is not possible.\nLet’s have a look at the third possibility\nR is 3rd and T is 8th. Here U will be 4th and V will be 6th. The only possibility for S to be third to the left of Q would be Q at 5 and S at 2. But in this case there will be 5 people between P and W which is in contradiction to the given information. Hence, this is also not possible. So, only first arrangement is possible. Hence our final arrangement would be"
+    },
+    {
+      "id": "alr-25",
+      "sectionId": "alr",
+      "number": 40,
+      "type": "mcq",
+      "setId": null,
+      "text": "Study the following information carefully and answer the given questions.\nA word and number arrangement machine when given an input line of words and numbers rearranges them following a particular rule in each step. The following is an illustration of input and rearrangement. Input: pepsi 56 coke sprite 12 fanta 32 48 rasna 15\nStep 1: coke pepsi sprite 12 fanta 32 48 rasna 15 56\nStep 2: coke 12 pepsi fanta 32 48 rasna 15 sprite 56\nStep 3: coke 12 fanta pepsi 32 rasna 15 48 sprite 56\nStep 4: coke 12 fanta 15 pepsi 32 rasna 48 sprite 56\nStep 4 is the final step of the process.\nAnother input is processed through the same machine.\nInput: 68 fly 24 38 pig 91 star 56 eagle air\nHow many steps are required to get the desired output from the given input?",
+      "images": [],
+      "options": [
+        "1",
+        "2",
+        "3",
+        "4"
+      ],
+      "answer": "D",
+      "explanation": "If we observe all the four steps given of first input, in the first step the word that comes first in the dictionary is arranged at the left most end and biggest number among the given numbers is arranged at the right most end. In the second step the word that comes last in the dictionary is arranged in the last but one position from the right end, and the smallest number is in the second position from the left end.\nAnd this process is repeated until words and number are arranged alternatively, such that words are in dictionary order from the left end and numbers are in ascending order\nThe following is the step-wise process for the given input\nInput: 68 fly 24 38 pig 91 star 56 eagle air\nStep 1: air 68 fly 24 38 pig star 56 eagle 91\nStep 2: air 24 68 fly 38 pig 56 eagle star 91\nStep 3: air 24 eagle fly 38 pig 56 68 star 91\nStep 4: air 24 eagle 38 fly 56 pig 68 star 91\nStep 4 is the last step."
+    }
+  ]
+}

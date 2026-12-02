@@ -1,0 +1,1114 @@
+{
+  "examId": "snap",
+  "id": "snap-2020-test-1",
+  "title": "SNAP 2020 Test 1",
+  "year": 2020,
+  "sets": [
+    {
+      "id": "set-1",
+      "content": "Directions (Qs. 55-56):\nEight people A, B, C, D, E, F, G and H are sitting on eight chairs kept symmetrically around a circular table, all facing the centre. The following are known:\n(i) F is sitting exactly opposite to C.\n(ii) D is not next to F.\n(iii) H is the only one sitting between G and C.\n(iv) E is sitting two places to the right of B and is not next to F.",
+      "images": []
+    }
+  ],
+  "questions": [
+    {
+      "id": "ge-01",
+      "sectionId": "ge",
+      "number": 1,
+      "type": "mcq",
+      "setId": null,
+      "text": "What is the meaning of ”spilling the beans”?",
+      "images": [],
+      "options": [
+        "To get scared extremely",
+        "To reveal a secret",
+        "To manage multiple tasks",
+        "To conceal the information"
+      ],
+      "answer": null,
+      "explanation": null
+    },
+    {
+      "id": "ge-02",
+      "sectionId": "ge",
+      "number": 2,
+      "type": "mcq",
+      "setId": null,
+      "text": "What is the meaning of ”Talking nineteen to the dozen”?",
+      "images": [],
+      "options": [
+        "Talking consciously",
+        "Running hurriedly",
+        "Keeping up",
+        "Speaking continuously"
+      ],
+      "answer": null,
+      "explanation": null
+    },
+    {
+      "id": "ge-03",
+      "sectionId": "ge",
+      "number": 3,
+      "type": "mcq",
+      "setId": null,
+      "text": "Identify figure of speech in the following sentence: ”I wandered lonely as a cloud”",
+      "images": [],
+      "options": [
+        "Simile",
+        "Personification",
+        "Onomatopoeia",
+        "Hyperbole"
+      ],
+      "answer": null,
+      "explanation": null
+    },
+    {
+      "id": "ge-04",
+      "sectionId": "ge",
+      "number": 4,
+      "type": "mcq",
+      "setId": null,
+      "text": "Identify figure of speech in the following sentence: ”A child is a fire to lit, not a vase to be filled.”",
+      "images": [],
+      "options": [
+        "Onomatopoeia",
+        "Personification",
+        "Simile",
+        "Metaphor"
+      ],
+      "answer": null,
+      "explanation": null
+    },
+    {
+      "id": "ge-05",
+      "sectionId": "ge",
+      "number": 5,
+      "type": "mcq",
+      "setId": null,
+      "text": "Choose the appropriate word to fill in the blank: What prevented her ____ coming?",
+      "images": [],
+      "options": [
+        "From",
+        "While",
+        "In",
+        "About"
+      ],
+      "answer": null,
+      "explanation": null
+    },
+    {
+      "id": "ge-06",
+      "sectionId": "ge",
+      "number": 6,
+      "type": "mcq",
+      "setId": null,
+      "text": "Which conjunction can fill in the following sentence? He had a severe tooth pain ____ he visited a doctor.",
+      "images": [],
+      "options": [
+        "In",
+        "Lest",
+        "So",
+        "Because"
+      ],
+      "answer": null,
+      "explanation": null
+    },
+    {
+      "id": "ge-07",
+      "sectionId": "ge",
+      "number": 7,
+      "type": "mcq",
+      "setId": null,
+      "text": "Which Adverb can be filled in the following sentence? He appeared ____ excited to see his mother.",
+      "images": [],
+      "options": [
+        "Slightly",
+        "Enough",
+        "So",
+        "Fairly"
+      ],
+      "answer": null,
+      "explanation": null
+    },
+    {
+      "id": "ge-08",
+      "sectionId": "ge",
+      "number": 8,
+      "type": "mcq",
+      "setId": null,
+      "text": "Fill in the blank with the most appropriate word. A ____ of singers",
+      "images": [],
+      "options": [
+        "Class",
+        "Team",
+        "Choir",
+        "Troupe"
+      ],
+      "answer": null,
+      "explanation": null
+    },
+    {
+      "id": "ge-09",
+      "sectionId": "ge",
+      "number": 9,
+      "type": "mcq",
+      "setId": null,
+      "text": "Fill in the blank to make the sentence grammatically and contextually correct. The world ____ better place to live.",
+      "images": [],
+      "options": [
+        "will be a better",
+        "would be a better",
+        "should be a good",
+        "would be a good"
+      ],
+      "answer": null,
+      "explanation": null
+    },
+    {
+      "id": "ge-10",
+      "sectionId": "ge",
+      "number": 10,
+      "type": "mcq",
+      "setId": null,
+      "text": "Which of the following is correctly spelt?",
+      "images": [],
+      "options": [
+        "Irrerievable",
+        "Irretrievable",
+        "Irretreivable",
+        "Irriteiveble"
+      ],
+      "answer": null,
+      "explanation": null
+    },
+    {
+      "id": "ge-11",
+      "sectionId": "ge",
+      "number": 11,
+      "type": "mcq",
+      "setId": null,
+      "text": "Fill in the blank with the appropriate word. He apologized ____.",
+      "images": [],
+      "options": [
+        "Predominantly",
+        "Proactively",
+        "Profusely",
+        "Purportedly"
+      ],
+      "answer": null,
+      "explanation": null
+    },
+    {
+      "id": "ge-12",
+      "sectionId": "ge",
+      "number": 12,
+      "type": "mcq",
+      "setId": null,
+      "text": "Fill in the blank with the appropriate phrase. A ship was ____.",
+      "images": [],
+      "options": [
+        "Holed up",
+        "Halting on",
+        "Hauled at",
+        "Heed at"
+      ],
+      "answer": null,
+      "explanation": null
+    },
+    {
+      "id": "ge-13",
+      "sectionId": "ge",
+      "number": 13,
+      "type": "mcq",
+      "setId": null,
+      "text": "Which of the following is a compound word?",
+      "images": [],
+      "options": [
+        "Colorado",
+        "Knowledge",
+        "Butterfly",
+        "Raincheck"
+      ],
+      "answer": null,
+      "explanation": null
+    },
+    {
+      "id": "ge-14",
+      "sectionId": "ge",
+      "number": 14,
+      "type": "mcq",
+      "setId": null,
+      "text": "What is the meaning of Largesse?",
+      "images": [],
+      "options": [
+        "Globalized",
+        "Liberal",
+        "Saturate",
+        "Acquittal"
+      ],
+      "answer": null,
+      "explanation": null
+    },
+    {
+      "id": "ge-15",
+      "sectionId": "ge",
+      "number": 15,
+      "type": "mcq",
+      "setId": null,
+      "text": "Which of the following words is correctly spelt?",
+      "images": [],
+      "options": [
+        "Conseintious",
+        "Consciention",
+        "Conscientious",
+        "Consientious"
+      ],
+      "answer": null,
+      "explanation": null
+    },
+    {
+      "id": "qdi-01",
+      "sectionId": "qdi",
+      "number": 16,
+      "type": "mcq",
+      "setId": null,
+      "text": "Two successive discounts of 10% and 5% are equivalent to a single discount of",
+      "images": [],
+      "options": [
+        "18.5%",
+        "26.5%",
+        "14.5%",
+        "None of these"
+      ],
+      "answer": null,
+      "explanation": null
+    },
+    {
+      "id": "qdi-02",
+      "sectionId": "qdi",
+      "number": 17,
+      "type": "mcq",
+      "setId": null,
+      "text": "P makes a profit of 12% on a transaction. Had he bought the article at 10% less and sold it for 4% less, by what percent his profit percentage would have increased?",
+      "images": [],
+      "options": [
+        "53.65%",
+        "62.25%",
+        "19.4%",
+        "None of these"
+      ],
+      "answer": null,
+      "explanation": null
+    },
+    {
+      "id": "qdi-03",
+      "sectionId": "qdi",
+      "number": 18,
+      "type": "mcq",
+      "setId": null,
+      "text": "A sum of INR 15000 is put on compound interest. This sum becomes 2 times in 5 years at this rate. What would the original sum become after 20 years?",
+      "images": [],
+      "options": [
+        "60000",
+        "225000",
+        "140000",
+        "None of these"
+      ],
+      "answer": null,
+      "explanation": null
+    },
+    {
+      "id": "qdi-04",
+      "sectionId": "qdi",
+      "number": 19,
+      "type": "mcq",
+      "setId": null,
+      "text": "A sum of INR 27800 is invested for 2 years in 2 different schemes, both on simple interest. The rates of interest are 14% and 11% in the 1st and 2nd schemes respectively. The total interest after 2 years is INR 7016. What sum was invested in the 2nd scheme?",
+      "images": [],
+      "options": [
+        "12800",
+        "16200",
+        "14600",
+        "None of these"
+      ],
+      "answer": null,
+      "explanation": null
+    },
+    {
+      "id": "qdi-05",
+      "sectionId": "qdi",
+      "number": 20,
+      "type": "mcq",
+      "setId": null,
+      "text": "A and B can finish a work in 10 days and 15 days respectively. They together work on it for 5 days and then the rest of the work is finished by C in 2 days. They get INR 450 for finishing this work. What should be the shares of A, B, and C respectively?",
+      "images": [],
+      "options": [
+        "A = INR 180, B = INR 120, C = INR 150",
+        "A = INR 225, B = INR 120, C = INR 105",
+        "A = INR 225, B = INR 150, C = INR 75",
+        "None of these"
+      ],
+      "answer": null,
+      "explanation": null
+    },
+    {
+      "id": "qdi-06",
+      "sectionId": "qdi",
+      "number": 21,
+      "type": "mcq",
+      "setId": null,
+      "text": "There are 10 people in a family: the average age of the 2 grandparents is 64 years; the average age of 2 uncles is 42 years; the average age of the 2 aunts is 38 years and the average age of 4 cousins is 16 years. What is the average age of the family members?",
+      "images": [],
+      "options": [
+        "32.8",
+        "40",
+        "35.2",
+        "None of these"
+      ],
+      "answer": null,
+      "explanation": null
+    },
+    {
+      "id": "qdi-07",
+      "sectionId": "qdi",
+      "number": 22,
+      "type": "mcq",
+      "setId": null,
+      "text": "The median salaries of 3 B-Schools A, B and C are in the ratio 7:6:5 in the year 2019. The median salaries of these 3 B-schools are in the ratio 3:3:4 in the year 2020. If the median salary of A increased by 20% from 2019 to 2020, by what percent did the median salary of B increase?",
+      "images": [],
+      "options": [
+        "40%",
+        "38%",
+        "18.5%",
+        "None of these"
+      ],
+      "answer": null,
+      "explanation": null
+    },
+    {
+      "id": "qdi-08",
+      "sectionId": "qdi",
+      "number": 23,
+      "type": "mcq",
+      "setId": null,
+      "text": "The combined age of a mother and daughter duo is 42 years. The product of their ages, 5 years back, was 60 years. What is the present age of the mother?",
+      "images": [],
+      "options": [
+        "40 years",
+        "38 years",
+        "32 years",
+        "None of these"
+      ],
+      "answer": null,
+      "explanation": null
+    },
+    {
+      "id": "qdi-09",
+      "sectionId": "qdi",
+      "number": 24,
+      "type": "mcq",
+      "setId": null,
+      "text": "A is 2 times B and B is 2 times C. The average of the reciprocals of A, B and C is 7/12. What is the value of A?",
+      "images": [],
+      "options": [
+        "2",
+        "4",
+        "1",
+        "None of these"
+      ],
+      "answer": null,
+      "explanation": null
+    },
+    {
+      "id": "qdi-10",
+      "sectionId": "qdi",
+      "number": 25,
+      "type": "mcq",
+      "setId": null,
+      "text": "What is the value of $\\log 8/\\log 64$?",
+      "images": [],
+      "options": [
+        "0.25",
+        "$\\frac{1}{3}$",
+        "0.5",
+        "None of these"
+      ],
+      "answer": null,
+      "explanation": null
+    },
+    {
+      "id": "qdi-11",
+      "sectionId": "qdi",
+      "number": 26,
+      "type": "mcq",
+      "setId": null,
+      "text": "Which of the following is a factor of $x^4 + 4x^2 + 3$?",
+      "images": [],
+      "options": [
+        "$x^2 - 1$",
+        "$x^2 + 3$",
+        "$x^2 - 3$",
+        "None of these"
+      ],
+      "answer": null,
+      "explanation": null
+    },
+    {
+      "id": "qdi-12",
+      "sectionId": "qdi",
+      "number": 27,
+      "type": "mcq",
+      "setId": null,
+      "text": "If one of the sides of a square is increased by 20% and the other side of decreased by 20% to get a rectangle, what percent of the area of the square will be the area of this rectangle?",
+      "images": [],
+      "options": [
+        "96%",
+        "4%",
+        "60%",
+        "None of these"
+      ],
+      "answer": null,
+      "explanation": null
+    },
+    {
+      "id": "qdi-13",
+      "sectionId": "qdi",
+      "number": 28,
+      "type": "mcq",
+      "setId": null,
+      "text": "There is a cube of edge 8 cm. This cube is immersed in a water-filled vessel with the dimension of its rectangular base (12 cm × 20 cm). By how many cms will the level of water rise in the vessel?",
+      "images": [],
+      "options": [
+        "3.75 cm",
+        "3.13 cm",
+        "2.03 cm",
+        "None of these"
+      ],
+      "answer": null,
+      "explanation": null
+    },
+    {
+      "id": "qdi-14",
+      "sectionId": "qdi",
+      "number": 29,
+      "type": "mcq",
+      "setId": null,
+      "text": "What is the value of $\\sin 45^\\circ + \\tan 45^\\circ$?",
+      "images": [],
+      "options": [
+        "$\\frac{\\sqrt{2}-1}{\\sqrt{2}}$",
+        "$\\frac{2-\\sqrt{2}}{2}$",
+        "$\\frac{\\sqrt{2}+1}{\\sqrt{2}}$",
+        "None of these"
+      ],
+      "answer": null,
+      "explanation": null
+    },
+    {
+      "id": "qdi-15",
+      "sectionId": "qdi",
+      "number": 30,
+      "type": "mcq",
+      "setId": null,
+      "text": "What is the value of $\\frac{\\sin 42^\\circ}{\\cos 48^\\circ}$?",
+      "images": [],
+      "options": [
+        "0.5",
+        "1",
+        "$\\frac{\\sqrt{2}-1}{\\sqrt{2}}$",
+        "None of these"
+      ],
+      "answer": null,
+      "explanation": null
+    },
+    {
+      "id": "qdi-16",
+      "sectionId": "qdi",
+      "number": 31,
+      "type": "mcq",
+      "setId": null,
+      "text": "What will be the missing term in the series: 11, 88, ..., 6336, 57024, 456192?",
+      "images": [],
+      "options": [
+        "704",
+        "862",
+        "764",
+        "None of these"
+      ],
+      "answer": null,
+      "explanation": null
+    },
+    {
+      "id": "qdi-17",
+      "sectionId": "qdi",
+      "number": 32,
+      "type": "mcq",
+      "setId": null,
+      "text": "A bag has a total of 108 toys. These toys are of 3 different colours: black, green and white. If a toy is taken out randomly, the probabilities of getting a black and a green are $\\frac{1}{3}$ and $\\frac{4}{9}$ respectively. What is the number of white toys?",
+      "images": [],
+      "options": [
+        "36",
+        "24",
+        "51",
+        "None of these"
+      ],
+      "answer": null,
+      "explanation": null
+    },
+    {
+      "id": "qdi-18",
+      "sectionId": "qdi",
+      "number": 33,
+      "type": "mcq",
+      "setId": null,
+      "text": "The average weight of three men A, B and C is 84 kg. D joins them and the average weight of the four becomes 80 kg. If E whose weight is 3 kg more than that of D replaces A, the average weight of B, C, D and E becomes 79 kg. The weight of A is.",
+      "images": [],
+      "options": [
+        "65 kg",
+        "70 kg",
+        "75 kg",
+        "80 kg"
+      ],
+      "answer": null,
+      "explanation": null
+    },
+    {
+      "id": "qdi-19",
+      "sectionId": "qdi",
+      "number": 34,
+      "type": "mcq",
+      "setId": null,
+      "text": "The sum of the digits of a number is 10. The difference between this number and a number formed with the same digits, but in the reverse order, is 18. What is the square of the number formed by reversing its digits?",
+      "images": [],
+      "options": [
+        "2116",
+        "4096",
+        "1764",
+        "None of these"
+      ],
+      "answer": null,
+      "explanation": null
+    },
+    {
+      "id": "qdi-20",
+      "sectionId": "qdi",
+      "number": 35,
+      "type": "mcq",
+      "setId": null,
+      "text": "We have 60, 76 and 84 loaves of bread of companies A, B and C respectively. We have to supply these bread to retail stores so that a store has the bread of just one of the companies and all the stores have the same number of loaves. What can be the minimum number of stores?",
+      "images": [],
+      "options": [
+        "4",
+        "44",
+        "55",
+        "None of these"
+      ],
+      "answer": null,
+      "explanation": null
+    },
+    {
+      "id": "alr-01",
+      "sectionId": "alr",
+      "number": 36,
+      "type": "mcq",
+      "setId": null,
+      "text": "Find the missing term of the series: 61, 74, 89, 97, ..., 121, 145",
+      "images": [],
+      "options": [
+        "117",
+        "118",
+        "116",
+        "None of these"
+      ],
+      "answer": null,
+      "explanation": null
+    },
+    {
+      "id": "alr-02",
+      "sectionId": "alr",
+      "number": 37,
+      "type": "mcq",
+      "setId": null,
+      "text": "Some As are Bs and some Bs are Cs. Which of the following is necessarily true?\nI. Some As are Cs\nII. All Cs are As",
+      "images": [],
+      "options": [
+        "Only (I) follows",
+        "Only (II) follows",
+        "Both (I) and (II) follow",
+        "Neither I nor II follow"
+      ],
+      "answer": null,
+      "explanation": null
+    },
+    {
+      "id": "alr-03",
+      "sectionId": "alr",
+      "number": 38,
+      "type": "mcq",
+      "setId": null,
+      "text": "If $H < G = J$ and $J > K$, then which of the following is necessarily true?\n(I) $H > K$\n(II) $G > K$",
+      "images": [],
+      "options": [
+        "only (I) is true.",
+        "only (II) is true.",
+        "both (I) and (II) are true.",
+        "Neither (I) nor (II) are true."
+      ],
+      "answer": null,
+      "explanation": null
+    },
+    {
+      "id": "alr-04",
+      "sectionId": "alr",
+      "number": 39,
+      "type": "mcq",
+      "setId": null,
+      "text": "There are 40 people standing in a row. A is 12th from the left and B is 9th from the right. How many people are there in between A and B?",
+      "images": [],
+      "options": [
+        "18",
+        "19",
+        "20",
+        "None of these"
+      ],
+      "answer": null,
+      "explanation": null
+    },
+    {
+      "id": "alr-05",
+      "sectionId": "alr",
+      "number": 40,
+      "type": "mcq",
+      "setId": null,
+      "text": "Create meaningful words from the following and then find the odd one out.",
+      "images": [],
+      "options": [
+        "HIFS",
+        "TBOA",
+        "UOBY",
+        "GATO"
+      ],
+      "answer": null,
+      "explanation": null
+    },
+    {
+      "id": "alr-06",
+      "sectionId": "alr",
+      "number": 41,
+      "type": "mcq",
+      "setId": null,
+      "text": "Find the missing term in the series: A15, B10, ____ , D3.",
+      "images": [],
+      "options": [
+        "C6",
+        "C7",
+        "E3",
+        "None of these"
+      ],
+      "answer": null,
+      "explanation": null
+    },
+    {
+      "id": "alr-07",
+      "sectionId": "alr",
+      "number": 42,
+      "type": "mcq",
+      "setId": null,
+      "text": "You are facing North. You take a right turn and walk for 5 Kms. You again take a right turn and walk for 3 Kms. You now take a left turn and walk for 2 Kms. You now take a 90-degree turn to your left. Which direction are you facing now?",
+      "images": [],
+      "options": [
+        "East",
+        "West",
+        "North",
+        "South"
+      ],
+      "answer": null,
+      "explanation": null
+    },
+    {
+      "id": "alr-08",
+      "sectionId": "alr",
+      "number": 43,
+      "type": "mcq",
+      "setId": null,
+      "text": "Find the missing number that should come at the place of question mark (?).\n\n| | | |\n|---|---|---|\n| 17 | 13 | 19 |\n| 272 | 156 | 342 |\n| 306 | ? | 380 |",
+      "images": [],
+      "options": [
+        "182",
+        "184",
+        "187",
+        "191"
+      ],
+      "answer": null,
+      "explanation": null
+    },
+    {
+      "id": "alr-09",
+      "sectionId": "alr",
+      "number": 44,
+      "type": "mcq",
+      "setId": null,
+      "text": "The diagram below shows the number of people who attended seminars on Physics, Chemistry, Math and Biology. What is the number of people who attended exactly any two seminars?",
+      "images": [
+        "assets/snap-2020-test-1/q44.png"
+      ],
+      "options": [
+        "21",
+        "36",
+        "38",
+        "42"
+      ],
+      "answer": null,
+      "explanation": null
+    },
+    {
+      "id": "alr-10",
+      "sectionId": "alr",
+      "number": 45,
+      "type": "mcq",
+      "setId": null,
+      "text": "If P means division, T means addition, M means subtraction and D means multiplication, then the value of:\n8 **D** 16 **P** 32 **T** 16 **D** 32 **P** 64 is:",
+      "images": [],
+      "options": [
+        "12",
+        "23",
+        "6",
+        "3"
+      ],
+      "answer": null,
+      "explanation": null
+    },
+    {
+      "id": "alr-11",
+      "sectionId": "alr",
+      "number": 46,
+      "type": "mcq",
+      "setId": null,
+      "text": "Directions: In this question, a statement is followed by two courses of action numbered I and II. Consider everything in the statement to be true and decide which of the suggested courses of action logically follow(s) for pursuing.\nStatement: The government of state ’Y’ has decided to remove hutments and buildings that have come up beside the roads to broaden them in city ’A’.\nCourses of action:\nI. The government of state ’Y’ should rehabilitate the affected residents of hutments/buildings.\nII. The government should compensate the residents of targeted houses with a reasonable amount.",
+      "images": [],
+      "options": [
+        "Only I follows",
+        "Only II follows",
+        "Either I or II follow",
+        "Neither I nor II follow"
+      ],
+      "answer": null,
+      "explanation": null
+    },
+    {
+      "id": "alr-12",
+      "sectionId": "alr",
+      "number": 47,
+      "type": "mcq",
+      "setId": null,
+      "text": "Some have suggested a correlation between not wearing polished shoes and being lethargic – that those who don’t polish their shoes are generally more lethargic than those who do. This, however, is not the case. I work at the employment exchange and the majority of the applicants have polished shoes. Which of the following assumptions is made by the author of the argument?",
+      "images": [],
+      "options": [
+        "Lethargy and polished shoes are learned behaviours.",
+        "People with polished shoes are never unemployed.",
+        "Lethargy has its origins in an individual’s family background.",
+        "People who apply for employment at the employment exchange are lethargic."
+      ],
+      "answer": null,
+      "explanation": null
+    },
+    {
+      "id": "alr-13",
+      "sectionId": "alr",
+      "number": 48,
+      "type": "mcq",
+      "setId": null,
+      "text": "Find the missing number (?) in the circle puzzle shown.",
+      "images": [
+        "assets/snap-2020-test-1/q48.png"
+      ],
+      "options": [
+        "18",
+        "11",
+        "8",
+        "7"
+      ],
+      "answer": null,
+      "explanation": null
+    },
+    {
+      "id": "alr-14",
+      "sectionId": "alr",
+      "number": 49,
+      "type": "mcq",
+      "setId": null,
+      "text": "If DIP is coded as 172203, then what is the code for ”TAKE”?",
+      "images": [],
+      "options": [
+        "07152418",
+        "07142418",
+        "33142418",
+        "07142518"
+      ],
+      "answer": null,
+      "explanation": null
+    },
+    {
+      "id": "alr-15",
+      "sectionId": "alr",
+      "number": 50,
+      "type": "mcq",
+      "setId": null,
+      "text": "In the following figure, the Pentagon, the Rectangle, the Triangle and the Circle represent the number of students in a class who play Cricket, Soccer, Hockey and Baseball respectively. Which of the following is the highest?",
+      "images": [
+        "assets/snap-2020-test-1/q50.png"
+      ],
+      "options": [
+        "Number of students who play at least one of Hockey or Baseball.",
+        "Number of students who play exactly two of the sports.",
+        "Number of students who play exactly one of the four sports.",
+        "Number of students who play at least one of Cricket or Soccer."
+      ],
+      "answer": null,
+      "explanation": null
+    },
+    {
+      "id": "alr-16",
+      "sectionId": "alr",
+      "number": 51,
+      "type": "mcq",
+      "setId": null,
+      "text": "Two adjacent faces of a cube are painted red and out of the remaining sides, two opposite faces are painted green. The cube is then cut into 125 equal smaller cubes. How many smaller cubes will have at most two sides painted?",
+      "images": [],
+      "options": [
+        "121",
+        "123",
+        "117",
+        "113"
+      ],
+      "answer": null,
+      "explanation": null
+    },
+    {
+      "id": "alr-17",
+      "sectionId": "alr",
+      "number": 52,
+      "type": "mcq",
+      "setId": null,
+      "text": "Prashant forgot his five-digit ATM pin. However he remembers that the ATM PIN has a cube of a number in the 3rd place and prime numbers in the first and the last places. The even prime number is in the 1st place. He also remembers that the digit in the 3rd place is equal to the product of the digits in the 1st and the 2nd places and the sum of the digits in the 1st and the 2nd places is equal to the digit in the 4th place. The digit in the last place is half the digit in the 4th place. What is his ATM PIN?",
+      "images": [],
+      "options": [
+        "24863",
+        "24683",
+        "26483",
+        "23468"
+      ],
+      "answer": null,
+      "explanation": null
+    },
+    {
+      "id": "alr-18",
+      "sectionId": "alr",
+      "number": 53,
+      "type": "mcq",
+      "setId": null,
+      "text": "Refer to the sequence of letters given below and answer the questions that follow.\nN F C I O R O O I U M N T S M C T U A A N R T I E I C T O A N N T I\nIf all the vowels from the given sequence are removed, then which letter will be the 8th letter to the right of the 5th letter to the left of the 10th letter from the right?",
+      "images": [],
+      "options": [
+        "R",
+        "T",
+        "C",
+        "S"
+      ],
+      "answer": null,
+      "explanation": null
+    },
+    {
+      "id": "alr-19",
+      "sectionId": "alr",
+      "number": 54,
+      "type": "mcq",
+      "setId": null,
+      "text": "A traveller travels 10 km towards the East from Pune. He then turns 90 degrees towards his right and travels 5 km and again takes a 90 degrees turn towards his right and walks 5 km. What direction is he now with respect to Pune?",
+      "images": [],
+      "options": [
+        "South–West",
+        "South–East",
+        "North–West",
+        "North–East"
+      ],
+      "answer": null,
+      "explanation": null
+    },
+    {
+      "id": "alr-20",
+      "sectionId": "alr",
+      "number": 55,
+      "type": "mcq",
+      "setId": "set-1",
+      "text": "Which of the following is the correct position of H?",
+      "images": [],
+      "options": [
+        "Left of C",
+        "Exactly Opposite of B",
+        "Exactly Opposite of E",
+        "Cannot be Determined"
+      ],
+      "answer": null,
+      "explanation": null
+    },
+    {
+      "id": "alr-21",
+      "sectionId": "alr",
+      "number": 56,
+      "type": "mcq",
+      "setId": "set-1",
+      "text": "Based on the same arrangement, which of the following statements is *not* correct?",
+      "images": [],
+      "options": [
+        "B is to the immediate right of F.",
+        "G is sitting two places to the left of F.",
+        "There are only six persons whose sitting positions can be exactly determined.",
+        "All of these."
+      ],
+      "answer": null,
+      "explanation": null
+    },
+    {
+      "id": "alr-22",
+      "sectionId": "alr",
+      "number": 57,
+      "type": "mcq",
+      "setId": null,
+      "text": "There are six persons A, B, C, D, E and F. C is the sister of F. B is the brother of E’s husband. D is the father of A and the grandfather of F. There are two fathers, three brothers and a mother in the group. How many male members are there in the group?",
+      "images": [],
+      "options": [
+        "One",
+        "Two",
+        "Three",
+        "Four"
+      ],
+      "answer": null,
+      "explanation": null
+    },
+    {
+      "id": "alr-23",
+      "sectionId": "alr",
+      "number": 58,
+      "type": "mcq",
+      "setId": null,
+      "text": "Directions: In the following question, a part of the figure is missing. Find from the given options (a, b, c and d) the right figure to fit in the missing part.",
+      "images": [
+        "assets/snap-2020-test-1/q58.png"
+      ],
+      "options": [
+        "(a)",
+        "(b)",
+        "(c)",
+        "(d)"
+      ],
+      "answer": null,
+      "explanation": null
+    },
+    {
+      "id": "alr-24",
+      "sectionId": "alr",
+      "number": 59,
+      "type": "mcq",
+      "setId": null,
+      "text": "A piece of paper is folded and punched as shown in the question figures. From the given answer figures (a), (b), (c) and (d), indicate how it will appear when opened.",
+      "images": [
+        "assets/snap-2020-test-1/q59.png"
+      ],
+      "options": [
+        "(a)",
+        "(b)",
+        "(c)",
+        "(d)"
+      ],
+      "answer": null,
+      "explanation": null
+    },
+    {
+      "id": "alr-25",
+      "sectionId": "alr",
+      "number": 60,
+      "type": "mcq",
+      "setId": null,
+      "text": "I. Yes: Studies have shown that breathing in vehicular pollution reaches dangerous levels when the exposure is more than five hours a day.\nII. No: Breathing in vehicular pollution for more than five hours a day does not lead to lung cancer as revealed in a study analyzing vehicular pollution.\nWhich statement is strong?",
+      "images": [],
+      "options": [
+        "Only I is strong.",
+        "Only II is strong.",
+        "Both I and II are strong.",
+        "Neither I nor II are strong."
+      ],
+      "answer": null,
+      "explanation": null
+    }
+  ],
+  "answers": {
+    "ge-01": "B",
+    "ge-02": "D",
+    "ge-03": "A",
+    "ge-04": "D",
+    "ge-05": "A",
+    "ge-06": "C",
+    "ge-07": "C",
+    "ge-08": "C",
+    "ge-09": "B",
+    "ge-10": "B",
+    "ge-11": "C",
+    "ge-12": "A",
+    "ge-13": "C",
+    "ge-14": "B",
+    "ge-15": "C",
+    "qdi-01": "C",
+    "qdi-02": "B",
+    "qdi-03": "D",
+    "qdi-04": "A",
+    "qdi-05": "C",
+    "qdi-06": "C",
+    "qdi-07": "A",
+    "qdi-08": "D",
+    "qdi-09": "B",
+    "qdi-10": "C",
+    "qdi-11": "B",
+    "qdi-12": "A",
+    "qdi-13": "D",
+    "qdi-14": "C",
+    "qdi-15": "B",
+    "qdi-16": "A",
+    "qdi-17": "B",
+    "qdi-18": "C",
+    "qdi-19": "A",
+    "qdi-20": "C",
+    "alr-01": "A",
+    "alr-02": "D",
+    "alr-03": "B",
+    "alr-04": "B",
+    "alr-05": "D",
+    "alr-06": "A",
+    "alr-07": "C",
+    "alr-08": "A",
+    "alr-09": "B",
+    "alr-10": "A",
+    "alr-11": "C",
+    "alr-12": "D",
+    "alr-13": "C",
+    "alr-14": "B",
+    "alr-15": "D",
+    "alr-16": "B",
+    "alr-17": "A",
+    "alr-18": "A",
+    "alr-19": "B",
+    "alr-20": "B",
+    "alr-21": "C",
+    "alr-22": "D",
+    "alr-23": "B",
+    "alr-24": "B",
+    "alr-25": "A"
+  },
+  "lowConfidence": [
+    "alr-11",
+    "alr-23",
+    "alr-24",
+    "qdi-02"
+  ],
+  "answersNote": "Answers not in the source PDF were solved by Claude (AI) and are unverified."
+}

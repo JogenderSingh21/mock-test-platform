@@ -1,0 +1,1046 @@
+{
+  "examId": "snap",
+  "id": "snap-2024-test-1",
+  "title": "SNAP 2024 Test 1",
+  "year": 2024,
+  "sets": [
+    {
+      "id": "set-1",
+      "content": "Answer the following using Pie chart and the total chocolates are 350.",
+      "images": [
+        "assets/snap-2024-test-1/q59-60.png"
+      ]
+    },
+    {
+      "id": "set-2",
+      "content": "An organization decides to distribute seven types of laptops on week days starting from Monday to Sunday. The seven laptops to be distributed are of Sony, Acer, Asus, Dell, HP, Lenovo and HCL but not necessarily in the same order. Dell laptops are to be given on Saturday. Lenovo laptops are given just after Asus laptops and Asus laptops are not given on Wednesday. HP laptops are given three days after the distribution of Asus laptops. Acer laptops are distributed just after Sony laptop. HCL laptops are distributed before Acer laptops. HP laptops are distributed after Dell laptops.",
+      "images": []
+    }
+  ],
+  "questions": [
+    {
+      "id": "ge-01",
+      "sectionId": "ge",
+      "number": 1,
+      "type": "mcq",
+      "setId": null,
+      "text": "The following sentence has been split into four segments. Identify the segment that contains an inappropriately used preposition.\nThe hiker stumbled upon a beautiful waterfall / at the end of the trail / and marvelled on its majestic beauty / for several minutes.",
+      "images": [],
+      "options": [
+        "The hiker stumbled upon a beautiful waterfall",
+        "at the end of the trail",
+        "and marvelled on its majestic beauty",
+        "for several minutes"
+      ],
+      "answer": "C",
+      "explanation": "The correct preposition is \"at,\" so it should be \"and marveled at its majestic beauty.\""
+    },
+    {
+      "id": "ge-02",
+      "sectionId": "ge",
+      "number": 2,
+      "type": "mcq",
+      "setId": null,
+      "text": "Select the grammatically incorrect sentences\nA) The thing the Time Traveller held in his hand was a glittering metallic framework, scarcely larger than a small clock, and very delicately made.\nB) There was ivory in it, and some transparent crystalline substance.\nC) And now I must be explicit, for this that follows — unless his explanation is to be accepted — an absolutely unaccountable thing.\nD) Taking one of the small octagonal tables that were scattered about the room, and setting it in front of the fire, with two legs on the hearthrug.\nE) On this table he placed the mechanism.",
+      "images": [],
+      "options": [
+        "AC",
+        "BD",
+        "BE",
+        "CD"
+      ],
+      "answer": "D",
+      "explanation": "In sentence 3, the phrase between the two '-'s is an additional explanation. If the phrase between the '-'s is removed, the sentence formed must be coherent and grammatically correct. \"That follows an\" is a wrong construction. Hence the sentence is wrong. The correct sentence is \"And now I must be explicit, for this that follows—unless his explanation is to be accepted—is an absolutely unaccountable thing.\"\nSentence 4 is a fragment as it is not a complete sentence. Both the clauses are dependent which cannot exist without an independent clause. Moreover, the first subordinate clause is a modifier that must act on some subject capable of moving furniture. As there is no subject immediately after the first subordinate clause, it is a dangling modifier.\nThe other three sentences are correct."
+    },
+    {
+      "id": "ge-03",
+      "sectionId": "ge",
+      "number": 3,
+      "type": "mcq",
+      "setId": null,
+      "text": "Select the option that represents the given sentence in the passive voice:\nThe reforms could have affected a large number of marginal workers.",
+      "images": [],
+      "options": [
+        "A large number of marginal workers were affected by the reforms.",
+        "A large number of marginal workers could have been affected by the reforms.",
+        "A large number of marginal workers could have affected the reforms.",
+        "A large number of marginal workers can be affected by the reforms."
+      ],
+      "answer": "B",
+      "explanation": "The given sentence expresses a hypothetical scenario. The passive voice must also capture this essence. Option A states that the workers were affected (definitely) and hence can be ruled out.\nOption C states that the workers affected the reforms, which is false. The reforms affected the workers and not the vice versa. Hence, we can eliminate option C as well.\nOption D states that ‘a large number of workers can be affected by the reforms’. This sentence is the passive voice of ‘ the reforms can affect a large number of workers’, not the given sentence. Therefore, we can eliminate option D.\n’A large number of marginal workers could have been affected by the reforms’ is the correct form and hence, option B is the right answer."
+    },
+    {
+      "id": "ge-04",
+      "sectionId": "ge",
+      "number": 4,
+      "type": "mcq",
+      "setId": null,
+      "text": "The sentences given with blanks are to be filled with an appropriate word(s). Four alternatives are suggested for each question. For each question, choose the correct alternative and click the button corresponding to it.\nPakistan has approached the United Nations after India __ to revoke the Indus water treaty.",
+      "images": [],
+      "options": [
+        "told",
+        "call",
+        "threatened",
+        "talked"
+      ],
+      "answer": "C",
+      "explanation": "Pakistan moved to the United Nations after some action on India’s part. India told to revoke means that India told someone else to revoke the treaty. This is not the message which is being conveyed by the sentence. Hence option A is wrong. As the action has occurred in the past, the missing verb must be in the past tense. So option B is also wrong. Option D is also wrong as ‘talked to’ should be followed by the some party with which the discussion is going on. Thus, the correct answer is option C."
+    },
+    {
+      "id": "ge-05",
+      "sectionId": "ge",
+      "number": 5,
+      "type": "mcq",
+      "setId": null,
+      "text": "Choose the option that would fit both the given blanks.\nThe jury failed to grasp the full _____ of her testimony.\nYou have to pay duties on goods that you _____ into the country.",
+      "images": [],
+      "options": [
+        "extent",
+        "meaning",
+        "import",
+        "bring"
+      ],
+      "answer": "C",
+      "explanation": "From the first blank, we can infer that the missing word means significance. From the second blank, we can infer that the missing word is either import or bring. Only the word import fits both the blanks."
+    },
+    {
+      "id": "ge-06",
+      "sectionId": "ge",
+      "number": 6,
+      "type": "mcq",
+      "setId": null,
+      "text": "Identify the figure of speech in the below-given sentence.\nI am feeling awfully good today.",
+      "images": [],
+      "options": [
+        "Oxymoron",
+        "Synecdoche",
+        "Anti-Climax",
+        "Euphemism"
+      ],
+      "answer": "A",
+      "explanation": "In the given sentence, two opposite words [\"awfully\" and \"good\"] have been used together. Thus, the figure of speech used is Oxymoron.\nHence, the answer is option A."
+    },
+    {
+      "id": "ge-07",
+      "sectionId": "ge",
+      "number": 7,
+      "type": "mcq",
+      "setId": null,
+      "text": "Select the antonym of\nDiffidence",
+      "images": [],
+      "options": [
+        "Timorousness",
+        "Meekness",
+        "Timidity",
+        "Confidence"
+      ],
+      "answer": "D",
+      "explanation": "Diffidence means being modest and timid. Confidence is the word most opposite in meaning among the given options. Therefore, option D is the right answer."
+    },
+    {
+      "id": "ge-08",
+      "sectionId": "ge",
+      "number": 8,
+      "type": "mcq",
+      "setId": null,
+      "text": "Select the option which best captures the meaning of the compound word given below:\nThoroughfare",
+      "images": [],
+      "options": [
+        "A festivity or exhibition",
+        "A valuable deal",
+        "A main road",
+        "A fight"
+      ],
+      "answer": "C",
+      "explanation": "The compound word ‘thoroughfare’ is said to have evolved from the words ‘through’ and ‘fare’, which means to pass through a way. Therefore, the term ‘thoroughfare’ is used to denote a way or a main road and hence, option C is the right answer."
+    },
+    {
+      "id": "ge-09",
+      "sectionId": "ge",
+      "number": 9,
+      "type": "mcq",
+      "setId": null,
+      "text": "Identify the correct phrasal verb from the list given below in the given sentence:\nThe team continued to slack off on their responsibilities, causing the manager to _________ on them.",
+      "images": [],
+      "options": [
+        "cut into",
+        "look up",
+        "go off",
+        "pick out"
+      ],
+      "answer": "C",
+      "explanation": "The correct phrasal verb for the given sentence is: c) go off\nTo \"Go off\" means to lose ones temper. In this case, given the poor work ethic of the team members, the manager lost his temper on them."
+    },
+    {
+      "id": "ge-10",
+      "sectionId": "ge",
+      "number": 10,
+      "type": "mcq",
+      "setId": null,
+      "text": "Select the word with the correct spelling.",
+      "images": [],
+      "options": [
+        "idiosyncrasy",
+        "posession",
+        "wierd",
+        "jist"
+      ],
+      "answer": "A",
+      "explanation": "Only ‘idiosyncrasy’ is spelt correctly.\nposession must be spelt as possession\nwierd must be spelt as weird\njist must be spelt as gist\nHence, option A is the correct option."
+    },
+    {
+      "id": "ge-11",
+      "sectionId": "ge",
+      "number": 11,
+      "type": "mcq",
+      "setId": null,
+      "text": "Identify the origin/source of the given word below:\nCheck",
+      "images": [],
+      "options": [
+        "German",
+        "Persian",
+        "Italian",
+        "Polish"
+      ],
+      "answer": "B",
+      "explanation": "'Check' word originated in the Persian language.\nHence, option B is the correct answer."
+    },
+    {
+      "id": "ge-12",
+      "sectionId": "ge",
+      "number": 12,
+      "type": "mcq",
+      "setId": null,
+      "text": "Which of the following statements are grammatically correct?\nA) Looking around the class, only a few hands were raised in response\nB) I was under the impression that the firm was being managed by the engineer from China\nC) Being the first born, she has always had a lot of responsibility on her shoulders",
+      "images": [],
+      "options": [
+        "A only",
+        "C only",
+        "A and B only",
+        "B and C only"
+      ],
+      "answer": "D",
+      "explanation": "B and C are grammatically correct. A should be modified as “Looking around the class, he saw only a few hands were raised in response”. Without a subject to actually look around the class, we will have a dangling modifier on our hands. Hence option D."
+    },
+    {
+      "id": "ge-13",
+      "sectionId": "ge",
+      "number": 13,
+      "type": "mcq",
+      "setId": null,
+      "text": "Choose the sentence in which the word ‘fall is incorrectly used.\nFALL",
+      "images": [],
+      "options": [
+        "The team fell apart as soon as differences started cropping up",
+        "The boy stumbled on the brick and fell down on the road",
+        "After the disastrous event, Sam had a big fall out with his family",
+        "His hair started falling off as soon as he turned fifty"
+      ],
+      "answer": "D",
+      "explanation": "‘Fell apart’ in the first sentence means ‘break up’. ‘Fell down’ in option b) is to fall on the ground. ‘Fall out’ in option c) means ‘have an argument’. In option d), the phrase ‘fall off’ is incorrectly used. The correct usage is ‘fall out’, which means ‘become detached and drop out’."
+    },
+    {
+      "id": "ge-14",
+      "sectionId": "ge",
+      "number": 14,
+      "type": "mcq",
+      "setId": null,
+      "text": "The MBA (1) is hardly a prerequisite for success, but it (2) certainly helps (3), and it has been getting more important (4) in recent years. Most (5) MBA programs equip their graduates to understand how (6) to deal with many of the important questions that their organizations will need to tackle (7) over time, and (8) that they will face in their careers. The above italicized numbered words will be correctly represented by the following parts of speech:",
+      "images": [],
+      "options": [
+        "1-Noun, 2-Pronoun, 3-Adverb, 4-Adjective, 5-Adjectiye, 8-Conjunction",
+        "1-Noun, 3-Adjective, 4-Adjective, 6-Adverb, 7-Adverb, 8-Article",
+        "1-Noun, 2-Pronoun, 4-Adjective, 7-Adverb, 8-Conjunction",
+        "2-Pronoun, 3-Verb, 4-Adjective, 7-Verb, 8-Conjunction"
+      ],
+      "answer": "D",
+      "explanation": "The 8th word, 'and' is a conjunction. This rules out options B.\nThe 7th word 'tackle' is a verb and hence option C is also ruled out.\nThe third word 'helps' is a verb and hence option A is also ruled out.\nSo, the correct answer is option D."
+    },
+    {
+      "id": "ge-15",
+      "sectionId": "ge",
+      "number": 15,
+      "type": "mcq",
+      "setId": null,
+      "text": "Four sentences are given below. These sentences, when rearranged in proper order, form a logical and meaningful paragraph. Rearrange the sentences and choose the correct order as the answer.\nA. One of the most prominent and romantic characters in the history of the Oriental world is Cyrus the Great.\nB. The territory over which Cyrus bore rule extended nearly three thousand miles from east to west, and fifteen hundred miles from north to south.\nC. He was the founder and organizer of the greatest empire the world has seen.\nD. Even with such a big empire, it is a matter of regret that so little is really known of the Persian hero, both in the matter of events and also of exact dates.",
+      "images": [],
+      "options": [
+        "ACBD",
+        "CABD",
+        "ABDC",
+        "CBAD"
+      ],
+      "answer": "A",
+      "explanation": "On carefully reading the sentences we see that the topic of the discussion is about Persian king Cyrus and how little is known about him. Thus, sentence A which introduces the topic must be the first sentence. Sentence C gives further details about him and thus must follow immediately after A. Sentence B substantiates the claim why Cyrus had the greatest empire as said in C. Thus B follows logically after C. Sentence D concludes the paragraph by stating that very little is know about the Persian king Cyrus.\nHence, the correct order of the sentence is ACBD.\nHence, option A is the right answer."
+    },
+    {
+      "id": "qdi-01",
+      "sectionId": "qdi",
+      "number": 41,
+      "type": "mcq",
+      "setId": null,
+      "text": "If N= a*b where a,b are prime numbers, then what are the number of factors of $N^3/b^2$",
+      "images": [],
+      "options": [
+        "4",
+        "6",
+        "8",
+        "9"
+      ],
+      "answer": "C",
+      "explanation": "$N^3 = a^3 \\cdot b^3$ and $\\frac{N^3}{b^2} = a^3 \\cdot b$\nThe number of factors of $a^3 \\cdot b$ = 4*2=8."
+    },
+    {
+      "id": "qdi-02",
+      "sectionId": "qdi",
+      "number": 42,
+      "type": "mcq",
+      "setId": null,
+      "text": "X is a single digit number such that the LCM of the two digit number X6 and 54 is 108. What is the value of X?",
+      "images": [],
+      "options": [
+        "3",
+        "4",
+        "2",
+        "1"
+      ],
+      "answer": "A",
+      "explanation": "Through options check,\nIf x = 3, LCM of 36 & 54 = 108\nIf x = 4, LCM of 46 & 54 = 1242\nIf x = 1, LCM of 26 & 54 = 702\nIf x = 0, LCM of 6 & 54 = 54\nSo the answer is option A."
+    },
+    {
+      "id": "qdi-03",
+      "sectionId": "qdi",
+      "number": 43,
+      "type": "mcq",
+      "setId": null,
+      "text": "If one of the roots of $ax^2 + bx + c = 0$ is half of the other root, then which of the following conditions must be true?",
+      "images": [],
+      "options": [
+        "$b^2 - a^2 = 9ac$",
+        "$4b^2 = 9ac$",
+        "$b^2 = 18ac$",
+        "$2b^2 = 9ac$"
+      ],
+      "answer": "D",
+      "explanation": "If the root is p then the sum of the roots = 3p/2 = -b/a => p=-2b/3a, and product of roots is $p^2/2 = c/a$. $(-2b/3a)^2 = 2c/a$=>$4b^2/9a^2 = 2c/a => 2b^2 = 9ac$"
+    },
+    {
+      "id": "qdi-04",
+      "sectionId": "qdi",
+      "number": 44,
+      "type": "mcq",
+      "setId": null,
+      "text": "In a two-digit number, the difference between the digits is 4, and 10 times the number is equal to 14 times the sum of the number obtained by adding the digits of the original and the number formed by reversing the digits. Find the number.",
+      "images": [],
+      "options": [
+        "84",
+        "26",
+        "62",
+        "51"
+      ],
+      "answer": "A",
+      "explanation": "Let the number be x y. Hence $|x - y| = 4$ and 10(10x+y)=14(10y+x+x+y)= 14(11y+2x) = 154y+28x => 100x+10y=154y+28x = 72x = 144y => x=2y.\nHence y=4 => x=8. Hence the number is 84"
+    },
+    {
+      "id": "qdi-05",
+      "sectionId": "qdi",
+      "number": 45,
+      "type": "mcq",
+      "setId": null,
+      "text": "A large cube of volume 64 cubic metre is broken down into small cubes of volume 8 cubic metre each. The percentage increase in the surface area is",
+      "images": [],
+      "options": [
+        "50%",
+        "100%",
+        "200%",
+        "75%"
+      ],
+      "answer": "B",
+      "explanation": "Volume of a cube = $a^3$\nSurface area of a cube = $6a^2$.\nSide of the large cube = $64^{1/3}$ = $4m$.\nSurface area of the larger cube = $6 * 4^2$ = $96m^2$.\nThe large cube is broken down to small cubes of volume $8m^3$.\nNumber of small cubes = $\\frac{64}{8}$ = 8.\nSide of the small cube = $8^{1/3}$ = $2m$.\nSurface area of the small cube = $6 * 2^2$ = $24m^2$\nTotal surface area of the smaller cubes = $8 * 24 = 192m^2$\n%age increase in surface area = $\\frac{192-96}{96}$\n= $\\frac{96}{96}$\n= $100\\%$.\nHence, option B is the right answer."
+    },
+    {
+      "id": "qdi-06",
+      "sectionId": "qdi",
+      "number": 46,
+      "type": "mcq",
+      "setId": null,
+      "text": "A, B and C are employed to do a piece of work for Rs.700. A and B are supposed to finish $\\frac{17}{28}th$ of work together. Then, Amount that is paid to C is?",
+      "images": [],
+      "options": [
+        "Rs.250",
+        "Rs.275",
+        "Rs.150",
+        "Rs.200"
+      ],
+      "answer": "B",
+      "explanation": "Given that A and B are supposed to complete $\\frac{17}{28}th$ of work together.\nLet the total work be 28 units.\n17 units will be completed by A and B together.\nWork done by C = 28-17 = 11 units\n28 units → Rs.700\n1 unit → Rs.25\nThen, for 11 units, C will be paid 25*11 = Rs.275"
+    },
+    {
+      "id": "qdi-07",
+      "sectionId": "qdi",
+      "number": 47,
+      "type": "mcq",
+      "setId": null,
+      "text": "A tank is fitted with 3 pipes A, B and C. A takes twice as much time to fill the tank as B takes to empty the tank. B takes twice as much time to empty the tank as C takes to fill the tank. If it is known that C takes 10 hours to fill the tank, in how much time three quarters of the tank will be filled provided that all the taps were opened simultaneously?",
+      "images": [],
+      "options": [
+        "7.5 hours",
+        "10 hours",
+        "5 hours",
+        "15 hours"
+      ],
+      "answer": "B",
+      "explanation": "Let us assume the capacity of the tank to be 100 litres.\nC can fill the tank in 10 hours. Therefore, C can fill 10 litres every hour.\nB can empty 5 litres every hour and A can fill 2.5 litres every hour.\nTogether, the 3 pipes can fill 2.5 - 5 + 10 = 7.5 litres evey hour.\nThey can fill 75 litres (three quarters) in 10 hours.\nTherefore, option B is the right answer."
+    },
+    {
+      "id": "qdi-08",
+      "sectionId": "qdi",
+      "number": 48,
+      "type": "mcq",
+      "setId": null,
+      "text": "Sam and Ram run a 100 m race. Sam beats Ram by 20 m. Sam gives Ram a head start such that both Ram and Sam will be meeting each other at the 75 m mark. What will be the result of the race?",
+      "images": [],
+      "options": [
+        "Ram loses by 5m.",
+        "Ram loses by 10 m.",
+        "Ram loses by 15 m.",
+        "The race ends in a dead heat."
+      ],
+      "answer": "A",
+      "explanation": "Sam runs 100 m by the time Ram runs 100-20 = 80 m.\nTheir speeds are in the ratio 5:4\nRam was given by a head start by Sam.\nNow, both of them meet at 75 m mark.\nLet the head start provided be x m.\n(75-x)/4 = 75/5\n=> 75-x = 60\nx = 15 m.\nRam has to run 85 m. But, by the time he runs 80m, Sam would have completed the race. Therefore, Ram will lost the race by 5m.\nTherefore, option A is the right answer."
+    },
+    {
+      "id": "qdi-09",
+      "sectionId": "qdi",
+      "number": 49,
+      "type": "mcq",
+      "setId": null,
+      "text": "If cosec(30°) + cot(60°) = y. What is the value of y?",
+      "images": [],
+      "options": [
+        "$\\frac{2\\sqrt{3}+1}{\\sqrt{3}}$",
+        "$\\frac{\\sqrt{3}+1}{\\sqrt{3}}$",
+        "$\\frac{3\\sqrt{2}+1}{\\sqrt{2}}$",
+        "$\\frac{2\\sqrt{2}+1}{\\sqrt{2}}$"
+      ],
+      "answer": "A",
+      "explanation": "cosec(30°) = 2 while cot(60°) = $\\frac{1}{\\sqrt{3}}$\ncosec(30°) + cot(60°) = 2 + $\\frac{1}{\\sqrt{3}}$ = $\\frac{2\\sqrt{3}+1}{\\sqrt{3}}$\nHence, option A is the correct option."
+    },
+    {
+      "id": "qdi-10",
+      "sectionId": "qdi",
+      "number": 50,
+      "type": "mcq",
+      "setId": null,
+      "text": "If $a^2 = b^3 = c^4, b^2 = d^5$, then find the the value of $\\log_a b \\times \\log_c d$.",
+      "images": [],
+      "options": [
+        "$\\frac{8}{45}$",
+        "$\\frac{4}{15}$",
+        "$\\frac{8}{15}$",
+        "$\\frac{16}{45}$"
+      ],
+      "answer": "D",
+      "explanation": "We have, $a^2 = b^3 = c^4, b^2 = d^5$\n=> d=$b^{\\frac{2}{5}}$\nAlso, c= $b^{\\frac{3}{4}}$ and a = $b^{\\frac{3}{2}}$\nNow, $\\log_a b$*$\\log_c d$ = $\\frac{\\log b}{\\log a} \\times \\frac{\\log d}{\\log c}$\n= $\\frac{\\log b}{\\log b^{\\frac{3}{2}}} \\times \\frac{\\log b^{\\frac{2}{5}}}{\\log b^{\\frac{3}{4}}}$\n= $\\frac{\\log b}{\\frac{3}{2}\\log b} \\times \\frac{\\frac{2}{5}\\log b}{\\frac{3}{4}\\log b}$ = $\\frac{2}{3} \\times \\frac{2\\times 4}{3\\times 5} = \\frac{16}{45}$"
+    },
+    {
+      "id": "qdi-11",
+      "sectionId": "qdi",
+      "number": 51,
+      "type": "mcq",
+      "setId": null,
+      "text": "Krishna’s piggy bank contains coins in the denominations of Rs. 1, Rs. 2, Rs. 5 in the ratio of 3: 4: 5 respectively. If the total value of all the coins combined is Rs.1296, what is the number of Rs. 2 coins in the piggy bank?",
+      "images": [],
+      "options": [
+        "108",
+        "432",
+        "216",
+        "144"
+      ],
+      "answer": "D",
+      "explanation": "It has been given that the coins are in the ratio of 3x: 4x: 5x.\nTotal value of all the coins combined = 3x*1 + 4x*2 + 5x*5 = 36x\nIt has been given that 36x = 1296\nHence, x = $\\frac{1296}{36}$ = 36\nHence, the total number of Rs. 2 coins = 4 * 36 = 144 coins.\nTherefore, option D is the right answer."
+    },
+    {
+      "id": "qdi-12",
+      "sectionId": "qdi",
+      "number": 52,
+      "type": "mcq",
+      "setId": null,
+      "text": "A person travels one fourth of his distance with 20 km/hr,half of the distance with 40 km/hr and the rest of the distance with 10 km/hr.What is his average speed throughout the journey ?",
+      "images": [],
+      "options": [
+        "20 km/hr",
+        "25 km/hr",
+        "30 km/hr",
+        "40 km/hr"
+      ],
+      "answer": "A",
+      "explanation": "Average speed=Total distance/Total time\nTime=distance/speed\nLet total distance=x\nTime taken for one fourth distance=(x/4)/20=x/80\nTime taken for half the distance=(x/2)/40=x/80\nTime taken for the other one fourth=(x/4)/10=x/40\nTotal time=4x/80\n=x/20\nAverage speed=(x)/(x/20)\n=20 km/hr"
+    },
+    {
+      "id": "qdi-13",
+      "sectionId": "qdi",
+      "number": 53,
+      "type": "mcq",
+      "setId": null,
+      "text": "An arithmetic progression is such that the 12th term is 42. What should the common difference be, such that the product of the first, second and 33rd terms is maximum?",
+      "images": [],
+      "options": [
+        "3/2",
+        "2",
+        "0",
+        "-2"
+      ],
+      "answer": "C",
+      "explanation": "Let the first term of the series be a and the common difference be d.\nThe 12th term is a+11d = 42. Sum of the first, second and 33rd terms = a+(a+d)+(a+32d) = 3a + 33d = 3(a+11d) = 3*42 = 126.\nProduct of the first, second and 33rd terms is a*(a+d)*(a+32d).\nSince the sum is constant, the product is maximum when all the terms are equal. => a = a+d = a + 32d => d = 0."
+    },
+    {
+      "id": "qdi-14",
+      "sectionId": "qdi",
+      "number": 54,
+      "type": "mcq",
+      "setId": null,
+      "text": "In a carom tournament in school all the kids played against each other exactly once. The number of games involving a girl and a boy is 150 and the number of games involving two girls is 60 less than the number of games involving two boys, find the total strength of the school?",
+      "images": [],
+      "options": [
+        "23",
+        "24",
+        "25",
+        "35"
+      ],
+      "answer": "C",
+      "explanation": "Let the number of boys in the class= B\nnumber of girls in the class = G.\n\"The number of games involving a girl and a boy is 150\" ==> Bc1*Gc1 = 150 ==> B*G = 150 --- (1)\n\"the number of games involving two girls is 60 less than the number of games involving two boys\" ==> Gc2 +60 =Bc2 ==> G(G-1) + 120 = B(B-1) --- (2)\nBy solving equations (1), (2) we can deduce the values of B, G.\nB=15, G=10.\nSo the total strength of the class = 10+15 = 25."
+    },
+    {
+      "id": "qdi-15",
+      "sectionId": "qdi",
+      "number": 55,
+      "type": "mcq",
+      "setId": null,
+      "text": "In a bag, there are 6 red balls, 3 green balls and 7 blue balls. One ball is picked up randomly. What is the probability that it is neither red nor blue?",
+      "images": [],
+      "options": [
+        "1/8",
+        "2/7",
+        "3/16",
+        "1/4"
+      ],
+      "answer": "C",
+      "explanation": "Probability that the ball is neither red nor blue = Probability that the ball is green\nProbability that the ball is green = (Number of green balls)/(Total number of balls) = 3/(6+3+7) = 3/16."
+    },
+    {
+      "id": "qdi-16",
+      "sectionId": "qdi",
+      "number": 56,
+      "type": "mcq",
+      "setId": null,
+      "text": "A reduction of 20% in the price of rice enables a customer to purchase 4kg more for Rs.120. Then find original price of rice per kg",
+      "images": [],
+      "options": [
+        "Rs.20",
+        "Rs.7.50",
+        "Rs.8.25",
+        "Rs.12"
+      ],
+      "answer": "B",
+      "explanation": "$4$ kg$\\rightarrow$ Rs.$120$\nthen $1$kg $\\rightarrow$ Rs.$\\frac{120}{4} = $Rs.$30$\nReduced price: $30 \\times \\frac{20}{100} = $Rs.$6$/kg\nOriginal price: $6 \\times \\frac{100}{(100-20)} = 6 \\times \\frac{100}{80} = $Rs.$7.50$/kg"
+    },
+    {
+      "id": "qdi-17",
+      "sectionId": "qdi",
+      "number": 57,
+      "type": "mcq",
+      "setId": null,
+      "text": "The time required for a sum of money to become 31 times of itself at 15% Simple Interest per annum is?",
+      "images": [],
+      "options": [
+        "150 years",
+        "200 years",
+        "205 years",
+        "175 years"
+      ],
+      "answer": "B",
+      "explanation": "Let the principal be Rs.P\nLet the time period be x years\nThen, After x years, P will become Rs.31P\n⇒ Interest = 31P - P = Rs.30P\n⇒ $\\frac{P \\times 15 \\times x}{100} = 30P$\n⇒ x = 200\nHence, After 200 years, the sum of money will become 31 times of itself."
+    },
+    {
+      "id": "qdi-18",
+      "sectionId": "qdi",
+      "number": 58,
+      "type": "mcq",
+      "setId": null,
+      "text": "A trader mixes 20 kg of rice at Rs.15 per kg with 25 kg of rice at Rs.20 per kg and sells the mixture at Rs.24 per kg. Then find his profit/loss percent.",
+      "images": [],
+      "options": [
+        "33.33% profit",
+        "35% loss",
+        "25% loss",
+        "35% profit"
+      ],
+      "answer": "D",
+      "explanation": "Cost Price of 45 kg of rice $= 20 \\times 15 + 25 \\times 20 = 300 + 500 = Rs.800$\nSelling Price of 45 kg of rice $= 45 \\times 24 = Rs.1080$\nProfit = 1080-800 = Rs.280\nProfit percentage = $\\frac{280}{800} \\times 100 = 35$"
+    },
+    {
+      "id": "qdi-19",
+      "sectionId": "qdi",
+      "number": 59,
+      "type": "mcq",
+      "setId": "set-1",
+      "text": "What is the difference between the person receiving highest and lowest number of chocolates ?",
+      "images": [],
+      "options": [
+        "105",
+        "80",
+        "90",
+        "70"
+      ],
+      "answer": "D",
+      "explanation": "Number of chocolates with Ravi=(30/100)*350=105\nNumber of chocolates with Srujay=(10/100)*350=35\nDifference between them=105-35=70 chocolates"
+    },
+    {
+      "id": "qdi-20",
+      "sectionId": "qdi",
+      "number": 60,
+      "type": "mcq",
+      "setId": "set-1",
+      "text": "What is the average number of chocolates received by Ravi,Praful and Srujay ?",
+      "images": [],
+      "options": [
+        "80",
+        "70",
+        "50",
+        "60"
+      ],
+      "answer": "B",
+      "explanation": "Number of chocolates with Ravi=(30/100)*350=105\nNumber of chocolates with Srujay=(10/100)*350=35\nNumber of chocolates with Praful=(20/100)*350=70\nAverage of chocolates receive by these three=(105+35+70)/3\n=70"
+    },
+    {
+      "id": "alr-01",
+      "sectionId": "alr",
+      "number": 16,
+      "type": "mcq",
+      "setId": null,
+      "text": "Each of the following questions has a series of numbers which follow a definite pattern except for one number. Identify the incorrect term of the series.\n4, 18, 48, 100, 180, 295",
+      "images": [],
+      "options": [
+        "18",
+        "295",
+        "180",
+        "48"
+      ],
+      "answer": "B",
+      "explanation": "$2^3 - 2^2$ = 4\n$3^3 - 3^2$ = 18\n$4^3 - 4^2$ = 48\n$5^3 - 5^2$ = 100\n$6^3 - 6^2$ = 180\n$7^3 - 7^2$ = 294\nAs we can see, 295 is the incorrect term in the given series. Therefore, option B is the correct choice."
+    },
+    {
+      "id": "alr-02",
+      "sectionId": "alr",
+      "number": 17,
+      "type": "mcq",
+      "setId": null,
+      "text": "What should come in place of question mark(?) in the following number series.\n5, 8, 10, 16, 20, 32, ?",
+      "images": [],
+      "options": [
+        "38",
+        "36",
+        "44",
+        "40"
+      ],
+      "answer": "D",
+      "explanation": "The given series is a combination of two series - 5,10,20... and 8,16,32...\nIn both the sequence, the next number is twice the previous number. The '?' is part of the first series and is 20x2 = 40"
+    },
+    {
+      "id": "alr-03",
+      "sectionId": "alr",
+      "number": 18,
+      "type": "mcq",
+      "setId": null,
+      "text": "In each of the following question select the related numbers/words/letters from the given options.\n78 : 225 : : 89 : ?",
+      "images": [],
+      "options": [
+        "305",
+        "289",
+        "324",
+        "296"
+      ],
+      "answer": "B",
+      "explanation": "7 + 8 = 15 => 15^2 = 225\n8 + 9 = 17 => 17^2 = 289\nHence, option B is the right answer."
+    },
+    {
+      "id": "alr-04",
+      "sectionId": "alr",
+      "number": 19,
+      "type": "mcq",
+      "setId": null,
+      "text": "Directions for the following five questions: In each question below are given two or three statements followed by two conclusions numbered I and II. You have to take the given statements to be true even if they seem to be at variance with commonly known facts and then, decide which of the given conclusions logically follow(s) from the given statements, disregarding commonly known facts.\nStatements:\n1) Some letters are pins.\n2) Some keys are eyes.\n3) All letters are keys.\nConclusions:\n1) Some pins are not letters.\n2) All pins are letters.",
+      "images": [],
+      "options": [
+        "Only 1 follows",
+        "Only 2 follows",
+        "Either 1 or 2 follows",
+        "Both 1 and 2 follows"
+      ],
+      "answer": "C",
+      "explanation": "As a complementary pair, either of the conclusions follows.\nSo the correct option to choose is C."
+    },
+    {
+      "id": "alr-05",
+      "sectionId": "alr",
+      "number": 20,
+      "type": "mcq",
+      "setId": null,
+      "text": "Below are given three statements. Assume these statements are true irrespective of whether they are true in real life. Each question has two conclusions.\nStatements:\nSome pins are boards.\nSome boards are white.\nNo pin is a box.\nConclusion I: Some boxes are not boards\nConclusion II: No pins are white",
+      "images": [],
+      "options": [
+        "If only conclusion I follows",
+        "If only conclusion II follows",
+        "If either conclusion I or II follows",
+        "If neither conclusion I or II follows"
+      ],
+      "answer": "D",
+      "explanation": "The figure below shows a case when both conclusions are untrue. Hence, option d."
+    },
+    {
+      "id": "alr-06",
+      "sectionId": "alr",
+      "number": 21,
+      "type": "mcq",
+      "setId": null,
+      "text": "Select the odd word/letters/number/number pair from the given alternatives.",
+      "images": [],
+      "options": [
+        "1",
+        "243",
+        "256",
+        "32"
+      ],
+      "answer": "C",
+      "explanation": "$1^5 = 1$\n$2^5 = 32$\n$3^5 = 243$\n256 cannot be represented as power of 5 of a natural number.\nHence, option C is the right choice."
+    },
+    {
+      "id": "alr-07",
+      "sectionId": "alr",
+      "number": 22,
+      "type": "mcq",
+      "setId": "set-2",
+      "text": "If HCL is related with Tuesday, Sony is related with Wednesday, similarly Lenovo is related with which day?",
+      "images": [],
+      "options": [
+        "Thursday",
+        "Friday",
+        "Saturday",
+        "Sunday"
+      ],
+      "answer": "C",
+      "explanation": "Given: Dell laptops are to be given on Saturday. HP laptops are distributed after Dell laptops.\nSo, HP laptops are distributed on Sunday.\nHP laptops are given three days after the distribution of Asus laptops (given). So, Asus laptops are given on Thursdays.\nLenovo laptops are given just after Asus laptops (given). So, Lenovo laptops are distributed on Friday.\nAcer laptops are distributed just after Sony laptop. HCL laptops are distributed before Acer laptops. So, HCL laptops are distributed before Sony and Sony is distributed before Acer.\nSince we have only Mondays, Tuesdays and Wednesdays to fill these three laptops, we will get the arrangement of days and laptops as follows:\n\n| | |\n|---|---|\n| Monday | HCL |\n| Tuesday | Sony |\n| Wednesday | Acer |\n| Thursday | Asus |\n| Friday | Lenovo |\n| Saturday | Dell |\n| Sunday | HP |"
+    },
+    {
+      "id": "alr-08",
+      "sectionId": "alr",
+      "number": 23,
+      "type": "mcq",
+      "setId": "set-2",
+      "text": "On which day of the week Lenovo laptops are distributed?",
+      "images": [],
+      "options": [
+        "Tuesday",
+        "Wednesday",
+        "Friday",
+        "Sunday"
+      ],
+      "answer": "C",
+      "explanation": "Given: Dell laptops are to be given on Saturday. HP laptops are distributed after Dell laptops.\nSo, HP laptops are distributed on Sunday.\nHP laptops are given three days after the distribution of Asus laptops (given). So, Asus laptops are given on Thursdays.\nLenovo laptops are given just after Asus laptops (given). So, Lenovo laptops are distributed on Friday.\nAcer laptops are distributed just after Sony laptop. HCL laptops are distributed before Acer laptops. So, HCL laptops are distributed before Sony and Sony is distributed before Acer.\nSince we have only Mondays, Tuesdays and Wednesdays to fill these three laptops, we will get the arrangement of days and laptops as follows:\n\n| | |\n|---|---|\n| Monday | HCL |\n| Tuesday | Sony |\n| Wednesday | Acer |\n| Thursday | Asus |\n| Friday | Lenovo |\n| Saturday | Dell |\n| Sunday | HP |"
+    },
+    {
+      "id": "alr-09",
+      "sectionId": "alr",
+      "number": 24,
+      "type": "mcq",
+      "setId": "set-2",
+      "text": "Which laptops are distributed just between the days when Lenovo and HP are distributed?",
+      "images": [],
+      "options": [
+        "Asus",
+        "Dell",
+        "Sony",
+        "HCL"
+      ],
+      "answer": "B",
+      "explanation": "Given: Dell laptops are to be given on Saturday. HP laptops are distributed after Dell laptops.\nSo, HP laptops are distributed on Sunday.\nHP laptops are given three days after the distribution of Asus laptops (given). So, Asus laptops are given on Thursdays.\nLenovo laptops are given just after Asus laptops (given). So, Lenovo laptops are distributed on Friday.\nAcer laptops are distributed just after Sony laptop. HCL laptops are distributed before Acer laptops. So, HCL laptops are distributed before Sony and Sony is distributed before Acer.\nSince we have only Mondays, Tuesdays and Wednesdays to fill these three laptops, we will get the arrangement of days and laptops as follows:\n\n| | |\n|---|---|\n| Monday | HCL |\n| Tuesday | Sony |\n| Wednesday | Acer |\n| Thursday | Asus |\n| Friday | Lenovo |\n| Saturday | Dell |\n| Sunday | HP |"
+    },
+    {
+      "id": "alr-10",
+      "sectionId": "alr",
+      "number": 25,
+      "type": "mcq",
+      "setId": null,
+      "text": "If 'DANGER' is written as 'RDEAGN' in a certain code, then how would 'PARALLEL' be written in that code?",
+      "images": [],
+      "options": [
+        "LAPAELLR",
+        "LPALEALR",
+        "LPEALRLA",
+        "LPLEARAL"
+      ],
+      "answer": "C",
+      "explanation": "'DANGER' is written as 'RDEAGN'.\nThe first half of word is written in the even numbered places - 2, 4 and 6 - and the next half of the word is written in the odd numbered places in the reverse order - 5, 3 and 1.\nSimilarly, 'PARA' is the first half of the word. P, A, R and A will be the 2nd, 4th, 6th and 8th letters in the code language.\n'LLEL' is the second half of the word. L, E, L and L will be the 7th, 5th, 3rd and 1st letters respectively in the code language.\n'LPEALRLA' is the coded word for 'PARALLEL'."
+    },
+    {
+      "id": "alr-11",
+      "sectionId": "alr",
+      "number": 26,
+      "type": "mcq",
+      "setId": null,
+      "text": "Rohit is the son of Rajesh’s father’s brother’s. How is Rohit related to Rajesh?",
+      "images": [],
+      "options": [
+        "Cousin",
+        "Son-in-law",
+        "Nephew",
+        "Grandfather"
+      ],
+      "answer": "A",
+      "explanation": "Rajesh’s father’s brother will be Rajesh’s uncle.\nRajesh’s uncle’s son will be Rajesh’s cousin.\nThen, Rohit is cousin of Rajesh."
+    },
+    {
+      "id": "alr-12",
+      "sectionId": "alr",
+      "number": 27,
+      "type": "mcq",
+      "setId": null,
+      "text": "Pointing to a photograph, Mukesh said, ‘This man’s father is the father in law of my sister’s husband’s mother in law. How is the man in the photograph related to Mukesh?",
+      "images": [],
+      "options": [
+        "Father",
+        "Grandfather",
+        "Brother",
+        "Uncle"
+      ],
+      "answer": "A",
+      "explanation": "Mukesh’s sister’s husband’s mother in law will be Mukesh’s mother. Mukesh’s mother’s father in law will be Mukesh’s grandfather. Hence, the man in the photograph will be Mukesh’s father. Thus, option A is the correct answer."
+    },
+    {
+      "id": "alr-13",
+      "sectionId": "alr",
+      "number": 28,
+      "type": "mcq",
+      "setId": null,
+      "text": "At what time, between 4 and 5 o'clock, will the minute and hour hands be together?",
+      "images": [],
+      "options": [
+        "24 and 5/7 minutes past 4 o'clock.",
+        "26 and 9/11 minutes past 4 o'clock.",
+        "21 and 9/11 minutes past 4 o'clock.",
+        "20 and 7/9 minutes past 4 o'clock."
+      ],
+      "answer": "C",
+      "explanation": "To calculate the time when the minute and hour hands are together between 4 and 5 o'clock, we need to consider the relative speeds of the two hands.\nThe minute hand moves at a rate of 6 degrees per minute, while the hour hand moves at a rate of 0.5 degrees per minute (since it covers 30 degrees in 60 minutes).\nLet's denote the time when the minute and hour hands are together as \"x\" minutes past 4 o'clock.\nThe minute hand will cover x minutes at a rate of 6 degrees per minute, resulting in an angular displacement of 6x degrees.\nThe hour hand will cover x minutes at a rate of 0.5 degrees per minute, resulting in an angular displacement of 0.5x degrees.\nTo find the time when the minute and hour hands are together, we need to solve the equation:\n6x = 0.5x + 120\nx = (120/5.5) = (240/11) minutes = 21 (9/11) minutes\nTherefore, the minute and hour hands are together at 4 hours, 21 minutes, and 9/11 minutes past 4 o'clock."
+    },
+    {
+      "id": "alr-14",
+      "sectionId": "alr",
+      "number": 29,
+      "type": "mcq",
+      "setId": null,
+      "text": "If 1st July, 1977 was a Friday then 1st July 1970 was a",
+      "images": [],
+      "options": [
+        "Wednesday",
+        "Thursday",
+        "Sunday",
+        "Tuesday"
+      ],
+      "answer": "A",
+      "explanation": "Every year has 365 days, which increases the weekday by one. During leap years, the week day is increased by 2. So, adding up we get\n70 - 71 => 1 day increase\n71 - 72 => 2 day increase\n72 - 73=> 1 day increase\n73 - 74=> 1 day increase\n74 - 75=> 1 day increase\n75 - 76=> 2 day increase\n76 - 77 => 1 day increase\nFrom 70 to 77, there is an increase of 9 weekdays. ie 2 weekdays ( 9 = 7 + 2 )\nSo, if 1st July, 1977 was a Friday then 1st July 1970 was a Wednesday"
+    },
+    {
+      "id": "alr-15",
+      "sectionId": "alr",
+      "number": 30,
+      "type": "mcq",
+      "setId": null,
+      "text": "A watch gains 7 seconds in 4 minutes and is correctly set at 10:00 AM. What time will it show at 11:00 PM on the same day?",
+      "images": [],
+      "options": [
+        "11:21:05 PM",
+        "11:22:45 PM",
+        "11:21:25 PM",
+        "11:21:55 PM"
+      ],
+      "answer": "B",
+      "explanation": "It is given that the watch gains 7 seconds in 4 minutes => 105 seconds in 60 minutes (1hr). From 10:00 AM to 11:00 PM on the same day, the time is 13 hours.\nIn 13 hours, the watch will gain (105*13) = 1365 seconds => 22 minutes 45 seconds. Therefore, the watch will show 11:22:45 PM\nThe correct option is B."
+    },
+    {
+      "id": "alr-16",
+      "sectionId": "alr",
+      "number": 31,
+      "type": "mcq",
+      "setId": null,
+      "text": "In each of the questions given below which one of the five answer figures on the right should come after the problem figures on the left, if the sequence were continued.",
+      "images": [
+        "assets/snap-2024-test-1/q31.png"
+      ],
+      "options": [
+        "(1)",
+        "(2)",
+        "(3)",
+        "(4)"
+      ],
+      "answer": "B",
+      "explanation": "As we can see in the given figures that line segment is moving along the box and the triangular design is also moving along side of the square box. Hence, according to the pattern depicted above, answer figure should be B"
+    },
+    {
+      "id": "alr-17",
+      "sectionId": "alr",
+      "number": 32,
+      "type": "mcq",
+      "setId": null,
+      "text": "In each of the questions given below which one of the five answer figures on the right should come after the problem figures on the left, if the sequence were continued.",
+      "images": [
+        "assets/snap-2024-test-1/q32.png"
+      ],
+      "options": [
+        "(1)",
+        "(2)",
+        "(3)",
+        "(4)"
+      ],
+      "answer": "B",
+      "explanation": "As we can see in the given figures that the whole design is rotating in the clockwise direction as follows: 45 degrees, 90 degrees, 135 degrees, 180 degrees, 225 degrees and with every rotation, arrow is getting upside down, once it is directing towards rectangle then away from the rectangle.\nHence, according to the pattern depicted above, answer will be B"
+    },
+    {
+      "id": "alr-18",
+      "sectionId": "alr",
+      "number": 33,
+      "type": "mcq",
+      "setId": null,
+      "text": "If \\$ is an operator such that 2 \\$ 5 = 32, what is the value of $\\frac{4\\$3}{2\\$5}$?",
+      "images": [],
+      "options": [
+        "0",
+        "1",
+        "2",
+        "3"
+      ],
+      "answer": "C",
+      "explanation": "From the given information, we can conclude that the operator \\$ is an exponent, since $2^5$ = 32.\nSo, $\\frac{4\\$3}{2\\$5}$ = $\\frac{64}{32}$ = 2"
+    },
+    {
+      "id": "alr-19",
+      "sectionId": "alr",
+      "number": 34,
+      "type": "mcq",
+      "setId": null,
+      "text": "Directions for the following five questions: Study the following information carefully and answer the given questions:\nIn a certain code language\n‘Make your trip interesting’ is written as ‘de la pa ni’\n‘your trip be customized’ is written as ‘ha ni ta de’\n‘customized trip always good ‘is written as ‘ ta fa ka ni’\nAnd ‘good make me happy’ is written as ‘ka ro pa na’\nWhich of the following represents ‘good trip always interesting’?",
+      "images": [],
+      "options": [
+        "de ka ni la",
+        "fa ni ka ro",
+        "na fa de ha",
+        "ni fa la ka"
+      ],
+      "answer": "D",
+      "explanation": "Good => ka\nTrip => ni\nAlways => fa\nInteresting => la"
+    },
+    {
+      "id": "alr-20",
+      "sectionId": "alr",
+      "number": 35,
+      "type": "mcq",
+      "setId": null,
+      "text": "A statement is given followed by two assumptions numbered I and II. Consider the statement to be true even if it is at variance with commonly known facts. You have to decide which of the assumptions, if any, follow from the given statement.\nStatement: After the Reserve Bank of India’s adoption of a flexible inflation-targeting framework from August 2016, the rules of monetary policy have changed in India, with the central bank becoming even more focused on anchoring inflation and inflation expectations than ever before.\nAssumptions:\nI. There was a perceived need or rationale for the RBI to shift its monetary policy framework in 2016, suggesting that the previous rules may have been inadequate.\nII. Monetary policy can be adjusted and adapted to changing economic conditions and goals, such as inflation targeting.",
+      "images": [],
+      "options": [
+        "Only I",
+        "Only II",
+        "Both I and II",
+        "Either I or II"
+      ],
+      "answer": "C",
+      "explanation": "Both of the assumptions are necessary for the statement to make sense:\nAssumption I talks about the RBI's adoption of a flexible inflation-targeting framework in 2016 - the implication here is that there was a reason or need for this shift, indicating that the previous rules or framework may not have been sufficient in achieving the central bank's objectives.\nAssumption II is also necessary because the statement discusses how the rules of monetary policy have changed, indicating that monetary policy can indeed be adjusted and adapted to meet different economic conditions and goals. Without this assumption, the idea of a shift in monetary policy would not be meaningful, as it would imply that policy cannot change to respond to evolving circumstances."
+    },
+    {
+      "id": "alr-21",
+      "sectionId": "alr",
+      "number": 36,
+      "type": "mcq",
+      "setId": null,
+      "text": "Effect: At least twenty school children were seriously injured while going for a school picnic during the weekend.\nWhich of the following can be a probable cause of the above effect?",
+      "images": [],
+      "options": [
+        "The teacher accompanying the school children fell ill during the journey.",
+        "The bus in which the children were travelling met with an accident while taking turn on the main highway.",
+        "The driver of the bus in which the children were travelling did not report after the break at the halting place on their journey.",
+        "The school authority banned all school picnics for the next six months with immediate effect"
+      ],
+      "answer": "B",
+      "explanation": "Most of the school children were injured while going for a picnic. So, for the effect reason may be either they met with an accident or any food poison from the given option the bus in which the children were travelling met with an accident while taking turn on the main highway is the reasonable cause."
+    },
+    {
+      "id": "alr-22",
+      "sectionId": "alr",
+      "number": 37,
+      "type": "mcq",
+      "setId": null,
+      "text": "In the given questions below, few statements are given and are followed by two courses of action numbered I and II. On the basis of the information given, you have to assume everything in the statement to be true, and then decide which of the suggested courses of action logically follow(s) for pursuing.\nStatement : A large number of people from city X are admitted in hospitals and are diagnosed to be suffering from malaria.\nCourses of action :\nI. The municipal authority of the city X should take immediate steps to carry out extensive fumigation.\nII. City X should be vacated immediately.",
+      "images": [],
+      "options": [
+        "Only I",
+        "Either I or II",
+        "Neither I nor II",
+        "Both I and II"
+      ],
+      "answer": "A",
+      "explanation": "Fumigation of city X will bring the mosquito population under control and help address the malaria epidemic. Hence I is a reasonable course of action.\nAction II of vacating the city is extreme and impractical. Hence, option A."
+    },
+    {
+      "id": "alr-23",
+      "sectionId": "alr",
+      "number": 38,
+      "type": "mcq",
+      "setId": null,
+      "text": "In the question below, a statement is given followed by two arguments. Choose the most appropriate option.\nStatement: Companies serious about more harmonious relationships with the contractual workforce should offer them a pathway to up-skill and be employed as permanent workers over time.\nArgument:\nI) Building a good relationship with the contractual workforce will help both the companies and the employees to progress.\nII) The policy of offering contractual workers permanent status is likely to face opposition from existing permanent staff.",
+      "images": [],
+      "options": [
+        "I weakens the statement, whereas II strengthens it.",
+        "Both I and II weaken the statement.",
+        "I strengthens the statement, whereas II weakens it.",
+        "Both I and II strengthen the statement."
+      ],
+      "answer": "C",
+      "explanation": "The statement expresses support for converting contractual workers into permanent staff. Argument I strengthens this by pointing out that both the company and the employee will benefit from this. Argument II weakens the statement by highlighting a fallout / hurdle in implementing the policy."
+    },
+    {
+      "id": "alr-24",
+      "sectionId": "alr",
+      "number": 39,
+      "type": "mcq",
+      "setId": null,
+      "text": "In the following question, two statements numbered I and II are given. There may be cause and effect relationship between the two statements. These two statements may be the effect of the same cause or independent causes. These statements may be independent causes without having any relationship.\nI. The country has seen no major breakthrough in medical research in the past few years.\nII. The government, two years back, had banned patents and royalties on medicines.",
+      "images": [],
+      "options": [
+        "Statement I is the cause and Statement II is its effect.",
+        "Statement II is the cause and Statement I is its effect.",
+        "Both the statements I and II are independent causes",
+        "Both the statements I and II are effects of independent causes."
+      ],
+      "answer": "B",
+      "explanation": "Since there are no patents and royalties on medicines, the people who pursue medical research have no incentive in bringing out new medicines.\nOption B is the correct answer."
+    },
+    {
+      "id": "alr-25",
+      "sectionId": "alr",
+      "number": 40,
+      "type": "mcq",
+      "setId": null,
+      "text": "The question given below consists of some statements. You need to decide which of the statements is/are the cause of the situation or effect of the situation and accordingly choose your answer from the alternative given below each question.\nStatements :\nI. A new covid variant named ‘Omicron’ is spreading rapidly in the country. Lots of new cases are being reported in a short period of time.\nII. The central government is in a dilemma on whether to proceed with a lockdown or not.",
+      "images": [],
+      "options": [
+        "Statement I and Statement II are effects of some common cause",
+        "Statement I is the cause and Statement II is its effect",
+        "Statement I and Statement II are independent causes",
+        "Statement II is the cause and Statement I is its effect"
+      ],
+      "answer": "B",
+      "explanation": "The central government is thinking about the lockdown because of the spread of the new covid variant ‘Omicron’. So Statement I is the cause and Statement II is its effect.\nHence, the correct answer is Option B"
+    }
+  ]
+}

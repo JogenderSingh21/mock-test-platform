@@ -1,0 +1,1080 @@
+{
+  "examId": "snap",
+  "id": "snap-2025-test-3",
+  "title": "SNAP 2025 Test 3 (AI-generated practice set)",
+  "year": 2025,
+  "sets": [],
+  "questions": [
+    {
+      "id": "ge-01",
+      "sectionId": "ge",
+      "number": 1,
+      "type": "tita",
+      "setId": null,
+      "text": "If TACITURN : GARRULOUS, then INSOLVENT : ____",
+      "images": [],
+      "options": [],
+      "answer": null,
+      "explanation": null
+    },
+    {
+      "id": "ge-02",
+      "sectionId": "ge",
+      "number": 2,
+      "type": "mcq",
+      "setId": null,
+      "text": "The startup would not have secured the funding ____ its innovative business model and the founder’s compelling pitch.",
+      "images": [],
+      "options": [
+        "if not for it was",
+        "unless it was for",
+        "if it had been for",
+        "had it not been for"
+      ],
+      "answer": null,
+      "explanation": null
+    },
+    {
+      "id": "ge-03",
+      "sectionId": "ge",
+      "number": 3,
+      "type": "mcq",
+      "setId": null,
+      "text": "The old bureaucratic system was a labyrinth of red tape, where a single request could take months to be processed.",
+      "images": [],
+      "options": [
+        "Simile",
+        "Metaphor",
+        "Paradox",
+        "Euphemism"
+      ],
+      "answer": null,
+      "explanation": null
+    },
+    {
+      "id": "ge-04",
+      "sectionId": "ge",
+      "number": 4,
+      "type": "mcq",
+      "setId": null,
+      "text": "The old library in Pune contained several recondite texts on ancient Indian philosophy that were accessible only to a handful of scholars.",
+      "images": [],
+      "options": [
+        "Popular",
+        "Manifest",
+        "Esoteric",
+        "Pedestrian"
+      ],
+      "answer": null,
+      "explanation": null
+    },
+    {
+      "id": "ge-05",
+      "sectionId": "ge",
+      "number": 5,
+      "type": "mcq",
+      "setId": null,
+      "text": "Choose the meaning of the idiom 'once in a blue moon'.",
+      "images": [],
+      "options": [
+        "Very often",
+        "Every night",
+        "At midnight",
+        "Very rarely"
+      ],
+      "answer": "D",
+      "explanation": "It means something that happens very rarely.",
+      "generated": true
+    },
+    {
+      "id": "ge-06",
+      "sectionId": "ge",
+      "number": 6,
+      "type": "mcq",
+      "setId": null,
+      "text": "Choose the meaning of the idiom 'to break the ice'.",
+      "images": [],
+      "options": [
+        "To destroy something",
+        "To start a conversation in an awkward situation",
+        "To end a friendship",
+        "To feel cold"
+      ],
+      "answer": "B",
+      "explanation": "It means to ease social tension at the start.",
+      "generated": true
+    },
+    {
+      "id": "ge-07",
+      "sectionId": "ge",
+      "number": 7,
+      "type": "mcq",
+      "setId": null,
+      "text": "Choose the meaning of the idiom 'a piece of cake'.",
+      "images": [],
+      "options": [
+        "A difficult task",
+        "A dessert",
+        "A small gift",
+        "Something very easy"
+      ],
+      "answer": "D",
+      "explanation": "It describes something that is very easy to do.",
+      "generated": true
+    },
+    {
+      "id": "ge-08",
+      "sectionId": "ge",
+      "number": 8,
+      "type": "mcq",
+      "setId": null,
+      "text": "One word for 'a person who does not eat meat':",
+      "images": [],
+      "options": [
+        "Omnivore",
+        "Pacifist",
+        "Vegetarian",
+        "Carnivore"
+      ],
+      "answer": "C",
+      "explanation": "A vegetarian avoids meat.",
+      "generated": true
+    },
+    {
+      "id": "ge-09",
+      "sectionId": "ge",
+      "number": 9,
+      "type": "mcq",
+      "setId": null,
+      "text": "One word for 'fear of closed spaces':",
+      "images": [],
+      "options": [
+        "Hydrophobia",
+        "Claustrophobia",
+        "Agoraphobia",
+        "Acrophobia"
+      ],
+      "answer": "B",
+      "explanation": "Claustrophobia is the fear of confined places.",
+      "generated": true
+    },
+    {
+      "id": "ge-10",
+      "sectionId": "ge",
+      "number": 10,
+      "type": "mcq",
+      "setId": null,
+      "text": "One word for 'the scientific study of birds':",
+      "images": [],
+      "options": [
+        "Ecology",
+        "Zoology",
+        "Entomology",
+        "Ornithology"
+      ],
+      "answer": "D",
+      "explanation": "Ornithology is the study of birds.",
+      "generated": true
+    },
+    {
+      "id": "ge-11",
+      "sectionId": "ge",
+      "number": 11,
+      "type": "mcq",
+      "setId": null,
+      "text": "Choose the correctly spelt word.",
+      "images": [],
+      "options": [
+        "Necessery",
+        "Necessary",
+        "Necesary",
+        "Neccessary"
+      ],
+      "answer": "B",
+      "explanation": "Correct spelling: necessary (one c, two s).",
+      "generated": true
+    },
+    {
+      "id": "ge-12",
+      "sectionId": "ge",
+      "number": 12,
+      "type": "mcq",
+      "setId": null,
+      "text": "Choose the correctly spelt word.",
+      "images": [],
+      "options": [
+        "Previlege",
+        "Priviledge",
+        "Privilege",
+        "Privelege"
+      ],
+      "answer": "C",
+      "explanation": "Correct spelling: privilege.",
+      "generated": true
+    },
+    {
+      "id": "ge-13",
+      "sectionId": "ge",
+      "number": 13,
+      "type": "mcq",
+      "setId": null,
+      "text": "Identify the segment with an error: Each of the students (a) have (b) submitted the form (c). If there is no error, choose D.",
+      "images": [],
+      "options": [
+        "b",
+        "No error",
+        "a",
+        "c"
+      ],
+      "answer": "A",
+      "explanation": "'Each' takes a singular verb: 'has submitted'.",
+      "generated": true
+    },
+    {
+      "id": "ge-14",
+      "sectionId": "ge",
+      "number": 14,
+      "type": "mcq",
+      "setId": null,
+      "text": "Identify the segment with an error: He is one of the best (a) player (b) in the team (c). If there is no error, choose D.",
+      "images": [],
+      "options": [
+        "a",
+        "No error",
+        "b",
+        "c"
+      ],
+      "answer": "C",
+      "explanation": "'One of the best' is followed by a plural noun: 'players'.",
+      "generated": true
+    },
+    {
+      "id": "ge-15",
+      "sectionId": "ge",
+      "number": 15,
+      "type": "mcq",
+      "setId": null,
+      "text": "Canine : Dog :: Feline : ?",
+      "images": [],
+      "options": [
+        "Horse",
+        "Wolf",
+        "Cat",
+        "Cow"
+      ],
+      "answer": "C",
+      "explanation": "Canine relates to dogs, feline relates to cats.",
+      "generated": true
+    },
+    {
+      "id": "qdi-01",
+      "sectionId": "qdi",
+      "number": 16,
+      "type": "tita",
+      "setId": null,
+      "text": "Find the unit digit of $1! + 2! + 3! + \\cdots + 100!$.",
+      "images": [],
+      "options": [],
+      "answer": null,
+      "explanation": null
+    },
+    {
+      "id": "qdi-02",
+      "sectionId": "qdi",
+      "number": 17,
+      "type": "tita",
+      "setId": null,
+      "text": "If a man covers one-third distance at speeds 10 km/h, 20 km/h, and 60 km/h, find the average speed.",
+      "images": [],
+      "options": [],
+      "answer": null,
+      "explanation": null
+    },
+    {
+      "id": "qdi-03",
+      "sectionId": "qdi",
+      "number": 18,
+      "type": "tita",
+      "setId": null,
+      "text": "If the HCF of two numbers is 15 and their product is 1800, find the LCM.",
+      "images": [],
+      "options": [],
+      "answer": null,
+      "explanation": null
+    },
+    {
+      "id": "qdi-04",
+      "sectionId": "qdi",
+      "number": 19,
+      "type": "tita",
+      "setId": null,
+      "text": "Two dice (one red and one blue) are thrown. Find the probability that the sum is prime and the number on the red die is greater than the blue die.",
+      "images": [],
+      "options": [],
+      "answer": null,
+      "explanation": null
+    },
+    {
+      "id": "qdi-05",
+      "sectionId": "qdi",
+      "number": 20,
+      "type": "mcq",
+      "setId": null,
+      "text": "What is the length of the diagonal of a rectangle of sides 15 cm and 8 cm?",
+      "images": [],
+      "options": [
+        "18 cm",
+        "17 cm",
+        "23 cm",
+        "16 cm"
+      ],
+      "answer": "B",
+      "explanation": "√(225 + 64) = 17.",
+      "generated": true
+    },
+    {
+      "id": "qdi-06",
+      "sectionId": "qdi",
+      "number": 21,
+      "type": "mcq",
+      "setId": null,
+      "text": "The circumference of a circle is 44 cm. What is its area? (Use π = 22/7)",
+      "images": [],
+      "options": [
+        "154 cm²",
+        "308 cm²",
+        "144 cm²",
+        "176 cm²"
+      ],
+      "answer": "A",
+      "explanation": "r = 7; area = 22/7 × 49 = 154.",
+      "generated": true
+    },
+    {
+      "id": "qdi-07",
+      "sectionId": "qdi",
+      "number": 22,
+      "type": "mcq",
+      "setId": null,
+      "text": "What is the remainder when 2^10 is divided by 7?",
+      "images": [],
+      "options": [
+        "3",
+        "2",
+        "4",
+        "1"
+      ],
+      "answer": "B",
+      "explanation": "2^3 ≡ 1 (mod 7), so 2^10 = 2^9 × 2 ≡ 2.",
+      "generated": true
+    },
+    {
+      "id": "qdi-08",
+      "sectionId": "qdi",
+      "number": 23,
+      "type": "mcq",
+      "setId": null,
+      "text": "If $x + \\frac{1}{x} = 5$, what is $x^2 + \\frac{1}{x^2}$?",
+      "images": [],
+      "options": [
+        "21",
+        "25",
+        "23",
+        "27"
+      ],
+      "answer": "C",
+      "explanation": "Square both sides: x² + 1/x² + 2 = 25.",
+      "generated": true
+    },
+    {
+      "id": "qdi-09",
+      "sectionId": "qdi",
+      "number": 24,
+      "type": "mcq",
+      "setId": null,
+      "text": "What is the smallest number divisible by 12, 15 and 20?",
+      "images": [],
+      "options": [
+        "180",
+        "60",
+        "120",
+        "30"
+      ],
+      "answer": "B",
+      "explanation": "LCM(12, 15, 20) = 60.",
+      "generated": true
+    },
+    {
+      "id": "qdi-10",
+      "sectionId": "qdi",
+      "number": 25,
+      "type": "mcq",
+      "setId": null,
+      "text": "30% of a number is 72. What is the number?",
+      "images": [],
+      "options": [
+        "216",
+        "200",
+        "240",
+        "300"
+      ],
+      "answer": "C",
+      "explanation": "72 / 0.3 = 240.",
+      "generated": true
+    },
+    {
+      "id": "qdi-11",
+      "sectionId": "qdi",
+      "number": 26,
+      "type": "mcq",
+      "setId": null,
+      "text": "A sum of ₹5000 earns ₹900 as simple interest in 3 years. What is the rate of interest per annum?",
+      "images": [],
+      "options": [
+        "6%",
+        "8%",
+        "9%",
+        "5%"
+      ],
+      "answer": "A",
+      "explanation": "R = 900 × 100 / (5000 × 3) = 6.",
+      "generated": true
+    },
+    {
+      "id": "qdi-12",
+      "sectionId": "qdi",
+      "number": 27,
+      "type": "mcq",
+      "setId": null,
+      "text": "A and B invest ₹4000 and ₹6000 in a business. If the profit is ₹5000, what is A's share?",
+      "images": [],
+      "options": [
+        "₹2500",
+        "₹3000",
+        "₹2000",
+        "₹1500"
+      ],
+      "answer": "C",
+      "explanation": "Ratio 2 : 3, so A gets 2/5 × 5000 = 2000.",
+      "generated": true
+    },
+    {
+      "id": "qdi-13",
+      "sectionId": "qdi",
+      "number": 28,
+      "type": "mcq",
+      "setId": null,
+      "text": "What is the sum of the first 20 natural numbers?",
+      "images": [],
+      "options": [
+        "420",
+        "190",
+        "210",
+        "200"
+      ],
+      "answer": "C",
+      "explanation": "n(n + 1)/2 = 20 × 21 / 2 = 210.",
+      "generated": true
+    },
+    {
+      "id": "qdi-14",
+      "sectionId": "qdi",
+      "number": 29,
+      "type": "mcq",
+      "setId": null,
+      "text": "The cost of 12 pens is ₹90. What is the cost of 20 pens?",
+      "images": [],
+      "options": [
+        "₹150",
+        "₹180",
+        "₹160",
+        "₹140"
+      ],
+      "answer": "A",
+      "explanation": "Cost per pen = 7.5; 20 × 7.5 = 150.",
+      "generated": true
+    },
+    {
+      "id": "qdi-15",
+      "sectionId": "qdi",
+      "number": 30,
+      "type": "mcq",
+      "setId": null,
+      "text": "The table shows sales (in units) of three products.\n\n| Product | 2022 | 2023 |\n|---|---|---|\n| A | 120 | 150 |\n| B | 150 | 160 |\n| C | 130 | 150 |\n\nWhat is the overall percentage growth in total sales from 2022 to 2023?",
+      "images": [],
+      "options": [
+        "12%",
+        "15%",
+        "14%",
+        "18%"
+      ],
+      "answer": "B",
+      "explanation": "Totals: 400 → 460, growth = 60/400 = 15%.",
+      "generated": true
+    },
+    {
+      "id": "qdi-16",
+      "sectionId": "qdi",
+      "number": 31,
+      "type": "mcq",
+      "setId": null,
+      "text": "A company's expenditure of ₹20 lakh is split as Salary 40%, Rent 15%, Raw material 30% and Others 15%. How much is spent on raw material?",
+      "images": [],
+      "options": [
+        "₹5 lakh",
+        "₹6 lakh",
+        "₹8 lakh",
+        "₹7 lakh"
+      ],
+      "answer": "B",
+      "explanation": "30% of 20 = 6.",
+      "generated": true
+    },
+    {
+      "id": "qdi-17",
+      "sectionId": "qdi",
+      "number": 32,
+      "type": "mcq",
+      "setId": null,
+      "text": "What is the area of a rectangle?\nI. Its perimeter is 30 cm.\nII. Its length is twice its breadth.",
+      "images": [],
+      "options": [
+        "Both statements together are required",
+        "Statement II alone is sufficient",
+        "Statement I alone is sufficient",
+        "Either statement alone is sufficient"
+      ],
+      "answer": "A",
+      "explanation": "Together: 2(3b) = 30 so b = 5, l = 10, area = 50.",
+      "generated": true
+    },
+    {
+      "id": "qdi-18",
+      "sectionId": "qdi",
+      "number": 33,
+      "type": "mcq",
+      "setId": null,
+      "text": "Is x an even number?\nI. x + 3 is odd.\nII. x is divisible by 4.",
+      "images": [],
+      "options": [
+        "Both statements together are required",
+        "Statement I alone is sufficient",
+        "Either statement alone is sufficient",
+        "Statement II alone is sufficient"
+      ],
+      "answer": "C",
+      "explanation": "I gives x even; II also gives x even.",
+      "generated": true
+    },
+    {
+      "id": "qdi-19",
+      "sectionId": "qdi",
+      "number": 34,
+      "type": "mcq",
+      "setId": null,
+      "text": "The population of a town is 50000 and it increases by 10% every year. What will it be after 2 years?",
+      "images": [],
+      "options": [
+        "61000",
+        "60000",
+        "60500",
+        "55000"
+      ],
+      "answer": "C",
+      "explanation": "50000 × 1.1 × 1.1 = 60500.",
+      "generated": true
+    },
+    {
+      "id": "qdi-20",
+      "sectionId": "qdi",
+      "number": 35,
+      "type": "mcq",
+      "setId": null,
+      "text": "The angles of a triangle are in the ratio 2 : 3 : 4. What is the largest angle?",
+      "images": [],
+      "options": [
+        "80°",
+        "90°",
+        "70°",
+        "60°"
+      ],
+      "answer": "A",
+      "explanation": "180 × 4/9 = 80.",
+      "generated": true
+    },
+    {
+      "id": "alr-01",
+      "sectionId": "alr",
+      "number": 36,
+      "type": "tita",
+      "setId": null,
+      "text": "What was the day on 15th August, 1947?",
+      "images": [],
+      "options": [],
+      "answer": null,
+      "explanation": null
+    },
+    {
+      "id": "alr-02",
+      "sectionId": "alr",
+      "number": 37,
+      "type": "tita",
+      "setId": null,
+      "text": "Which year matched the calendar of 2007?",
+      "images": [],
+      "options": [],
+      "answer": null,
+      "explanation": null
+    },
+    {
+      "id": "alr-03",
+      "sectionId": "alr",
+      "number": 38,
+      "type": "tita",
+      "setId": null,
+      "text": "If a clock gets slow by 5 minutes every hour, and it was correct at 6 AM on Monday, what will be the time at 6 PM on Tuesday?",
+      "images": [],
+      "options": [],
+      "answer": null,
+      "explanation": null
+    },
+    {
+      "id": "alr-04",
+      "sectionId": "alr",
+      "number": 39,
+      "type": "tita",
+      "setId": null,
+      "text": "Find the missing number: 5, 7, 13, 25, 45, ____",
+      "images": [],
+      "options": [],
+      "answer": null,
+      "explanation": null
+    },
+    {
+      "id": "alr-05",
+      "sectionId": "alr",
+      "number": 40,
+      "type": "mcq",
+      "setId": null,
+      "text": "Find the next number: 2, 5, 10, 17, 26, ?",
+      "images": [],
+      "options": [
+        "37",
+        "36",
+        "35",
+        "40"
+      ],
+      "answer": "A",
+      "explanation": "n² + 1.",
+      "generated": true
+    },
+    {
+      "id": "alr-06",
+      "sectionId": "alr",
+      "number": 41,
+      "type": "mcq",
+      "setId": null,
+      "text": "Find the next number: 100, 95, 85, 70, 50, ?",
+      "images": [],
+      "options": [
+        "20",
+        "30",
+        "35",
+        "25"
+      ],
+      "answer": "D",
+      "explanation": "Subtract 5, 10, 15, 20, 25.",
+      "generated": true
+    },
+    {
+      "id": "alr-07",
+      "sectionId": "alr",
+      "number": 42,
+      "type": "mcq",
+      "setId": null,
+      "text": "Find the next number: 1, 8, 27, 64, 125, ?",
+      "images": [],
+      "options": [
+        "196",
+        "216",
+        "256",
+        "343"
+      ],
+      "answer": "B",
+      "explanation": "Perfect cubes.",
+      "generated": true
+    },
+    {
+      "id": "alr-08",
+      "sectionId": "alr",
+      "number": 43,
+      "type": "mcq",
+      "setId": null,
+      "text": "If APPLE is coded as BQQMF, how is MANGO coded?",
+      "images": [],
+      "options": [
+        "NBOHP",
+        "NCOHP",
+        "LZMFN",
+        "NBNHP"
+      ],
+      "answer": "A",
+      "explanation": "Each letter is shifted one place forward.",
+      "generated": true
+    },
+    {
+      "id": "alr-09",
+      "sectionId": "alr",
+      "number": 44,
+      "type": "mcq",
+      "setId": null,
+      "text": "In a code, 'sky is blue' = 'ka lo ma' and 'blue is good' = 'ma ka ni'. What is the code for 'sky'?",
+      "images": [],
+      "options": [
+        "ka",
+        "lo",
+        "ni",
+        "ma"
+      ],
+      "answer": "B",
+      "explanation": "'blue is' = 'ma ka' in both, so 'sky' = 'lo'.",
+      "generated": true
+    },
+    {
+      "id": "alr-10",
+      "sectionId": "alr",
+      "number": 45,
+      "type": "mcq",
+      "setId": null,
+      "text": "Ravi walks 10 m east, turns left and walks 5 m, then turns left and walks 10 m. How far and in which direction is he from the start?",
+      "images": [],
+      "options": [
+        "5 m north",
+        "5 m south",
+        "10 m west",
+        "15 m north"
+      ],
+      "answer": "A",
+      "explanation": "He ends up directly 5 m north of the starting point.",
+      "generated": true
+    },
+    {
+      "id": "alr-11",
+      "sectionId": "alr",
+      "number": 46,
+      "type": "mcq",
+      "setId": null,
+      "text": "Rohan walks 3 km south and then 4 km west. What is his straight-line distance from the start?",
+      "images": [],
+      "options": [
+        "7 km",
+        "4 km",
+        "6 km",
+        "5 km"
+      ],
+      "answer": "D",
+      "explanation": "√(9 + 16) = 5.",
+      "generated": true
+    },
+    {
+      "id": "alr-12",
+      "sectionId": "alr",
+      "number": 47,
+      "type": "mcq",
+      "setId": null,
+      "text": "Pointing to a photograph, a man said, 'I have no brother or sister, but that man's father is my father's son.' Whose photograph is it?",
+      "images": [],
+      "options": [
+        "His father",
+        "His nephew",
+        "Himself",
+        "His son"
+      ],
+      "answer": "D",
+      "explanation": "My father's son is myself, so the man in the photo's father is me.",
+      "generated": true
+    },
+    {
+      "id": "alr-13",
+      "sectionId": "alr",
+      "number": 48,
+      "type": "mcq",
+      "setId": null,
+      "text": "In a row of 30 people, Meena is 8th from the left and Sunita is 12th from the right. How many people are between them?",
+      "images": [],
+      "options": [
+        "12",
+        "11",
+        "10",
+        "9"
+      ],
+      "answer": "C",
+      "explanation": "Sunita is 19th from the left; 19 − 8 − 1 = 10.",
+      "generated": true
+    },
+    {
+      "id": "alr-14",
+      "sectionId": "alr",
+      "number": 49,
+      "type": "mcq",
+      "setId": null,
+      "text": "In a queue, Ravi is 14th from the front and 19th from the back. How many people are in the queue?",
+      "images": [],
+      "options": [
+        "33",
+        "32",
+        "34",
+        "31"
+      ],
+      "answer": "B",
+      "explanation": "14 + 19 − 1 = 32.",
+      "generated": true
+    },
+    {
+      "id": "alr-15",
+      "sectionId": "alr",
+      "number": 50,
+      "type": "mcq",
+      "setId": null,
+      "text": "If 1 January 2024 is a Monday, what day is 1 March 2024?",
+      "images": [],
+      "options": [
+        "Saturday",
+        "Thursday",
+        "Wednesday",
+        "Friday"
+      ],
+      "answer": "D",
+      "explanation": "2024 is a leap year: 31 + 29 = 60 days, 60 mod 7 = 4.",
+      "generated": true
+    },
+    {
+      "id": "alr-16",
+      "sectionId": "alr",
+      "number": 51,
+      "type": "mcq",
+      "setId": null,
+      "text": "Statements: All roses are flowers. Some flowers are red.\nConclusions: I. Some roses are red. II. Some flowers are roses.",
+      "images": [],
+      "options": [
+        "Only II follows",
+        "Both I and II follow",
+        "Neither I nor II follows",
+        "Only I follows"
+      ],
+      "answer": "A",
+      "explanation": "II follows by conversion; I does not follow.",
+      "generated": true
+    },
+    {
+      "id": "alr-17",
+      "sectionId": "alr",
+      "number": 52,
+      "type": "mcq",
+      "setId": null,
+      "text": "Statements: No cat is a dog. Some dogs are birds.\nConclusions: I. Some birds are not cats. II. No bird is a cat.",
+      "images": [],
+      "options": [
+        "Only II follows",
+        "Neither I nor II follows",
+        "Both I and II follow",
+        "Only I follows"
+      ],
+      "answer": "D",
+      "explanation": "Dogs that are birds are not cats, so I follows; II is not certain.",
+      "generated": true
+    },
+    {
+      "id": "alr-18",
+      "sectionId": "alr",
+      "number": 53,
+      "type": "mcq",
+      "setId": null,
+      "text": "Four friends A, B, C and D sit around a square table facing the centre. A sits opposite C and B is on A's right. Who sits on A's left?",
+      "images": [],
+      "options": [
+        "A",
+        "D",
+        "B",
+        "C"
+      ],
+      "answer": "B",
+      "explanation": "The only remaining seat is D's.",
+      "generated": true
+    },
+    {
+      "id": "alr-19",
+      "sectionId": "alr",
+      "number": 54,
+      "type": "mcq",
+      "setId": null,
+      "text": "If + means ×, × means −, − means ÷ and ÷ means +, what is the value of 12 + 3 × 4 − 2 ÷ 5?",
+      "images": [],
+      "options": [
+        "37",
+        "35",
+        "41",
+        "39"
+      ],
+      "answer": "D",
+      "explanation": "12 × 3 − 4 ÷ 2 + 5 = 36 − 2 + 5 = 39.",
+      "generated": true
+    },
+    {
+      "id": "alr-20",
+      "sectionId": "alr",
+      "number": 55,
+      "type": "mcq",
+      "setId": null,
+      "text": "Find the odd one out: Mango, Apple, Potato, Banana",
+      "images": [],
+      "options": [
+        "Apple",
+        "Potato",
+        "Mango",
+        "Banana"
+      ],
+      "answer": "B",
+      "explanation": "Potato is a vegetable; the rest are fruits.",
+      "generated": true
+    },
+    {
+      "id": "alr-21",
+      "sectionId": "alr",
+      "number": 56,
+      "type": "mcq",
+      "setId": null,
+      "text": "Bird : Nest :: Bee : ?",
+      "images": [],
+      "options": [
+        "Hive",
+        "Honey",
+        "Flower",
+        "Sting"
+      ],
+      "answer": "A",
+      "explanation": "A bee lives in a hive.",
+      "generated": true
+    },
+    {
+      "id": "alr-22",
+      "sectionId": "alr",
+      "number": 57,
+      "type": "mcq",
+      "setId": null,
+      "text": "Find the next letter: A, C, F, J, O, ?",
+      "images": [],
+      "options": [
+        "V",
+        "T",
+        "S",
+        "U"
+      ],
+      "answer": "D",
+      "explanation": "Gaps increase 2, 3, 4, 5, then 6.",
+      "generated": true
+    },
+    {
+      "id": "alr-23",
+      "sectionId": "alr",
+      "number": 58,
+      "type": "mcq",
+      "setId": null,
+      "text": "Find the next letter: Z, X, V, T, ?",
+      "images": [],
+      "options": [
+        "Q",
+        "R",
+        "S",
+        "P"
+      ],
+      "answer": "B",
+      "explanation": "Skip one letter backward each time.",
+      "generated": true
+    },
+    {
+      "id": "alr-24",
+      "sectionId": "alr",
+      "number": 59,
+      "type": "mcq",
+      "setId": null,
+      "text": "Statement: 'Buy one pair of shoes, get one free this weekend.'\nAssumptions: I. People like free offers. II. Shoes are not sold at any other time.",
+      "images": [],
+      "options": [
+        "Only II is implicit",
+        "Only I is implicit",
+        "Both are implicit",
+        "Neither is implicit"
+      ],
+      "answer": "B",
+      "explanation": "Only the first assumption underlies the offer.",
+      "generated": true
+    },
+    {
+      "id": "alr-25",
+      "sectionId": "alr",
+      "number": 60,
+      "type": "mcq",
+      "setId": null,
+      "text": "Find the next number: 4, 9, 19, 39, ?",
+      "images": [],
+      "options": [
+        "79",
+        "89",
+        "69",
+        "78"
+      ],
+      "answer": "A",
+      "explanation": "Each term = 2 × previous + 1.",
+      "generated": true
+    }
+  ],
+  "answers": {
+    "ge-01": "solvent",
+    "ge-02": "D",
+    "ge-03": "B",
+    "ge-04": "C",
+    "qdi-01": "3",
+    "qdi-02": "18",
+    "qdi-03": "120",
+    "qdi-04": "7/36",
+    "alr-01": "Friday",
+    "alr-02": "2018",
+    "alr-03": "3 PM",
+    "alr-04": "75"
+  },
+  "altAnswers": {
+    "ge-01": [
+      "affluent",
+      "solvent",
+      "wealthy",
+      "rich"
+    ],
+    "qdi-04": [
+      "7/36",
+      "0.194",
+      "0.19"
+    ],
+    "alr-01": [
+      "friday"
+    ],
+    "alr-02": [
+      "2018",
+      "1990"
+    ],
+    "alr-03": [
+      "3 pm",
+      "3:00 pm",
+      "15:00",
+      "tuesday 3 pm",
+      "3 p.m.",
+      "3"
+    ],
+    "qdi-02": [
+      "18",
+      "18 km/h",
+      "18 km/hr"
+    ]
+  },
+  "completionNote": "Original PDF (memory based) had only 12 typed-answer questions. Answers were solved by AI; the remaining questions (generated:true) were written by AI to reach 60."
+}
